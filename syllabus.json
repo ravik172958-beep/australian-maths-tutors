@@ -1,0 +1,175 @@
+[
+  {
+    "chapter_num": 1,
+    "chapter_title": "Linear Relations",
+    "subtopics": [
+      {"code": "1A", "title": "Reviewing Algebra", "focus": "Algebraic terminology, substitution with negative numbers, collecting like terms, multiplying/dividing terms, expanding brackets, and HCF factorisation."},
+      {"code": "1B", "title": "Multiplying and Dividing Algebraic Fractions", "focus": "Simplifying algebraic fractions by factorising numerators/denominators, cancelling common factors, and multiplying/dividing rational expressions."},
+      {"code": "1C", "title": "Adding and Subtracting Algebraic Fractions", "focus": "Finding the lowest common denominator (LCD) and adding/subtracting algebraic fractions with linear and binomial denominators."},
+      {"code": "1D", "title": "Solving Linear Equations", "focus": "Solving multi-step linear equations with pronumerals on both sides, brackets, and algebraic fractions."},
+      {"code": "1E", "title": "Linear Inequalities", "focus": "Representing inequalities on number lines, solving linear inequalities (reversing inequality signs when multiplying/dividing by negatives)."},
+      {"code": "1F", "title": "Graphing Straight Lines", "focus": "Gradient-intercept form y = mx + c, x- and y-intercepts, horizontal/vertical lines, and testing if points lie on a line."},
+      {"code": "1G", "title": "Finding an Equation of a Line", "focus": "Determining y = mx + c from gradient and a point, two points, or a graph."},
+      {"code": "1H", "title": "Length and Midpoint of a Line Segment", "focus": "Distance formula d = sqrt((x2-x1)^2 + (y2-y1)^2) and midpoint formula M = ((x1+x2)/2, (y1+y2)/2) on the Cartesian plane."},
+      {"code": "1I", "title": "Perpendicular and Parallel Lines", "focus": "Parallel gradients (m1 = m2), perpendicular gradients (m1 * m2 = -1), and finding equations of parallel/perpendicular lines."},
+      {"code": "1J", "title": "Simultaneous Equations Using Substitution", "focus": "Solving pairs of linear equations algebraically using substitution and interpreting intersections."},
+      {"code": "1K", "title": "Simultaneous Equations Using Elimination", "focus": "Solving simultaneous linear equations using addition/subtraction elimination and scaling equations."},
+      {"code": "1L", "title": "Further Applications of Simultaneous Equations", "focus": "Formulating and solving word problems (break-even, mixtures, speed/distance, geometry) using simultaneous linear equations."},
+      {"code": "1M", "title": "Half Planes (10A)", "focus": "Graphing linear inequalities in two variables, identifying boundary lines (solid vs dashed), and shading feasible regions."}
+    ]
+  },
+  {
+    "chapter_num": 2,
+    "chapter_title": "Geometry",
+    "subtopics": [
+      {"code": "2A", "title": "Reviewing Geometry", "focus": "Angle relationships on parallel lines, triangle and polygon interior/exterior angle sums, and properties of special quadrilaterals."},
+      {"code": "2B", "title": "Congruent Triangles", "focus": "Congruence tests (SSS, SAS, AAS, RHS) and writing formal deductive congruence proofs."},
+      {"code": "2C", "title": "Investigating Parallelograms Using Congruence", "focus": "Using congruent triangles to prove properties of parallelograms, rhombuses, rectangles, and squares."},
+      {"code": "2D", "title": "Similar Figures", "focus": "Scale factors, ratios of corresponding sides, and area/volume scaling in similar shapes."},
+      {"code": "2E", "title": "Proving and Applying Similar Triangles", "focus": "Similarity tests (SSS, SAS, AAA, RHS) and formal geometric proofs for unknown lengths."},
+      {"code": "2F", "title": "Circles and Chord Properties (10A)", "focus": "Circle terminology, perpendicular bisectors of chords, equal chords equidistant from centre, and geometric proofs."},
+      {"code": "2G", "title": "Angle Properties of Circles Theorems 1 and 2 (10A)", "focus": "Angle at the centre is twice angle at the circumference; angles in the same segment; angle in a semicircle is 90 degrees."},
+      {"code": "2H", "title": "Angle Properties of Circles Theorems 3 and 4 (10A)", "focus": "Opposite angles of a cyclic quadrilateral sum to 180 degrees; exterior angle equals interior opposite angle."},
+      {"code": "2I", "title": "Tangents to a Circle (10A)", "focus": "Tangent perpendicular to radius, two tangents from an external point are equal, and alternate segment theorem."},
+      {"code": "2J", "title": "Intersecting Chords, Secants and Tangents (10A)", "focus": "Power of a point: intersecting chords theorem, two secants theorem, and tangent-secant theorem."}
+    ]
+  },
+  {
+    "chapter_num": 3,
+    "chapter_title": "Indices and Surds",
+    "subtopics": [
+      {"code": "3A", "title": "Irrational Numbers Including Surds (10A)", "focus": "Rational vs irrational numbers, simplifying surds using square factors, and expressing entire surds."},
+      {"code": "3B", "title": "Adding and Subtracting Surds (10A)", "focus": "Simplifying surds first and collecting like surds."},
+      {"code": "3C", "title": "Multiplying and Dividing Surds (10A)", "focus": "Products and quotients of surds, expanding brackets with surds, and difference of two squares with surds."},
+      {"code": "3D", "title": "Rationalising the Denominator (10A)", "focus": "Rationalising monomial surd denominators and binomial surd denominators using conjugates."},
+      {"code": "3E", "title": "Reviewing Index Laws", "focus": "Multiplication, division, power of a power, product/quotient powers, and zero index law."},
+      {"code": "3F", "title": "Negative Indices", "focus": "Converting negative indices to positive indices and simplifying algebraic expressions with negative powers."},
+      {"code": "3G", "title": "Scientific Notation", "focus": "Writing very large and very small numbers in scientific notation, significant figures, and standard form calculations."},
+      {"code": "3H", "title": "Rational Indices (10A)", "focus": "Evaluating and simplifying fractional indices a^(1/n) and a^(m/n) and converting between surd and index form."},
+      {"code": "3I", "title": "Exponential Equations (10A)", "focus": "Solving exponential equations by equating indices with a common prime base."},
+      {"code": "3J", "title": "Graphs of Exponentials", "focus": "Sketching y = a^x, y = -a^x, y = a^(-x), vertical translations, horizontal asymptotes, and y-intercepts."},
+      {"code": "3K", "title": "Exponential Growth and Decay", "focus": "Modelling population growth, radioactive decay, and depreciation using A = A0(1 +/- r)^t."},
+      {"code": "3L", "title": "Compound Interest", "focus": "Compound interest formula A = P(1 + r/n)^(nt), comparing compounding periods, and finding total interest."},
+      {"code": "3M", "title": "Comparing Simple and Compound Interest", "focus": "Contrasting linear simple interest growth against exponential compound interest growth over time."}
+    ]
+  },
+  {
+    "chapter_num": 4,
+    "chapter_title": "Trigonometry",
+    "subtopics": [
+      {"code": "4A", "title": "Trigonometric Ratios", "focus": "Sine, cosine, and tangent ratios in right-angled triangles and solving for unknown side lengths."},
+      {"code": "4B", "title": "Finding Unknown Angles", "focus": "Using inverse trigonometric functions (sin^-1, cos^-1, tan^-1) to find acute angles in right triangles."},
+      {"code": "4C", "title": "Applications Using Angles of Elevation and Depression", "focus": "Modelling multi-step elevation and depression word problems with right-angled triangle diagrams."},
+      {"code": "4D", "title": "Bearings", "focus": "True bearings (three-figure bearings) and compass bearings applied to navigation and distance problems."},
+      {"code": "4E", "title": "Applications in Three Dimensions (10A)", "focus": "Finding lengths and angles in 3D prisms, pyramids, and inclined planes using Pythagoras and right-triangle trigonometry."},
+      {"code": "4F", "title": "The Sine Rule (10A)", "focus": "Using a/sin(A) = b/sin(B) = c/sin(C) for non-right triangles, including the ambiguous case."},
+      {"code": "4G", "title": "The Cosine Rule (10A)", "focus": "Using c^2 = a^2 + b^2 - 2ab*cos(C) to find unknown sides and angles in non-right triangles."},
+      {"code": "4H", "title": "Area of a Triangle (10A)", "focus": "Calculating triangle area using Area = 1/2 * ab * sin(C) and solving composite polygon area problems."},
+      {"code": "4I", "title": "The Unit Circle (10A)", "focus": "Defining sin(theta), cos(theta), and tan(theta) for angles 0 to 360 degrees across all four quadrants using symmetry."},
+      {"code": "4J", "title": "Exact Values and Radian Measure (10A)", "focus": "Converting degrees to radians and exact trig values for 0, 30, 45, 60, 90 degrees and multiples."},
+      {"code": "4K", "title": "Graphs of Trigonometric Functions (10A)", "focus": "Sketching y = sin(x), y = cos(x), and y = tan(x), identifying amplitude, period, and solving basic trig equations."}
+    ]
+  },
+  {
+    "chapter_num": 5,
+    "chapter_title": "Quadratic Expressions and Equations",
+    "subtopics": [
+      {"code": "5A", "title": "Expanding Expressions", "focus": "Expanding binomial products (FOIL), perfect squares (a +/- b)^2, and difference of two squares (a + b)(a - b)."},
+      {"code": "5B", "title": "Factorising Expressions", "focus": "Factorising using HCF, grouping in pairs, and difference of two squares (including surd factors in 10A)."},
+      {"code": "5C", "title": "Factorising Monic Quadratic Trinomials", "focus": "Factorising x^2 + bx + c by finding two numbers with product c and sum b, including first taking out a common factor."},
+      {"code": "5D", "title": "Factorising Non-Monic Quadratic Trinomials (10A)", "focus": "Factorising ax^2 + bx + c (a != 1) using decomposition (splitting the middle term) or cross-method."},
+      {"code": "5E", "title": "Factorising by Completing the Square", "focus": "Rewriting x^2 + bx + c in turning-point form (x + h)^2 + k and factorising over real numbers."},
+      {"code": "5F", "title": "Solving Quadratic Equations Using Factorisation", "focus": "Applying the Null Factor Law to solve factorised, standard, and non-monic quadratic equations."},
+      {"code": "5G", "title": "Applications of Quadratics", "focus": "Setting up and solving quadratic equations for area, perimeter, consecutive integers, and projectile height."},
+      {"code": "5H", "title": "Solving Quadratic Equations by Completing the Square", "focus": "Solving monic and non-monic quadratic equations in exact surd form via completing the square."},
+      {"code": "5I", "title": "Solving Quadratic Equations Using the Quadratic Formula", "focus": "Applying x = (-b +/- sqrt(b^2 - 4ac)) / (2a) and using the discriminant Delta = b^2 - 4ac to determine number of real solutions."}
+    ]
+  },
+  {
+    "chapter_num": 6,
+    "chapter_title": "Measurement",
+    "subtopics": [
+      {"code": "6A", "title": "Reviewing Length and Perimeter", "focus": "Metric unit conversions, perimeter of composite shapes, and arc length l = (theta/360) * 2*pi*r."},
+      {"code": "6B", "title": "Pythagoras Theorem in Three Dimensions (10A)", "focus": "Finding space diagonals of rectangular prisms, slant heights of pyramids/cones, and 3D distances."},
+      {"code": "6C", "title": "Reviewing Area", "focus": "Areas of triangles, parallelograms, trapeziums, rhombuses, kites, circles, sectors, and composite shapes."},
+      {"code": "6D", "title": "Surface Area of Prisms and Cylinders", "focus": "Total surface area (TSA) of right prisms, cylinders, and composite solids with open/closed faces."},
+      {"code": "6E", "title": "Surface Area of Pyramids and Cones (10A)", "focus": "TSA of right square/rectangular pyramids and right circular cones (TSA = pi*r^2 + pi*r*s)."},
+      {"code": "6F", "title": "Volume of Prisms and Cylinders", "focus": "Capacity conversions (mL, L, cm^3, m^3) and volume V = A*h of prisms, cylinders, and hollow pipes."},
+      {"code": "6G", "title": "Volume of Pyramids and Cones (10A)", "focus": "Volume V = (1/3)*A*h of pyramids, cones, and frustums."},
+      {"code": "6H", "title": "Surface Area and Volume of Spheres (10A)", "focus": "Surface area TSA = 4*pi*r^2 and volume V = (4/3)*pi*r^3 of spheres, hemispheres, and composite capsules."},
+      {"code": "6I", "title": "Limits of Accuracy", "focus": "Precision, absolute error (+/- 0.5 unit), upper and lower bounds of measurement, and percentage error."}
+    ]
+  },
+  {
+    "chapter_num": 7,
+    "chapter_title": "Parabolas and Other Graphs",
+    "subtopics": [
+      {"code": "7A", "title": "Exploring Parabolas", "focus": "Basic parabola y = x^2, vertex, axis of symmetry, dilations y = ax^2, reflections y = -ax^2, and vertical translations."},
+      {"code": "7B", "title": "Sketching Parabolas Using Transformations", "focus": "Sketching y = a(x - h)^2 + k by identifying turning point (h, k), dilation/reflection, and y- and x-intercepts."},
+      {"code": "7C", "title": "Sketching Parabolas Using Factorisation", "focus": "Finding x-intercepts via Null Factor Law, axis of symmetry x = (r1 + r2)/2, turning point, and y-intercept."},
+      {"code": "7D", "title": "Sketching Parabolas by Completing the Square", "focus": "Converting y = x^2 + bx + c into turning-point form to sketch parabolas and state domain/range."},
+      {"code": "7E", "title": "Sketching Parabolas Using the Quadratic Formula", "focus": "Using x = -b/(2a) for the axis of symmetry, quadratic formula for exact x-intercepts, and discriminant checks."},
+      {"code": "7F", "title": "Applications of Parabolas", "focus": "Modelling parabolic arches, bridges, water jets, and maximising/minimising area or profit."},
+      {"code": "7G", "title": "Intersection of Lines and Parabolas (10A)", "focus": "Finding intersection points algebraically and using the discriminant to classify 0, 1 (tangent), or 2 intersections."},
+      {"code": "7H", "title": "Graphs of Circles", "focus": "Circle equation (x - h)^2 + (y - k)^2 = r^2, finding centre and radius (including completing the square), and semi-circles."},
+      {"code": "7I", "title": "Graphs of Hyperbolas", "focus": "Rectangular hyperbolas y = a/(x - h) + k, vertical and horizontal asymptotes, intercepts, and reflections."},
+      {"code": "7J", "title": "Further Transformations of Graphs (10A)", "focus": "Translating and dilating circles, hyperbolas, and exponential curves and determining equations from transformed graphs."},
+      {"code": "7K", "title": "Direct and Inverse Proportion", "focus": "Formulating k in direct variation (y = kx, y = kx^2) and inverse variation (y = k/x, y = k/x^2) and solving problems."},
+      {"code": "7L", "title": "Functions and Function Notation (10A)", "focus": "Vertical line test, evaluating f(x) and f(a + h), domain, range, and one-to-one vs many-to-one relations."},
+      {"code": "7M", "title": "Inverse Functions (10A)", "focus": "Reflection across y = x, finding f^-1(x) by swapping x and y, and matching domain/range of f and f^-1."}
+    ]
+  },
+  {
+    "chapter_num": 8,
+    "chapter_title": "Probability",
+    "subtopics": [
+      {"code": "8A", "title": "Reviewing Probability", "focus": "Sample spaces, theoretical vs experimental probability, complementary events P(A') = 1 - P(A), and expected frequency."},
+      {"code": "8B", "title": "Unions and Intersections", "focus": "Venn diagrams, two-way tables, mutually exclusive events, and the Addition Rule P(A U B) = P(A) + P(B) - P(A n B)."},
+      {"code": "8C", "title": "Conditional Probability", "focus": "Calculating P(A | B) = P(A n B) / P(B) from Venn diagrams, two-way tables, and reduced sample spaces."},
+      {"code": "8D", "title": "Two-Step Experiments Using Tables", "focus": "Constructing grids/arrays for two-step experiments with and without replacement and finding compound probabilities."},
+      {"code": "8E", "title": "Using Tree Diagrams", "focus": "Weighted probability tree diagrams for multi-stage experiments with and without replacement."},
+      {"code": "8F", "title": "Independent Events", "focus": "Testing independence via P(A n B) = P(A)*P(B) or P(A | B) = P(A) and contrasting with mutually exclusive events."},
+      {"code": "8G", "title": "Counting Principles and Factorial Notation (10A)", "focus": "Multiplication principle, factorials n!, permutations nPr, and combinations nCr in probability."}
+    ]
+  },
+  {
+    "chapter_num": 9,
+    "chapter_title": "Statistics",
+    "subtopics": [
+      {"code": "9A", "title": "Collecting and Using Data", "focus": "Types of data (categorical nominal/ordinal, numerical discrete/continuous), sampling methods, and identifying bias."},
+      {"code": "9B", "title": "Reviewing Statistical Graphs", "focus": "Histograms, stem-and-leaf plots, back-to-back stem plots, and describing distribution shape (symmetric, positively/negatively skewed)."},
+      {"code": "9C", "title": "Summary Statistics", "focus": "Calculating mean, median, mode, range, quartiles (Q1, Q3), and interquartile range (IQR) for raw and frequency data."},
+      {"code": "9D", "title": "Box Plots", "focus": "Five-number summary, identifying outliers using Q1 - 1.5*IQR and Q3 + 1.5*IQR, and comparing parallel box plots."},
+      {"code": "9E", "title": "Standard Deviation (10A)", "focus": "Measuring spread around the mean using population/sample standard deviation and interpreting low vs high variability."},
+      {"code": "9F", "title": "Time-Series Data", "focus": "Plotting time-series graphs, identifying upward/downward trends, seasonal fluctuations, and making forecasts."},
+      {"code": "9G", "title": "Bivariate Data and Scatter Plots", "focus": "Explanatory vs response variables, describing direction, form (linear/non-linear), and strength of correlation."},
+      {"code": "9H", "title": "Line of Best Fit by Eye", "focus": "Drawing a line of best fit through the mean point (x_bar, y_bar), finding its equation, and distinguishing interpolation vs extrapolation."},
+      {"code": "9I", "title": "Linear Regression Using Technology (10A)", "focus": "Interpreting least-squares regression equations y = bx + a, correlation coefficient r, and coefficient of determination r^2."}
+    ]
+  },
+  {
+    "chapter_num": 10,
+    "chapter_title": "Logarithms and Polynomials",
+    "subtopics": [
+      {"code": "10A", "title": "Introducing Logarithms (10A)", "focus": "Converting between index form a^x = y and logarithmic form log_a(y) = x and evaluating exact logarithms."},
+      {"code": "10B", "title": "Laws of Logarithms (10A)", "focus": "Applying log_a(xy) = log_a(x) + log_a(y), log_a(x/y) = log_a(x) - log_a(y), and log_a(x^n) = n*log_a(x)."},
+      {"code": "10C", "title": "Solving Exponential Equations Using Logarithms (10A)", "focus": "Using base-10 or natural logarithms and the change-of-base rule to solve a^x = b."},
+      {"code": "10D", "title": "Introducing Polynomials (10A)", "focus": "Polynomial notation P(x), degree, leading term/coefficient, constant term, and evaluating P(a)."},
+      {"code": "10E", "title": "Expanding and Simplifying Polynomials (10A)", "focus": "Adding, subtracting, and multiplying higher-degree polynomials and equating coefficients."},
+      {"code": "10F", "title": "Division of Polynomials (10A)", "focus": "Polynomial long division by linear divisors (x - a) and expressing P(x) = (x - a)Q(x) + R."},
+      {"code": "10G", "title": "The Remainder and Factor Theorems (10A)", "focus": "Finding remainders via P(a), testing linear factors (x - a) or (ax - b), and finding unknown coefficients."},
+      {"code": "10H", "title": "Solving Polynomial Equations (10A)", "focus": "Factorising cubic and quartic polynomials using the Factor Theorem and solving P(x) = 0."},
+      {"code": "10I", "title": "Graphs of Polynomials (10A)", "focus": "Sketching basic cubics y = a(x - h)^3 + k, factorised cubics/quartics, repeated roots (touching vs crossing), and end behaviour."}
+    ]
+  },
+  {
+    "chapter_num": 11,
+    "chapter_title": "Algorithmic Thinking",
+    "subtopics": [
+      {"code": "11A", "title": "Flowcharts and Pseudocode", "focus": "Tracing sequence, selection (IF/ELSE), and iteration (WHILE/FOR loops) in flowcharts and pseudocode."},
+      {"code": "11B", "title": "Algorithms in Number Theory and Algebra", "focus": "Designing and tracing algorithms for prime testing, Euclidean GCD, and evaluating polynomials (Horner's method)."},
+      {"code": "11C", "title": "Numerical Approximation Algorithms", "focus": "Bisection method for locating roots of equations and iterative approximation loops."},
+      {"code": "11D", "title": "Simulation and Monte Carlo Algorithms", "focus": "Using random number generation in algorithms to estimate probabilities and geometric areas."}
+    ]
+  }
+]
