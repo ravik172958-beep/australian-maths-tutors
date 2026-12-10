@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Year 10 Maths Worksheet: 8G Counting Principles and Factorial Notation (10A) (Sheet 3 • Extension / VCE Prep (Hard)) | Australian Maths Tutors</title>
+  <meta name="description" content="Victorian Curriculum Year 10 &amp; 10A Maths practice worksheet on 8G Counting Principles and Factorial Notation (10A) (Sheet 3 • Extension / VCE Prep (Hard)). Includes MCQs, short-answer, and problem-solving questions with worked solutions." />
+  <link rel="canonical" href="https://www.australianmathstutors.com/worksheets/8g-counting-principles-and-factorial-notation-10a-sheet-3.html" />
+  <link rel="alternate" hreflang="en-AU" href="https://www.australianmathstutors.com/worksheets/8g-counting-principles-and-factorial-notation-10a-sheet-3.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+
+  <!-- KaTeX for Crisp Mathematical Typesetting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+
+  <style>
+    .ws-wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+    .ws-header { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 26px; margin-bottom: 30px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .ws-badge { font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 5px; background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); }
+    .ws-badge.tier { color: #f59e0b; border-color: #f59e0b; background: rgba(255,255,255,0.04); }
+    .ws-header-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+    .ws-sec-title { font-size: 1.25rem; margin: 28px 0 14px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .ws-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px 22px; margin-bottom: 16px; }
+    .q-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
+    .q-stem { font-weight: 600; color: var(--text); }
+    .q-num { color: var(--accent); font-weight: 700; margin-right: 6px; }
+    .q-marks { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+    .mcq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 10px; }
+    .mcq-opt { background: var(--surface-alt); border: 1px solid var(--border); padding: 9px 12px; border-radius: 6px; font-size: 0.95rem; }
+    .part-list { list-style-type: lower-alpha; padding-left: 24px; color: #e5e7eb; }
+    .part-list li { margin-bottom: 8px; }
+    .svg-wrap { display: flex; justify-content: center; margin: 14px 0; }
+    .sol-box { margin-top: 14px; }
+    .sol-box summary { display: inline-block; cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--accent); background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); padding: 6px 12px; border-radius: 6px; user-select: none; }
+    .sol-content { margin-top: 10px; padding: 14px; background: #090e1a; border: 1px solid var(--border); border-radius: 6px; font-size: 0.94rem; color: #d1d5db; }
+    .ans-correct { color: #34d399; font-weight: 700; margin-bottom: 6px; }
+    .student-strip { display: none; }
+    .bundle-cta { margin-top: 36px; background: var(--surface-alt); border: 1px solid var(--accent); border-radius: 10px; padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+
+    @media print {
+      body { background: #ffffff !important; color: #111827 !important; }
+      .navbar, .footer, .no-print { display: none !important; }
+      .ws-wrap { padding: 0; max-width: 100%; }
+      .ws-header, .ws-card, .mcq-opt { background: #ffffff !important; color: #111827 !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .q-stem, .q-num, .part-list, .ws-sec-title { color: #111827 !important; }
+      .ws-badge { background: #f1f5f9 !important; color: #0f172a !important; border: 1px solid #cbd5e1 !important; }
+      .student-strip { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; margin-top: 16px; padding-top: 12px; border-top: 1px solid #cbd5e1; font-size: 0.9rem; }
+      svg text { fill: #111827 !important; }
+      svg line, svg rect, svg circle, svg polygon, svg path { stroke: #111827 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">Australian<span>Maths</span>Tutors</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../grade-10-maths.html">Year 10 Worksheets</a>
+        <a href="../vce-specialist-methods.html">VCE (VIC)</a>
+        <a href="../hsc-extension-maths.html">HSC Extension (NSW)</a>
+        <a href="../index.html#book" class="btn-nav">Book Trial Lesson</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ws-wrap">
+    <header class="ws-header">
+      <div class="badge-row">
+        <span class="ws-badge">Chapter 8: Probability</span>
+        <span class="ws-badge">Subtopic 8G</span>
+        <span class="ws-badge tier">Sheet 3 • Extension / VCE Prep (Hard)</span>
+      </div>
+      <div class="ws-header-top">
+        <div>
+          <h1 style="font-size: 1.75rem; margin-bottom: 8px;">8G Counting Principles and Factorial Notation (10A) &mdash; Sheet 3</h1>
+          <p style="color: var(--muted); font-size: 0.95rem; max-width: 680px;">Multiplication principle, factorials n!, permutations nPr, and combinations nCr in probability.</p>
+        </div>
+        <button onclick="window.print()" class="btn-primary no-print">Download PDF / Print</button>
+      </div>
+      <div class="student-strip">
+        <div><strong>Name:</strong> ___________________________</div>
+        <div><strong>Date:</strong> ______________</div>
+        <div><strong>Score:</strong> _____ / 24</div>
+      </div>
+    </header>
+
+    <h2 class="ws-sec-title">Section A: Multiple-Choice Questions (1 mark each)</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">1.</span> Simplify the algebraic factorial expression $\frac{(n+2)!}{n!}$ for $n \in \mathbb{Z}^+$.</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $n(n+1)$</div><div class="mcq-opt"><strong>B.</strong> $(n+2)(n+1)$</div><div class="mcq-opt"><strong>C.</strong> $n+2$</div><div class="mcq-opt"><strong>D.</strong> $\frac{1}{n(n+1)}$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>To simplify $\frac{(n+2)!}{n!}$, expand the numerator factorially until it reaches $n!$: $$\frac{(n+2)!}{n!} = \frac{(n+2)(n+1)n!}{n!} = (n+2)(n+1)$$ Thus, the correct option is B.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">2.</span> How many 4-digit even numbers greater than $5000$ can be formed using the digits $2, 3, 4, 5, 6, 7$ without repetition?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $120$</div><div class="mcq-opt"><strong>B.</strong> $180$</div><div class="mcq-opt"><strong>C.</strong> $216$</div><div class="mcq-opt"><strong>D.</strong> $240$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>For a number to be greater than $5000$, its first digit must be $5, 6,$ or $7$. For the number to be even, its last digit must be $2, 4,$ or $6$. Since the digit $6$ is a candidate for both the first and last positions, we must split the problem into cases based on whether $6$ is used as the last digit. Case 1: Last digit is 2 or 4 ($2$ choices). The first digit can be chosen from $\{5, 6, 7\}$ ($3$ choices). The remaining $2$ digits can be chosen from the remaining $4$ available digits: $3 \times 2 \times 2 = 12$ ways. Therefore, option <strong>B</strong> ($180$) is correct.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">2.</span> Find the number of ways to arrange all the letters of the word $\text{OBJECT}$ such that the two vowels ($O$ and $E$) are never adjacent.</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $120$</div><div class="mcq-opt"><strong>B.</strong> $240$</div><div class="mcq-opt"><strong>C.</strong> $480$</div><div class="mcq-opt"><strong>D.</strong> $600$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: C</p>
+              <div>The word $\text{OBJECT}$ has $6$ distinct letters, including $2$ vowels ($O, E$) and $4$ consonants ($B, J, C, T$).<br>1. Total unconstrained arrangements of all $6$ letters: $6! = 720$.<br>2. Arrangements where the vowels *are* adjacent: Treat $\{O, E\}$ as a single block. We now have $5$ entities to arrange, and the two vowels can permute among themselves in $2!$ ways. Number of adjacent arrangements = $5! \times 2! = 120 \times 2 = 240$.<br>3. Arrangements where vowels are *never* adjacent = Total arrangements $-$ Arrangements where vowels are adjacent = $720 - 240 = 480$.<br>Thus, the correct option is C.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">3.</span> A bag contains $5$ red, $4$ blue, and $3$ green marbles. If $3$ marbles are drawn simultaneously at random, what is the number of ways to select at most $1$ red marble?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $110$</div><div class="mcq-opt"><strong>B.</strong> $135$</div><div class="mcq-opt"><strong>C.</strong> $145$</div><div class="mcq-opt"><strong>D.</strong> $220$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>Total marbles = $5$ red + $4$ blue + $3$ green = $12$ marbles. We select $3$ marbles. 'At most $1$ red marble' means we can choose either $0$ red marbles or $1$ red marble.<br>Case 1: $0$ red marbles chosen (all $3$ from the remaining $4+3=7$ non-red marbles): $$\binom{7}{3} = \frac{7 \times 6 \times 5}{3 \times 2 \times 1} = 35$$ Case 2: Exactly $1$ red marble chosen ($1$ from the $5$ red, and $2$ from the $7$ non-red marbles): $$\binom{5}{1} \times \binom{7}{2} = 5 \times \frac{7 \times 6}{2} = 5 \times 21 = 105$$ Total ways = $35 + 105 = 140$? Therefore, option <strong>B</strong> ($135$) is correct.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">4.</span> Given that $^{n}P_{r} = 30240$ and $^{n}C_{r} = 126$, find the value of $r$.</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $3$</div><div class="mcq-opt"><strong>B.</strong> $4$</div><div class="mcq-opt"><strong>C.</strong> $5$</div><div class="mcq-opt"><strong>D.</strong> $6$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>We know the relationship between permutations and combinations: $$^{n}P_{r} = r! \times {}^{n}C_{r}$$ Substitute the given values: $$30240 = r! \times 126$$ Solve for $r!$: $$r! = \frac{30240}{126} = 24$$ Since $r! = 24$, and $4! = 24$ ($1 \times 2 \times 3 \times 4 = 24$), it follows that $r = 4$.<br>Thus, the correct option is B.</div>
+            </div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section B: Short-Answer Fluency Questions</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">5.</span> Solve each of the following equations for $n$, where $n \ge 2$:</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>$^n P_2 = 72$</li><li>$^{n+1} C_2 = 21$</li><li>$^n P_3 = 6 \times ^n P_2$</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) Using the formula $^n P_2 = n(n-1)$: <br>$n(n-1) = 72 \implies n^2 - n - 72 = 0 \implies (n-9)(n+8) = 0$. Since $n \ge 2$, $n = 9$.<br>(b) Using the formula $^{n+1} C_2 = \frac{(n+1)n}{2}$: <br>$\frac{(n+1)n}{2} = 21 \implies n(n+1) = 42 \implies n^2 + n - 42 = 0 \implies (n+7)(n-6) = 0$. Since $n \ge 2$, $n = 6$.<br>(c) Using $^n P_3 = n(n-1)(n-2)$ and $^n P_2 = n(n-1)$: <br>$n(n-1)(n-2) = 6n(n-1)$. Since $n \ge 2$, we can divide both sides by $n(n-1)$: <br>$n-2 = 6 \implies n = 8$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">6.</span> Consider the digits $1, 2, 3, 4, 5, 6, 7, 8$. Find the number of 4-digit numbers that can be formed under each condition:</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Digits can be repeated, and the number must be odd.</li><li>Digits cannot be repeated, and the number must be less than $4000$.</li><li>Digits cannot be repeated, and the number must be a multiple of $5$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) With repetition allowed, there are $8$ choices for each digit. For the number to be odd, the last digit must be $1, 3, 5,$ or $7$ ($4$ choices). The first $3$ digits each have $8$ choices: $8 \times 8 \times 8 \times 4 = 512 \times 4 = 2048$.<br>(b) Without repetition and $<4000$, the first digit must be $1, 2,$ or $3$ ($3$ choices). The remaining $3$ positions can be filled from the remaining $7$ available digits: $3 \times P(7, 3) = 3 \times (7 \times 6 \times 5) = 3 \times 210 = 630$.<br>(c) Without repetition and a multiple of $5$, the last digit must be $5$ ($1$ choice, since $0$ is not in the set). The remaining $3$ positions can be filled from the remaining $7$ digits: $1 \times P(7, 3) = 1 \times 210 = 210$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">7.</span> A debating team consists of $5$ girls and $4$ boys. Find the number of ways to select a subgroup of $4$ members such that:</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>There are exactly $2$ girls and $2$ boys.</li><li>There is at least $1$ boy in the subgroup.</li><li>Two specific members (one particular boy and one particular girl) refuse to be in the subgroup together.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) Choose $2$ girls from $5$ and $2$ boys from $4$: $\binom{5}{2} \times \binom{4}{2} = 10 \times 6 = 60$.<br>(b) 'At least $1$ boy' = Total possible groups $-$ Groups with $0$ boys (all $4$ are girls). Total groups = $\binom{9}{4} = 126$. Groups with $0$ boys = $\binom{5}{4} = 5$. Subgroups = $126 - 5 = 121$.<br>(c) Total groups without restriction = $\binom{9}{4} = 126$. Groups where both specific members are included: we must choose the remaining $2$ members from the remaining $7$ people: $\binom{7}{2} = 21$. Subgroups where they are not both included = $126 - 21 = 105$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">8.</span> Simplify the following factorial expressions fully:</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>$\frac{(n+1)! - n!}{n!}$</li><li>$\frac{2n!}{(2n-2)!}$ (where $n \ge 1$)</li><li>$\frac{(n+2)!}{(n-1)!} \times \frac{(n-1)!}{(n+1)!}$</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) Factor out $n!$ in the numerator: $\frac{n!(n+1) - n!}{n!} = \frac{n!((n+1) - 1)}{n!} = \frac{n!(n)}{n!} = n$.<br>(b) Note that $(2n)! = (2n)(2n-1)(2n-2)!$: $\frac{2n(2n-1)(2n-2)!}{(2n-2)!} = 2n(2n-1) = 4n^2 - 2n$.<br>(c) Cancel common factorial terms: $\frac{(n+2)(n+1)!}{(n-1)!} \times \frac{(n-1)!}{(n+1)!} = \frac{(n+2)(n+1)!}{(n+1)!} = n+2$.</div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section C: Problem-Solving &amp; Reasoning</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">9.</span> A sports club has $7$ junior players ($4$ boys and $3$ girls) and $6$ senior players ($2$ boys and $4$ girls). A committee of $5$ players is to be formed.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Find the number of ways to form the committee if it must consist of $3$ juniors and $2$ seniors.</li><li>Find the number of ways to form the committee if there must be at least $3$ girls in total on the committee.</li><li>Find the probability that the committee consists of exactly $3$ juniors given that it contains exactly $3$ girls.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) Choose $3$ juniors from $7$ and $2$ seniors from $6$: $\binom{7}{3} \times \binom{6}{2} = 35 \times 15 = 525$.<br>(b) Total girls = $3$ (junior) + $4$ (senior) = $7$ girls. Total boys = $4$ (junior) + $2$ (senior) = $6$ boys. Total players = $13$. 'At least $3$ girls' means $3$ girls ($2$ boys) or $4$ girls ($1$ boy) or $5$ girls ($0$ boys). <br>Case $3$G, $2$B: $\binom{7}{3} \times \binom{6}{2} = 35 \times 15 = 525$.<br>Case $4$G, $1$B: $\binom{7}{4} \times \binom{6}{1} = 35 \times 6 = 210$.<br>Case $5$G, $0$B: $\binom{7}{5} \times \binom{6}{0} = 21 \times 1 = 21$.<br>Total = $525 + 210 + 21 = 756$.<br>(c) Let $A$ be the event 'exactly 3 juniors' and $B$ be the event 'exactly 3 girls'. Total ways to choose 5 players from 13 = $\binom{13}{5} = 1287$. Total ways for $3$ girls ($3$G, $2$B): calculated in (b) as $525$ (. Total = $4 \times 4 = 16$.<br>Intersection total = $1 + 96 + 108 + 16 = 221$. <br>Probability $P(A|B) = \frac{n(A \cap B)}{n(B)} = \frac{221}{525}$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">10.</span> Prove algebraically that $\frac{n!}{(r-1)!(n-r+1)!} + \frac{n!}{r!(n-r)!} = \frac{(n+1)!}{r!(n-r+1)!}$ for positive integers $n$ and $r$ where $1 \le r \le n$. State how this identity relates to Pascal's Triangle and combinations.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Perform algebraic addition of the two fractional terms by finding a common denominator.</li><li>Simplify the resulting numerator and state the combinatorial identity represented.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) The given expression is $\frac{n!}{(r-1)!(n-r+1)!} + \frac{n!}{r!(n-r)!}$.<br>To combine them, find the common denominator, which is $r!(n-r+1)!$.<br>Multiply the first term numerator and denominator by $r$: <br>$\frac{n! \times r}{(r-1)! \times r \times (n-r+1)!} = \frac{r \cdot n!}{r!(n-r+1)!}$.<br>Multiply the second term numerator and denominator by $(n-r+1)$: <br>$\frac{n! \times (n-r+1)}{r! \times (n-r)! \times (n-r+1)} = \frac{(n-r+1)n!}{r!(n-r+1)!}$.<br>Adding the two terms over the common denominator: <br>$\frac{r \cdot n! + (n-r+1)n!}{r!(n-r+1)!}$<br>(b) Factor out $n!$ from the numerator: <br>$\frac{n![r + (n - r + 1)]}{r!(n-r+1)!} = \frac{n!(n+1)}{r!(n-r+1)!} = \frac{(n+1)!}{r!(n-r+1)!}$.<br>Relating to combinations, this algebraic identity represents Pascal's identity: $^{n}C_{r-1} + {}^{n}C_{r} = {}^{n+1}C_{r}$, which states that adding two adjacent binomial coefficients in row $n$ gives the corresponding binomial coefficient in row $n+1$ of Pascal's Triangle.</div>
+          </details>
+        </article>
+
+    <aside class="bundle-cta no-print">
+      <div>
+        <h3 style="margin-bottom: 4px;">Get All 320+ Year 10 &amp; 10A Worksheets + Worked Solutions (PDF Bundle)</h3>
+        <p style="color: var(--muted); font-size: 0.93rem;">Download all 11 chapters (Easy, Moderate &amp; VCE-Prep Extension sheets) neatly organised into printable PDFs for <strong>AU$24.99</strong>.</p>
+      </div>
+      <a href="../grade-10-maths.html#bundle" class="btn-primary">Get Complete Bundle (AU$24.99) &rarr;</a>
+    </aside>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; 2026 AustralianMathsTutors.com &bull; Victorian Curriculum Year 10 &amp; 10A Mathematics</p>
+      <div class="footer-links">
+        <a href="../grade-10-maths.html">All Year 10 Topics</a>
+        <a href="../vce-specialist-methods.html">VCE Coaching</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

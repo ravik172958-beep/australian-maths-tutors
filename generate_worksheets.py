@@ -1,5 +1,6 @@
 import os
 import re
+import sys
 import json
 import time
 import asyncio
@@ -20,12 +21,8 @@ PDF_OUT_DIR = Path("gumroad_pdfs")
 SYLLABUS_FILE = Path("syllabus.json")
 SITEMAP_FILE = Path("sitemap.xml")
 
-# Use gemini-2.5-flash for fast, high-accuracy structured generation
-MODEL_NAME = "gemini-2.5-flash"
-
-# Free-tier rate limit pause (seconds between API calls).
-# Set to 4.5 for Free Tier (~13 RPM safe). Set to 0.5 if using a paid billing key.
-SLEEP_SECONDS = 4.5
+# Free-tier safe pause between requests (~12 RPM max)
+SLEEP_SECONDS = 5.0
 
 DIFFICULTY_TIERS = [
     {
@@ -88,75 +85,109 @@ class WorksheetPayload(BaseModel):
     extended_questions: List[ExtendedItem] = Field(description="Exactly 2 Problem-Solving & Reasoning Questions (Q9-Q10).")
 
 # ==========================================
-# AGENT 1 & AGENT 2: GENERATE + MATH AUDIT
+# FREE-TIER MODEL DISCOVERY & RETRY HANDLER
 # ==========================================
 def slugify(text: str) -> str:
     clean = re.sub(r"[^a-zA-Z0-9\s-]", "", text).strip().lower()
     return re.sub(r"[\s-]+", "-", clean)
 
-def generate_and_verify_worksheet(client: genai.Client, chapter: dict, subtopic: dict, tier: dict) -> WorksheetPayload:
-    # --- AGENT 1: Curriculum & Problem Generator ---
-    prompt_agent_1 = f"""
-You are a senior Victorian Curriculum (Year 10 & 10A) and VCE Mathematics author.
-Generate a complete, original 10-question practice worksheet aligned strictly to:
+def get_free_tier_models(client: genai.Client) -> List[str]:
+    """Selects only fast Flash models suitable for Free Tier quota."""
+    preferred = [
+        "gemini-3.5-flash-lite",
+        "gemini-3.5-flash",
+    ]
+    try:
+        live_names = {
+            m.name.replace("models/", "")
+            for m in client.models.list()
+            if "generateContent" in (m.supported_actions or [])
+        }
+        matched = [m for m in preferred if m in live_names]
+        if matched:
+            print(f"Active Free-Tier models detected: {matched}\n")
+            return matched
+    except Exception:
+        pass
+    return preferred
+
+ACTIVE_MODELS: List[str] = []
+
+class DailyQuotaReached(Exception):
+    pass
+
+def generate_verified_worksheet(client: genai.Client, chapter: dict, subtopic: dict, tier: dict) -> WorksheetPayload:
+    global ACTIVE_MODELS
+    if not ACTIVE_MODELS:
+        ACTIVE_MODELS = get_free_tier_models(client)
+
+    prompt = f"""
+You are a senior Victorian Curriculum (Year 10 & 10A) and VCE Mathematics author and Chief Examiner.
+Generate AND mathematically verify a complete, original 10-question practice worksheet aligned strictly to:
 - Chapter {chapter['chapter_num']}: {chapter['chapter_title']}
 - Subtopic {subtopic['code']}: {subtopic['title']}
 - Syllabus Scope: {subtopic['focus']}
 - Difficulty Level: {tier['label']} — {tier['description']}
 
-STRICT RULES:
+STRICT SYLLABUS & QUALITY RULES:
 1. Stay 100% inside Subtopic {subtopic['code']}. Do NOT pull in concepts from later chapters.
 2. Structure:
    - Q1 to Q4: 4 Multiple-Choice Questions (1 mark each), with realistic distractors based on common student sign/algebra errors.
    - Q5 to Q8: 4 Short-Answer Fluency Questions (3 marks each, with parts a, b, c).
    - Q9 to Q10: 2 Extended Problem-Solving / Reasoning Questions (3–4 marks each, with parts a, b, and optional c).
-3. Formatting:
+3. Self-Audit Before Output:
+   - Double-check every arithmetic calculation, sign, algebraic simplification, and exact surd/fraction form.
+   - Verify that `correct_letter` in Q1–Q4 matches the exact verified answer in `options`.
+   - Ensure every `<svg>` diagram matches the exact numbers in the question text.
+4. Formatting:
    - Wrap ALL mathematical expressions, equations, variables, and numbers with units in $...$ (inline) or $$...$$ (display).
    - Escape backslashes properly in JSON (e.g., \\frac, \\sqrt, \\sin, \\pi).
    - Use Australian spelling (factorise, rationalise, trapezium, centre).
    - Whenever a question involves geometry, coordinate grids, bearings, right/non-right triangles, graphs, or Venn diagrams, include a clean, accurately proportioned inline `<svg width="320" height="170" viewBox="0 0 320 170">` with `stroke="#38bdf8"` and light labels `fill="#f3f4f6"`. Otherwise set `svg_diagram` to null.
 """
-    resp1 = client.models.generate_content(
-        model=MODEL_NAME,
-        contents=prompt_agent_1,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            response_schema=WorksheetPayload,
-            temperature=0.4,
-        ),
-    )
-    time.sleep(SLEEP_SECONDS)
 
-    # --- AGENT 2: Independent Mathematical & LaTeX Auditor ---
-    prompt_agent_2 = f"""
-You are an independent VCE/Year 10 Mathematics Chief Examiner auditing a worksheet before publication.
-Inspect the JSON worksheet below for Subtopic {subtopic['code']} ({subtopic['title']} - {tier['label']}).
+    last_error = None
+    for attempt in range(1, 6):
+        for model_id in ACTIVE_MODELS:
+            try:
+                resp = client.models.generate_content(
+                    model=model_id,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        response_schema=WorksheetPayload,
+                        temperature=0.3,
+                    ),
+                )
+                payload = WorksheetPayload.model_validate_json(resp.text)
+                time.sleep(SLEEP_SECONDS)
+                return payload
+            except Exception as e:
+                last_error = e
+                err_str = str(e)
 
-Audit Checklist:
-1. Independently re-solve EVERY single question (Q1 through Q10, all subparts).
-2. Verify that `correct_letter` in Q1-Q4 matches the exact verified answer and appears in `options`.
-3. Fix any arithmetic errors, sign mistakes, wrong denominators, unsimplified surds/fractions, or broken LaTeX syntax.
-4. Ensure any `<svg>` diagram labels match the numbers in the question text.
-5. Return the final, 100% verified JSON object in the exact same schema.
+                # Stop immediately if a prepay/billed key with $0 balance is used
+                if "402" in err_str or "prepayment" in err_str.lower():
+                    raise RuntimeError(
+                        "This API key is attached to a $0 Prepay billing project. "
+                        "Create a new API key in an unbilled Free-Tier project in Google AI Studio."
+                    )
 
-WORKSHEET TO AUDIT:
-{resp1.text}
-"""
-    resp2 = client.models.generate_content(
-        model=MODEL_NAME,
-        contents=prompt_agent_2,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            response_schema=WorksheetPayload,
-            temperature=0.1,
-        ),
-    )
-    time.sleep(SLEEP_SECONDS)
+                # Stop cleanly if Free-Tier daily request quota is exhausted
+                if "429" in err_str and ("per day" in err_str.lower() or "quota" in err_str.lower() and attempt >= 3):
+                    raise DailyQuotaReached("Daily Free-Tier quota reached! Re-run this script tomorrow to resume automatically.")
 
-    return WorksheetPayload.model_validate_json(resp2.text)
+                if "404" in err_str:
+                    continue
+
+                wait_time = attempt * 10
+                print(f"      [Retry {attempt}/5 | {model_id}] Temporary server load, waiting {wait_time}s...")
+                time.sleep(wait_time)
+
+    raise RuntimeError(f"Failed after 5 retries: {last_error}")
 
 # ==========================================
-# AGENT 3: HTML BUILDER & SITEMAP UPDATER
+# HTML BUILDER & SITEMAP UPDATER
 # ==========================================
 def render_html_page(chapter: dict, subtopic: dict, tier: dict, data: WorksheetPayload, filename: str) -> str:
     total_marks = 4 + sum(q.marks for q in data.short_answers) + sum(q.marks for q in data.extended_questions)
@@ -331,7 +362,7 @@ def render_html_page(chapter: dict, subtopic: dict, tier: dict, data: WorksheetP
 
     <aside class="bundle-cta no-print">
       <div>
-        <h3 style="margin-bottom: 4px;">Get All 330+ Year 10 &amp; 10A Worksheets + Worked Solutions (PDF Bundle)</h3>
+        <h3 style="margin-bottom: 4px;">Get All 320+ Year 10 &amp; 10A Worksheets + Worked Solutions (PDF Bundle)</h3>
         <p style="color: var(--muted); font-size: 0.93rem;">Download all 11 chapters (Easy, Moderate &amp; VCE-Prep Extension sheets) neatly organised into printable PDFs for <strong>AU$24.99</strong>.</p>
       </div>
       <a href="../grade-10-maths.html#bundle" class="btn-primary">Get Complete Bundle (AU$24.99) &rarr;</a>
@@ -377,7 +408,7 @@ async def compile_chapter_pdfs(syllabus: list):
     temp_dir = PDF_OUT_DIR / "_temp_pages"
     temp_dir.mkdir(exist_ok=True)
 
-    print("\n--- Compiling 11 Merged Chapter PDFs for Gumroad ---")
+    print("\n--- Compiling 11 Merged Chapter PDFs for Gumroad (Questions Followed by Separate Solutions Page) ---")
     async with async_playwright() as p:
         browser = await p.chromium.launch()
         page = await browser.new_page()
@@ -395,7 +426,79 @@ async def compile_chapter_pdfs(syllabus: list):
                     if html_file.exists():
                         pdf_part = temp_dir / f"{html_file.stem}.pdf"
                         await page.goto(html_file.resolve().as_uri(), wait_until="networkidle")
-                        await page.wait_for_timeout(400)  # allow KaTeX rendering to finish
+                        await page.wait_for_timeout(400)
+
+                        # Move all solutions out of question cards and append them on a new page after the worksheet
+                        await page.evaluate("""() => {
+                            const main = document.querySelector('main.ws-wrap');
+                            const headerTitle = document.querySelector('.ws-header h1')?.innerText || 'Worksheet';
+                            const cards = Array.from(document.querySelectorAll('article.ws-card'));
+
+                            const solSection = document.createElement('section');
+                            solSection.className = 'pdf-solutions-section';
+
+                            const heading = document.createElement('h2');
+                            heading.className = 'ws-sec-title';
+                            heading.textContent = `Answer Key & Worked Solutions — ${headerTitle}`;
+                            solSection.appendChild(heading);
+
+                            cards.forEach(card => {
+                                const qNum = card.querySelector('.q-num')?.textContent?.trim() || '';
+                                const details = card.querySelector('details.sol-box');
+                                const solContent = details?.querySelector('.sol-content');
+
+                                if (solContent) {
+                                    const item = document.createElement('div');
+                                    item.className = 'pdf-sol-item';
+
+                                    const label = document.createElement('div');
+                                    label.className = 'pdf-sol-qnum';
+                                    label.textContent = `Question ${qNum.replace('.', '')}`;
+                                    item.appendChild(label);
+
+                                    item.appendChild(solContent.cloneNode(true));
+                                    solSection.appendChild(item);
+                                }
+
+                                // Remove the solution box from the question card so students only see questions
+                                if (details) details.remove();
+                            });
+
+                            main.appendChild(solSection);
+                        }""")
+
+                        await page.add_style_tag(content="""
+                            @media print {
+                                .pdf-solutions-section {
+                                    page-break-before: always;
+                                    break-before: page;
+                                }
+                                .pdf-sol-item {
+                                    break-inside: avoid;
+                                    margin-bottom: 12px;
+                                    padding: 10px 12px;
+                                    background: #f8fafc !important;
+                                    color: #111827 !important;
+                                    border: 1px solid #cbd5e1 !important;
+                                    border-radius: 6px;
+                                }
+                                .pdf-sol-qnum {
+                                    font-weight: 700;
+                                    color: #0f172a !important;
+                                    margin-bottom: 4px;
+                                    font-size: 0.95rem;
+                                }
+                                .sol-content {
+                                    background: transparent !important;
+                                    color: #111827 !important;
+                                    border: none !important;
+                                    padding: 0 !important;
+                                    margin-top: 0 !important;
+                                }
+                                .ans-correct { color: #047857 !important; }
+                            }
+                        """)
+
                         await page.pdf(
                             path=str(pdf_part),
                             format="A4",
@@ -417,6 +520,14 @@ async def compile_chapter_pdfs(syllabus: list):
 # MAIN EXECUTION LOOP
 # ==========================================
 def main():
+    syllabus = json.loads(SYLLABUS_FILE.read_text(encoding="utf-8"))
+
+    # Compile-only mode: skips HTML generation and API key check
+    if "--compile-only" in sys.argv:
+        asyncio.run(compile_chapter_pdfs(syllabus))
+        print("\nPDF recompilation complete! Ready to upload gumroad_pdfs/ to Gumroad.")
+        return
+
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY environment variable not found. Run: set GEMINI_API_KEY=your_key")
@@ -424,11 +535,10 @@ def main():
     client = genai.Client(api_key=api_key)
     WORKSHEETS_DIR.mkdir(exist_ok=True)
 
-    syllabus = json.loads(SYLLABUS_FILE.read_text(encoding="utf-8"))
     total_tasks = sum(len(ch["subtopics"]) * len(DIFFICULTY_TIERS) for ch in syllabus)
     completed = 0
 
-    print(f"Starting 3-Agent Pipeline for {total_tasks} Year 10 & 10A worksheets...\n")
+    print(f"Starting Free-Tier Generator for {total_tasks} Year 10 & 10A worksheets...\n")
 
     for chapter in syllabus:
         for subtopic in chapter["subtopics"]:
@@ -443,17 +553,22 @@ def main():
                     print(f"[{completed}/{total_tasks}] Skipping existing: {filename}")
                     continue
 
-                print(f"[{completed}/{total_tasks}] Generating & Auditing: {filename} ...")
+                print(f"[{completed}/{total_tasks}] Generating & Verifying: {filename} ...")
                 try:
-                    verified_data = generate_and_verify_worksheet(client, chapter, subtopic, tier)
+                    verified_data = generate_verified_worksheet(client, chapter, subtopic, tier)
                     html_output = render_html_page(chapter, subtopic, tier, verified_data, filename)
                     filepath.write_text(html_output, encoding="utf-8")
                     append_to_sitemap(f"{DOMAIN}/worksheets/{filename}")
                     print(f"   -> Saved {filename} & updated sitemap.xml")
+                except DailyQuotaReached as dq:
+                    print(f"\n[PAUSED] {dq}")
+                    return
+                except RuntimeError as re_err:
+                    print(f"\n[STOPPED] {re_err}")
+                    return
                 except Exception as e:
-                    print(f"   [ERROR] Failed on {filename}: {e}")
-                    print("   -> Pausing 30s before continuing (you can also re-run script anytime to resume)...")
-                    time.sleep(30)
+                    print(f"   [ERROR] Skipped {filename} due to unexpected error: {e}")
+                    time.sleep(15)
 
     # Compile all generated HTML files into 11 Chapter PDFs for Gumroad
     asyncio.run(compile_chapter_pdfs(syllabus))

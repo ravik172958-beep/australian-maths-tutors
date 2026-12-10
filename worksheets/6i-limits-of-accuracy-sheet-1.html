@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Year 10 Maths Worksheet: 6I Limits of Accuracy (Sheet 1 • Foundation / Easy) | Australian Maths Tutors</title>
+  <meta name="description" content="Victorian Curriculum Year 10 &amp; 10A Maths practice worksheet on 6I Limits of Accuracy (Sheet 1 • Foundation / Easy). Includes MCQs, short-answer, and problem-solving questions with worked solutions." />
+  <link rel="canonical" href="https://www.australianmathstutors.com/worksheets/6i-limits-of-accuracy-sheet-1.html" />
+  <link rel="alternate" hreflang="en-AU" href="https://www.australianmathstutors.com/worksheets/6i-limits-of-accuracy-sheet-1.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+
+  <!-- KaTeX for Crisp Mathematical Typesetting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+
+  <style>
+    .ws-wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+    .ws-header { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 26px; margin-bottom: 30px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .ws-badge { font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 5px; background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); }
+    .ws-badge.tier { color: #10b981; border-color: #10b981; background: rgba(255,255,255,0.04); }
+    .ws-header-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+    .ws-sec-title { font-size: 1.25rem; margin: 28px 0 14px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .ws-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px 22px; margin-bottom: 16px; }
+    .q-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
+    .q-stem { font-weight: 600; color: var(--text); }
+    .q-num { color: var(--accent); font-weight: 700; margin-right: 6px; }
+    .q-marks { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+    .mcq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 10px; }
+    .mcq-opt { background: var(--surface-alt); border: 1px solid var(--border); padding: 9px 12px; border-radius: 6px; font-size: 0.95rem; }
+    .part-list { list-style-type: lower-alpha; padding-left: 24px; color: #e5e7eb; }
+    .part-list li { margin-bottom: 8px; }
+    .svg-wrap { display: flex; justify-content: center; margin: 14px 0; }
+    .sol-box { margin-top: 14px; }
+    .sol-box summary { display: inline-block; cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--accent); background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); padding: 6px 12px; border-radius: 6px; user-select: none; }
+    .sol-content { margin-top: 10px; padding: 14px; background: #090e1a; border: 1px solid var(--border); border-radius: 6px; font-size: 0.94rem; color: #d1d5db; }
+    .ans-correct { color: #34d399; font-weight: 700; margin-bottom: 6px; }
+    .student-strip { display: none; }
+    .bundle-cta { margin-top: 36px; background: var(--surface-alt); border: 1px solid var(--accent); border-radius: 10px; padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+
+    @media print {
+      body { background: #ffffff !important; color: #111827 !important; }
+      .navbar, .footer, .no-print { display: none !important; }
+      .ws-wrap { padding: 0; max-width: 100%; }
+      .ws-header, .ws-card, .mcq-opt { background: #ffffff !important; color: #111827 !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .q-stem, .q-num, .part-list, .ws-sec-title { color: #111827 !important; }
+      .ws-badge { background: #f1f5f9 !important; color: #0f172a !important; border: 1px solid #cbd5e1 !important; }
+      .student-strip { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; margin-top: 16px; padding-top: 12px; border-top: 1px solid #cbd5e1; font-size: 0.9rem; }
+      svg text { fill: #111827 !important; }
+      svg line, svg rect, svg circle, svg polygon, svg path { stroke: #111827 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">Australian<span>Maths</span>Tutors</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../grade-10-maths.html">Year 10 Worksheets</a>
+        <a href="../vce-specialist-methods.html">VCE (VIC)</a>
+        <a href="../hsc-extension-maths.html">HSC Extension (NSW)</a>
+        <a href="../index.html#book" class="btn-nav">Book Trial Lesson</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ws-wrap">
+    <header class="ws-header">
+      <div class="badge-row">
+        <span class="ws-badge">Chapter 6: Measurement</span>
+        <span class="ws-badge">Subtopic 6I</span>
+        <span class="ws-badge tier">Sheet 1 • Foundation / Easy</span>
+      </div>
+      <div class="ws-header-top">
+        <div>
+          <h1 style="font-size: 1.75rem; margin-bottom: 8px;">6I Limits of Accuracy &mdash; Sheet 1</h1>
+          <p style="color: var(--muted); font-size: 0.95rem; max-width: 680px;">Precision, absolute error (+/- 0.5 unit), upper and lower bounds of measurement, and percentage error.</p>
+        </div>
+        <button onclick="window.print()" class="btn-primary no-print">Download PDF / Print</button>
+      </div>
+      <div class="student-strip">
+        <div><strong>Name:</strong> ___________________________</div>
+        <div><strong>Date:</strong> ______________</div>
+        <div><strong>Score:</strong> _____ / 24</div>
+      </div>
+    </header>
+
+    <h2 class="ws-sec-title">Section A: Multiple-Choice Questions (1 mark each)</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">1.</span> A metal rod is measured to the nearest $\text{cm}$ as $145\text{ cm}$. What is the absolute error of this measurement?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $0.1\text{ cm}$</div><div class="mcq-opt"><strong>B.</strong> $0.5\text{ cm}$</div><div class="mcq-opt"><strong>C.</strong> $1.0\text{ cm}$</div><div class="mcq-opt"><strong>D.</strong> $145.5\text{ cm}$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>The absolute error for a measurement is given by half of the smallest unit of measurement. Since the measurement is to the nearest $1\text{ cm}$, the absolute error is $\frac{1}{2} \times 1\text{ cm} = 0.5\text{ cm}$. Therefore, option B is correct.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">2.</span> A piece of timber has a measured length of $80\text{ mm}$, correct to the nearest $10\text{ mm}$. What is the lower bound of this measurement?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $70\text{ mm}$</div><div class="mcq-opt"><strong>B.</strong> $75\text{ mm}$</div><div class="mcq-opt"><strong>C.</strong> $79.5\text{ mm}$</div><div class="mcq-opt"><strong>D.</strong> $85\text{ mm}$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>The measurement is given to the nearest $10\text{ mm}$, so the maximum error (absolute error) is $\frac{1}{2} \times 10\text{ mm} = 5\text{ mm}$. The lower bound is calculated by subtracting the absolute error from the measured value: $80\text{ mm} - 5\text{ mm} = 75\text{ mm}$. Option B is correct.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">3.</span> A mass is measured as $3.2\text{ kg}$ correct to one decimal place. Which of the following represents the upper bound for this mass?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $3.25\text{ kg}$</div><div class="mcq-opt"><strong>B.</strong> $3.3\text{ kg}$</div><div class="mcq-opt"><strong>C.</strong> $3.21\text{ kg}$</div><div class="mcq-opt"><strong>D.</strong> $3.5\text{ kg}$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: A</p>
+              <div>The measurement is given to one decimal place, which corresponds to the nearest $0.1\text{ kg}$. The absolute error is $\frac{0.1}{2} = 0.05\text{ kg}$. The upper bound is the measured value plus the absolute error: $3.2\text{ kg} + 0.05\text{ kg} = 3.25\text{ kg}$. Option A is correct.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">4.</span> Which of the following measurements is the most precise?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $45\text{ m}$ (to the nearest metre)</div><div class="mcq-opt"><strong>B.</strong> $45.0\text{ m}$ (to the nearest tenth of a metre)</div><div class="mcq-opt"><strong>C.</strong> $4500\text{ cm}$ (to the nearest hundred cm)</div><div class="mcq-opt"><strong>D.</strong> $0.045\text{ km}$ (to the nearest metre)</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>Precision is determined by the smallest unit of measurement (absolute error). Option A has an absolute error of $0.5\text{ m}$. Option B has an absolute error of $0.05\text{ m}$ ($5\text{ cm}$). Option C has an absolute error of $50\text{ cm}$. Option D has an absolute error of $0.5\text{ m}$. Option B has the smallest unit of precision ($0.1\text{ m}$).</div>
+            </div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section B: Short-Answer Fluency Questions</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">5.</span> Find the absolute error for each of the following measurements:</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>A time of $45\text{ seconds}$ measured to the nearest second.</li><li>A temperature of $36.5^{\circ}\text{C}$ measured to the nearest half-degree.</li><li>A distance of $12.80\text{ m}$ measured to the nearest centimetre.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">a) Absolute error = $\frac{1}{2} \times 1\text{ s} = 0.5\text{ s}$. <br>b) Absolute error = $\frac{1}{2} \times 0.5^{\circ}\text{C} = 0.25^{\circ}\text{C}$. <br>c) Nearest centimetre is $0.01\text{ m}$, so absolute error = $\frac{1}{2} \times 0.01\text{ m} = 0.005\text{ m}$ (or $0.5\text{ cm}$).</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">6.</span> Determine the lower bound and upper bound for the following measurements:</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>$50\text{ kg}$ measured to the nearest kilogram.</li><li>$12.4\text{ cm}$ measured to the nearest tenth of a centimetre.</li><li>$300\text{ mL}$ measured to the nearest $10\text{ mL}$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">a) Absolute error = $0.5\text{ kg}$. Lower bound = $49.5\text{ kg}$, Upper bound = $50.5\text{ kg}$. <br>b) Absolute error = $0.05\text{ cm}$. Lower bound = $12.35\text{ cm}$, Upper bound = $12.45\text{ cm}$. <br>c) Absolute error = $5\text{ mL}$. Lower bound = $295\text{ mL}$, Upper bound = $305\text{ mL}$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">7.</span> Calculate the percentage error for the following measurements (give your answers correct to two decimal places where necessary):</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>A length of $20\text{ cm}$ measured to the nearest centimetre.</li><li>A weight of $500\text{ g}$ measured to the nearest gram.</li><li>A speed of $60\text{ km/h}$ measured to the nearest $1\text{ km/h}$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">a) Absolute error = $0.5\text{ cm}$. Percentage error = $\frac{0.5}{20} \times 100\% = 2.5\%$. <br>b) Absolute error = $0.5\text{ g}$. Percentage error = $\frac{0.5}{500} \times 100\% = 0.1\%$. <br>c) Absolute error = $0.5\text{ km/h}$. Percentage error = $\frac{0.5}{60} \times 100\% \approx 0.83\%$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">8.</span> Write the error interval (using inequality notation) for each of the given measurements, where $x$ represents the true value:</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>$15\text{ m}$ measured to the nearest metre.</li><li>$8.2\text{ seconds}$ measured to the nearest tenth of a second.</li><li>$1400\text{ km}$ measured to the nearest $100\text{ km}$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">a) Absolute error = $0.5\text{ m}$. Interval: $14.5 \le x < 15.5$. <br>b) Absolute error = $0.05\text{ s}$. Interval: $8.15 \le x < 8.25$. <br>c) Absolute error = $50\text{ km}$. Interval: $1350 \le x < 1450$.</div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section C: Problem-Solving &amp; Reasoning</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">9.</span> A rectangular garden bed has a measured width of $4.0\text{ m}$ and a measured length of $7.0\text{ m}$, both measured to the nearest tenth of a metre.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>State the lower and upper bounds for the width and the length.</li><li>Calculate the minimum possible perimeter of the garden bed.</li><li>Calculate the maximum possible area of the garden bed.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">a) Width bounds: $3.95\text{ m} \le w < 4.05\text{ m}$. Length bounds: $6.95\text{ m} \le l < 7.05\text{ m}$. <br>b) Minimum perimeter = $2 \times (\text{min width} + \text{min length}) = 2 \times (3.95 + 6.95) = 2 \times 10.9 = 21.8\text{ m}$. <br>c) Maximum area = $\text{max width} \times \text{max length} = 4.05 \times 7.05 = 28.5525\text{ m}^2$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">10.</span> Two parcels have measured masses of $m_1 = 12.0\text{ kg}$ and $m_2 = 8.0\text{ kg}$, both measured to the nearest tenth of a kilogram.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Write down the upper and lower bounds for both masses $m_1$ and $m_2$.</li><li>Calculate the maximum possible combined total mass of the two parcels.</li><li>Calculate the maximum possible difference in mass between the two parcels.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">a) For $m_1$: $11.95 \le m_1 < 12.05$. For $m_2$: $7.95 \le m_2 < 8.05$. <br>b) Maximum total mass = $\text{upper bound}(m_1) + \text{upper bound}(m_2) = 12.05 + 8.05 = 20.10\text{ kg}$. <br>c) Maximum difference = $\text{upper bound}(m_1) - \text{lower bound}(m_2) = 12.05 - 7.95 = 4.10\text{ kg}$.</div>
+          </details>
+        </article>
+
+    <aside class="bundle-cta no-print">
+      <div>
+        <h3 style="margin-bottom: 4px;">Get All 320+ Year 10 &amp; 10A Worksheets + Worked Solutions (PDF Bundle)</h3>
+        <p style="color: var(--muted); font-size: 0.93rem;">Download all 11 chapters (Easy, Moderate &amp; VCE-Prep Extension sheets) neatly organised into printable PDFs for <strong>AU$24.99</strong>.</p>
+      </div>
+      <a href="../grade-10-maths.html#bundle" class="btn-primary">Get Complete Bundle (AU$24.99) &rarr;</a>
+    </aside>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; 2026 AustralianMathsTutors.com &bull; Victorian Curriculum Year 10 &amp; 10A Mathematics</p>
+      <div class="footer-links">
+        <a href="../grade-10-maths.html">All Year 10 Topics</a>
+        <a href="../vce-specialist-methods.html">VCE Coaching</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

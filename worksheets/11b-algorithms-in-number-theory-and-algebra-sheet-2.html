@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Year 10 Maths Worksheet: 11B Algorithms in Number Theory and Algebra (Sheet 2 • Standard / Moderate) | Australian Maths Tutors</title>
+  <meta name="description" content="Victorian Curriculum Year 10 &amp; 10A Maths practice worksheet on 11B Algorithms in Number Theory and Algebra (Sheet 2 • Standard / Moderate). Includes MCQs, short-answer, and problem-solving questions with worked solutions." />
+  <link rel="canonical" href="https://www.australianmathstutors.com/worksheets/11b-algorithms-in-number-theory-and-algebra-sheet-2.html" />
+  <link rel="alternate" hreflang="en-AU" href="https://www.australianmathstutors.com/worksheets/11b-algorithms-in-number-theory-and-algebra-sheet-2.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+
+  <!-- KaTeX for Crisp Mathematical Typesetting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+
+  <style>
+    .ws-wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+    .ws-header { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 26px; margin-bottom: 30px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .ws-badge { font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 5px; background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); }
+    .ws-badge.tier { color: #38bdf8; border-color: #38bdf8; background: rgba(255,255,255,0.04); }
+    .ws-header-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+    .ws-sec-title { font-size: 1.25rem; margin: 28px 0 14px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .ws-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px 22px; margin-bottom: 16px; }
+    .q-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
+    .q-stem { font-weight: 600; color: var(--text); }
+    .q-num { color: var(--accent); font-weight: 700; margin-right: 6px; }
+    .q-marks { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+    .mcq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 10px; }
+    .mcq-opt { background: var(--surface-alt); border: 1px solid var(--border); padding: 9px 12px; border-radius: 6px; font-size: 0.95rem; }
+    .part-list { list-style-type: lower-alpha; padding-left: 24px; color: #e5e7eb; }
+    .part-list li { margin-bottom: 8px; }
+    .svg-wrap { display: flex; justify-content: center; margin: 14px 0; }
+    .sol-box { margin-top: 14px; }
+    .sol-box summary { display: inline-block; cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--accent); background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); padding: 6px 12px; border-radius: 6px; user-select: none; }
+    .sol-content { margin-top: 10px; padding: 14px; background: #090e1a; border: 1px solid var(--border); border-radius: 6px; font-size: 0.94rem; color: #d1d5db; }
+    .ans-correct { color: #34d399; font-weight: 700; margin-bottom: 6px; }
+    .student-strip { display: none; }
+    .bundle-cta { margin-top: 36px; background: var(--surface-alt); border: 1px solid var(--accent); border-radius: 10px; padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+
+    @media print {
+      body { background: #ffffff !important; color: #111827 !important; }
+      .navbar, .footer, .no-print { display: none !important; }
+      .ws-wrap { padding: 0; max-width: 100%; }
+      .ws-header, .ws-card, .mcq-opt { background: #ffffff !important; color: #111827 !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .q-stem, .q-num, .part-list, .ws-sec-title { color: #111827 !important; }
+      .ws-badge { background: #f1f5f9 !important; color: #0f172a !important; border: 1px solid #cbd5e1 !important; }
+      .student-strip { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; margin-top: 16px; padding-top: 12px; border-top: 1px solid #cbd5e1; font-size: 0.9rem; }
+      svg text { fill: #111827 !important; }
+      svg line, svg rect, svg circle, svg polygon, svg path { stroke: #111827 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">Australian<span>Maths</span>Tutors</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../grade-10-maths.html">Year 10 Worksheets</a>
+        <a href="../vce-specialist-methods.html">VCE (VIC)</a>
+        <a href="../hsc-extension-maths.html">HSC Extension (NSW)</a>
+        <a href="../index.html#book" class="btn-nav">Book Trial Lesson</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ws-wrap">
+    <header class="ws-header">
+      <div class="badge-row">
+        <span class="ws-badge">Chapter 11: Algorithmic Thinking</span>
+        <span class="ws-badge">Subtopic 11B</span>
+        <span class="ws-badge tier">Sheet 2 • Standard / Moderate</span>
+      </div>
+      <div class="ws-header-top">
+        <div>
+          <h1 style="font-size: 1.75rem; margin-bottom: 8px;">11B Algorithms in Number Theory and Algebra &mdash; Sheet 2</h1>
+          <p style="color: var(--muted); font-size: 0.95rem; max-width: 680px;">Designing and tracing algorithms for prime testing, Euclidean GCD, and evaluating polynomials (Horner's method).</p>
+        </div>
+        <button onclick="window.print()" class="btn-primary no-print">Download PDF / Print</button>
+      </div>
+      <div class="student-strip">
+        <div><strong>Name:</strong> ___________________________</div>
+        <div><strong>Date:</strong> ______________</div>
+        <div><strong>Score:</strong> _____ / 24</div>
+      </div>
+    </header>
+
+    <h2 class="ws-sec-title">Section A: Multiple-Choice Questions (1 mark each)</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">1.</span> What is the output of the Euclidean algorithm when finding $\text{gcd}(252, 105)$ after the first full division step?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $\text{gcd}(105, 42)$</div><div class="mcq-opt"><strong>B.</strong> $\text{gcd}(252, 42)$</div><div class="mcq-opt"><strong>C.</strong> $\text{gcd}(147, 105)$</div><div class="mcq-opt"><strong>D.</strong> $\text{gcd}(105, 252)$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: A</p>
+              <div>Using the Euclidean algorithm, we divide the larger number by the smaller: $252 = 2 \times 105 + 42$. The next step replaces the numbers with the divisor and the remainder, yielding $\text{gcd}(105, 42)$. Thus, the correct option is A.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">2.</span> When evaluating the polynomial $P(x) = 3x^3 - 4x^2 + 2x - 5$ at $x = 2$ using Horner's method, what is the value inside the algorithm's sequence at the second multiplication step?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $(3 \times 2) - 4 = 2$</div><div class="mcq-opt"><strong>B.</strong> $((3 \times 2) - 4) \times 2 + 2 = 6$</div><div class="mcq-opt"><strong>C.</strong> $((3 \times 2) - 4) \times 2 = 4$</div><div class="mcq-opt"><strong>D.</strong> $3 \times 2 = 6$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>Horner's form is $P(x) = ((3x - 4)x + 2)x - 5$. Step 1: $3 \times 2 - 4 = 2$. Step 2: $2 \times 2 + 2 = 6$. Therefore, the value is $6$.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">3.</span> Which of the following describes the purpose of a trial division prime-testing algorithm up to $\sqrt{n}$?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> It checks every integer up to $n$ to see if it divides evenly.</div><div class="mcq-opt"><strong>B.</strong> It only checks even integers up to $n/2$.</div><div class="mcq-opt"><strong>C.</strong> It checks integers from $2$ up to $\lfloor\sqrt{n}\rfloor$; if no factor is found, $n$ is prime.</div><div class="mcq-opt"><strong>D.</strong> It generates all prime numbers up to $n$ using modular arithmetic.</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: C</p>
+              <div>A composite number $n$ must have a factor less than or equal to $\sqrt{n}$. Thus, testing integers up to $\lfloor\sqrt{n}\rfloor$ is sufficient and optimal for trial division.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">4.</span> In the Euclidean algorithm applied to find $\text{gcd}(a, b)$ where $a > b$, the algorithm terminates when:</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> The quotient becomes equal to $1$.</div><div class="mcq-opt"><strong>B.</strong> The remainder becomes $0$, and the last non-zero remainder is the gcd.</div><div class="mcq-opt"><strong>C.</strong> The divisor equals the dividend.</div><div class="mcq-opt"><strong>D.</strong> Both numbers become prime.</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>The Euclidean algorithm terminates when the remainder $r_k = 0$. The greatest common divisor is the last non-zero remainder, which is $r_{k-1}$.</div>
+            </div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section B: Short-Answer Fluency Questions</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">5.</span> Trace the Euclidean algorithm to find $\text{gcd}(330, 156)$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Write the first division statement in the form $a = bq + r$.</li><li>Write the subsequent division statements until the remainder is zero.</li><li>State the final value of $\text{gcd}(330, 156)$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">Part a: $330 = 2 \times 156 + 18$. Part b: $156 = 8 \times 18 + 12$, then $18 = 1 \times 12 + 6$, then $12 = 2 \times 6 + 0$. Part c: The last non-zero remainder is $6$, so $\text{gcd}(330, 156) = 6$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">6.</span> Consider evaluating the polynomial $P(x) = 2x^3 - 5x^2 + 7x - 3$ at $x = 3$ using Horner's method.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Rewrite $P(x)$ in nested Horner form.</li><li>Perform the operations step-by-step for $x = 3$.</li><li>State the final evaluated value $P(3)$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">Part a: $P(x) = ((2x - 5)x + 7)x - 3$. Part b: Step 1: $2(3) - 5 = 1$. Step 2: $1(3) + 7 = 10$. Step 3: $10(3) - 3 = 27$. Part c: $P(3) = 27$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">7.</span> A simplified prime-testing algorithm uses trial division to check if $n = 91$ is prime.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Determine the maximum integer value that needs to be tested as a potential factor.</li><li>List the integer values that the algorithm will test as divisors (starting from $2$).</li><li>State whether $91$ is prime and give the first successful divisor found by the algorithm.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">Part a: $\sqrt{91} \approx 9.53$, so the maximum integer to test is $\lfloor 9.53 \rfloor = 9$. Part b: The divisors tested are $2, 3, 4, 5, 6, 7, 8, 9$. Part c: $91$ is not prime (composite); the first successful divisor tested is $7$ ($91 = 7 \times 13$).</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">8.</span> Consider an algorithm designed to find common divisors of two numbers $a$ and $b$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Explain why if $r$ is the remainder when $a$ is divided by $b$, any common divisor of $a$ and $b$ is also a divisor of $r$.</li><li>Apply this logic to find $\text{gcd}(108, 30)$ using successive remainders.</li><li>State the result of $\text{gcd}(108, 30)$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">Part a: Since $a = bq + r$, we can write $r = a - bq$. Any number that divides both $a$ and $b$ must also divide their linear combination $a - bq$, which is $r$. Part b: $108 = 3 \times 30 + 18$, $30 = 1 \times 18 + 12$, $18 = 1 \times 12 + 6$, $12 = 2 \times 6 + 0$. Part c: $\text{gcd}(108, 30) = 6$.</div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section C: Problem-Solving &amp; Reasoning</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">9.</span> An algorithmic routine uses Horner's method to evaluate a polynomial $P(x) = ax^3 + bx^2 + cx + d$ at $x = -2$. The intermediate values generated sequentially by the algorithm are $v_1$, $v_2$, and $v_3$.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Express $v_1$, $v_2$, and $v_3$ in terms of $a, b, c, d$ and the evaluation point $x = -2$.</li><li>Given $P(x) = 4x^3 - 2x^2 + 5x - 7$, calculate the sequence of values produced by Horner's algorithm at $x = -2$.</li><li>Hence, state the final value of $P(-2)$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">Part a: $v_1 = a(-2) + b = -2a + b$; $v_2 = v_1(-2) + c = 4a - 2b + c$; $v_3 = v_2(-2) + d = -8a + 4b - 2c + d$. Part b: For $P(x) = 4x^3 - 2x^2 + 5x - 7$ at $x = -2$: $v_1 = 4(-2) - 2 = -10$; $v_2 = -10(-2) + 5 = 25$; $v_3 = 25(-2) - 7 = -57$. Part c: $P(-2) = -57$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">10.</span> A computer science student writes an algorithm to implement the Euclidean algorithm and counts the number of division steps required.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Trace the algorithm for $a = 210$ and $b = 85$, listing each step and counting the total number of divisions.</li><li>Verify that the final remainder before $0$ matches $\text{gcd}(210, 85)$.</li><li>Explain theoretically why the Euclidean algorithm is drastically faster than testing every integer up to $b$ for common divisibility.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">Part a: Step 1: $210 = 2 \times 85 + 40$. Step 2: $85 = 2 \times 40 + 5$. Step 3: $40 = 8 \times 5 + 0$. Total divisions = $3$. Part b: The last non-zero remainder is $5$, so $\text{gcd}(210, 85) = 5$. Part c: The Euclidean algorithm has a logarithmic time complexity ($\mathcal{O}(\log(\min(a, b)))$) because the size of the numbers decreases exponentially with each step, whereas naive trial division has linear complexity ($\mathcal{O}(b)$).</div>
+          </details>
+        </article>
+
+    <aside class="bundle-cta no-print">
+      <div>
+        <h3 style="margin-bottom: 4px;">Get All 320+ Year 10 &amp; 10A Worksheets + Worked Solutions (PDF Bundle)</h3>
+        <p style="color: var(--muted); font-size: 0.93rem;">Download all 11 chapters (Easy, Moderate &amp; VCE-Prep Extension sheets) neatly organised into printable PDFs for <strong>AU$24.99</strong>.</p>
+      </div>
+      <a href="../grade-10-maths.html#bundle" class="btn-primary">Get Complete Bundle (AU$24.99) &rarr;</a>
+    </aside>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; 2026 AustralianMathsTutors.com &bull; Victorian Curriculum Year 10 &amp; 10A Mathematics</p>
+      <div class="footer-links">
+        <a href="../grade-10-maths.html">All Year 10 Topics</a>
+        <a href="../vce-specialist-methods.html">VCE Coaching</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

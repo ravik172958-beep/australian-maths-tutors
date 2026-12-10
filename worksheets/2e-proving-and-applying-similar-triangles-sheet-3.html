@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Year 10 Maths Worksheet: 2E Proving and Applying Similar Triangles (Sheet 3 • Extension / VCE Prep (Hard)) | Australian Maths Tutors</title>
+  <meta name="description" content="Victorian Curriculum Year 10 &amp; 10A Maths practice worksheet on 2E Proving and Applying Similar Triangles (Sheet 3 • Extension / VCE Prep (Hard)). Includes MCQs, short-answer, and problem-solving questions with worked solutions." />
+  <link rel="canonical" href="https://www.australianmathstutors.com/worksheets/2e-proving-and-applying-similar-triangles-sheet-3.html" />
+  <link rel="alternate" hreflang="en-AU" href="https://www.australianmathstutors.com/worksheets/2e-proving-and-applying-similar-triangles-sheet-3.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+
+  <!-- KaTeX for Crisp Mathematical Typesetting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+
+  <style>
+    .ws-wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+    .ws-header { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 26px; margin-bottom: 30px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .ws-badge { font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 5px; background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); }
+    .ws-badge.tier { color: #f59e0b; border-color: #f59e0b; background: rgba(255,255,255,0.04); }
+    .ws-header-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+    .ws-sec-title { font-size: 1.25rem; margin: 28px 0 14px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .ws-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px 22px; margin-bottom: 16px; }
+    .q-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
+    .q-stem { font-weight: 600; color: var(--text); }
+    .q-num { color: var(--accent); font-weight: 700; margin-right: 6px; }
+    .q-marks { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+    .mcq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 10px; }
+    .mcq-opt { background: var(--surface-alt); border: 1px solid var(--border); padding: 9px 12px; border-radius: 6px; font-size: 0.95rem; }
+    .part-list { list-style-type: lower-alpha; padding-left: 24px; color: #e5e7eb; }
+    .part-list li { margin-bottom: 8px; }
+    .svg-wrap { display: flex; justify-content: center; margin: 14px 0; }
+    .sol-box { margin-top: 14px; }
+    .sol-box summary { display: inline-block; cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--accent); background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); padding: 6px 12px; border-radius: 6px; user-select: none; }
+    .sol-content { margin-top: 10px; padding: 14px; background: #090e1a; border: 1px solid var(--border); border-radius: 6px; font-size: 0.94rem; color: #d1d5db; }
+    .ans-correct { color: #34d399; font-weight: 700; margin-bottom: 6px; }
+    .student-strip { display: none; }
+    .bundle-cta { margin-top: 36px; background: var(--surface-alt); border: 1px solid var(--accent); border-radius: 10px; padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+
+    @media print {
+      body { background: #ffffff !important; color: #111827 !important; }
+      .navbar, .footer, .no-print { display: none !important; }
+      .ws-wrap { padding: 0; max-width: 100%; }
+      .ws-header, .ws-card, .mcq-opt { background: #ffffff !important; color: #111827 !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .q-stem, .q-num, .part-list, .ws-sec-title { color: #111827 !important; }
+      .ws-badge { background: #f1f5f9 !important; color: #0f172a !important; border: 1px solid #cbd5e1 !important; }
+      .student-strip { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; margin-top: 16px; padding-top: 12px; border-top: 1px solid #cbd5e1; font-size: 0.9rem; }
+      svg text { fill: #111827 !important; }
+      svg line, svg rect, svg circle, svg polygon, svg path { stroke: #111827 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">Australian<span>Maths</span>Tutors</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../grade-10-maths.html">Year 10 Worksheets</a>
+        <a href="../vce-specialist-methods.html">VCE (VIC)</a>
+        <a href="../hsc-extension-maths.html">HSC Extension (NSW)</a>
+        <a href="../index.html#book" class="btn-nav">Book Trial Lesson</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ws-wrap">
+    <header class="ws-header">
+      <div class="badge-row">
+        <span class="ws-badge">Chapter 2: Geometry</span>
+        <span class="ws-badge">Subtopic 2E</span>
+        <span class="ws-badge tier">Sheet 3 • Extension / VCE Prep (Hard)</span>
+      </div>
+      <div class="ws-header-top">
+        <div>
+          <h1 style="font-size: 1.75rem; margin-bottom: 8px;">2E Proving and Applying Similar Triangles &mdash; Sheet 3</h1>
+          <p style="color: var(--muted); font-size: 0.95rem; max-width: 680px;">Similarity tests (SSS, SAS, AAA, RHS) and formal geometric proofs for unknown lengths.</p>
+        </div>
+        <button onclick="window.print()" class="btn-primary no-print">Download PDF / Print</button>
+      </div>
+      <div class="student-strip">
+        <div><strong>Name:</strong> ___________________________</div>
+        <div><strong>Date:</strong> ______________</div>
+        <div><strong>Score:</strong> _____ / 24</div>
+      </div>
+    </header>
+
+    <h2 class="ws-sec-title">Section A: Multiple-Choice Questions (1 mark each)</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">1.</span> In $\triangle ABC$ and $\triangle PQR$, we are given $\frac{AB}{PQ} = \frac{BC}{QR} = \frac{CA}{RP} = k$, where $k$ is a positive constant. Which similarity test guarantees that $\triangle ABC \sim \triangle PQR$?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> AAA</div><div class="mcq-opt"><strong>B.</strong> SAS</div><div class="mcq-opt"><strong>C.</strong> SSS</div><div class="mcq-opt"><strong>D.</strong> RHS</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: C</p>
+              <div>When the ratios of all three corresponding pairs of sides of two triangles are equal ($\frac{AB}{PQ} = \frac{BC}{QR} = \frac{CA}{RP}$), the triangles are similar by the Side-Side-Side (SSS) similarity test. Therefore, option C is correct.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">2.</span> Consider two right-angled triangles $\triangle ABC$ ($\angle B = 90^{\circ}$) and $\triangle XYZ$ ($\angle Y = 90^{\circ}$). If the hypotenuse and one other side of $\triangle ABC$ are in the exact same ratio to the hypotenuse and corresponding side of $\triangle XYZ$, which similarity test applies?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> AAA</div><div class="mcq-opt"><strong>B.</strong> SAS</div><div class="mcq-opt"><strong>C.</strong> RHS</div><div class="mcq-opt"><strong>D.</strong> SSS</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: C</p>
+              <div>For right-angled triangles, if the hypotenuse and one other pair of corresponding sides are in the same ratio, the RHS (Right-angle Hypotenuse Side) similarity test establishes similarity. Thus, option C is correct.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">3.</span> A vertical flagpole of height $h \text{ m}$ casts a shadow of length $4.2 \text{ m}$ along level ground. At the same time of day, a nearby vertical post of height $1.5 \text{ m}$ casts a shadow of length $1.2 \text{ m}$. Using similar triangles, what is the value of $h$?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> 4.8</div><div class="mcq-opt"><strong>B.</strong> 5.25</div><div class="mcq-opt"><strong>C.</strong> 5.6</div><div class="mcq-opt"><strong>D.</strong> 6.0</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>Using similar triangles formed by the sun's rays, the ratio of height to shadow length is constant: $\frac{h}{4.2} = \frac{1.5}{1.2}$. Solving for $h$ gives $h = \frac{1.5 \times 4.2}{1.2} = \frac{6.3}{1.2} = 5.25$. Therefore, option B is correct.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">4.</span> In $\triangle RST$, a line segment $UV$ is drawn parallel to side $ST$, intersecting $RS$ at $U$ and $RT$ at $V$. If $RU = 3$, $US = 6$, and $RV = 4$, what is the length of $VT$?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          <div class="svg-wrap"><svg width="320" height="170" viewBox="0 0 320 170"><polygon points="160,20 60,150 260,150" fill="none" stroke="#38bdf8" stroke-width="2"/><line x1="100" y1="90" x2="220" y2="90" stroke="#38bdf8" stroke-width="2"/><text x="155" y="15" fill="#f3f4f6" font-size="12">R</text><text x="45" y="160" fill="#f3f4f6" font-size="12">S</text><text x="270" y="160" fill="#f3f4f6" font-size="12">T</text><text x="85" y="85" fill="#f3f4f6" font-size="12">U</text><text x="225" y="85" fill="#f3f4f6" font-size="12">V</text></svg></div>
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> 6</div><div class="mcq-opt"><strong>B.</strong> 7</div><div class="mcq-opt"><strong>C.</strong> 8</div><div class="mcq-opt"><strong>D.</strong> 9</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: C</p>
+              <div>Since $UV \parallel ST$, $\triangle RUV \sim \triangle RST$ by AAA. By proportionality, $\frac{RU}{US} = \frac{RV}{VT}$. Substituting the given values: $\frac{3}{6} = \frac{4}{VT}$. Thus, $\frac{1}{2} = \frac{4}{VT}$, giving $VT = 8$. Option C is correct.</div>
+            </div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section B: Short-Answer Fluency Questions</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">5.</span> Find the unknown side lengths in each of the following pairs of similar triangles.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>If $\triangle ABC \sim \triangle DEF$ with $AB = 4$, $BC = 6$, $DE = 10$, and $EF = x$, find $x$.</li><li>In $\triangle PQR$ and $\triangle XYZ$, $\angle P = \angle X$ and $\angle Q = \angle Y$. If $PQ = 5$, $XY = 15$, and $XZ = 21$, find the length of $PR$.</li><li>In a pair of similar right-angled triangles, the ratio of corresponding legs is $3:7$. If the hypotenuse of the smaller triangle is $12 \text{ cm}$, find the hypotenuse of the larger triangle in exact form.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) By similarity, $\frac{AB}{DE} = \frac{BC}{EF}$. Substituting: $\frac{4}{10} = \frac{6}{x} \implies 4x = 60 \implies x = 15$.<br>(b) By AAA similarity ($\triangle PQR \sim \triangle XYZ$), $\frac{PQ}{XY} = \frac{PR}{XZ}$. Substituting: $\frac{5}{15} = \frac{PR}{21} \implies \frac{1}{3} = \frac{PR}{21} \implies PR = 7$.<br>(c) The ratio of similarity is $k = \frac{7}{3}$. The hypotenuse of the larger triangle is $12 \times \frac{7}{3} = 28 \text{ cm}$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">6.</span> Consider geometric configurations involving parallel lines and intersecting chords.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          <div class="svg-wrap"><svg width="320" height="170" viewBox="0 0 320 170"><polygon points="160,20 60,150 260,150" fill="none" stroke="#38bdf8" stroke-width="2"/><line x1="100" y1="90" x2="220" y2="90" stroke="#38bdf8" stroke-width="2"/><text x="155" y="15" fill="#f3f4f6" font-size="12">A</text><text x="45" y="160" fill="#f3f4f6" font-size="12">B</text><text x="270" y="160" fill="#f3f4f6" font-size="12">C</text><text x="85" y="85" fill="#f3f4f6" font-size="12">D</text><text x="225" y="85" fill="#f3f4f6" font-size="12">E</text></svg></div>
+          <ol class="part-list"><li>A line intersects two sides of $\triangle ABC$ at points $D$ and $E$ such that $DE \parallel BC$. If $AD = x$, $DB = x+2$, $AE = 3$, and $EC = 5$, set up an equation in terms of $x$.</li><li>Solve the equation from part (a) to find the exact value of $x$.</li><li>Determine the total length of side $AB$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) By intercept theorem / similar triangles, $\frac{AD}{DB} = \frac{AE}{EC}$, so $\frac{x}{x+2} = \frac{3}{5}$.<br>(b) Cross multiplying gives $5x = 3(x+2) \implies 5x = 3x + 6 \implies 2x = 6 \implies x = 3$.<br>(c) Total length $AB = AD + DB = x + (x+2) = 3 + 5 = 8$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">7.</span> Prove similarity and find unknown lengths in intersecting triangle structures.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>State the similarity test that proves $\triangle ABE \sim \triangle CDE$ where chords $AC$ and $BD$ intersect at point $E$ inside a circle (or general intersecting lines where $AB \parallel CD$). Assume $AB \parallel CD$.</li><li>If $AB = 6$, $CD = 9$, and $BE = 4$, find the length of $ED$.</li><li>If $AE = 5$, find the exact length of $EC$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) $\angle ABE = \angle CDE$ (alternate interior angles since $AB \parallel CD$) and $\angle BAE = \angle DCE$ (alternate interior angles). Thus, by AAA similarity, $\triangle ABE \sim \triangle CDE$.<br>(b) From similarity, $\frac{AB}{CD} = \frac{BE}{DE} \implies \frac{6}{9} = \frac{4}{ED} \implies \frac{2}{3} = \frac{4}{ED} \implies 2ED = 12 \implies ED = 6$.<br>(c) Similarly, $\frac{AE}{CE} = \frac{AB}{CD} \implies \frac{5}{EC} = \frac{2}{3} \implies 2EC = 15 \implies EC = 7.5$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">8.</span> Parameterised similarity problems with algebraic side lengths.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>In $\triangle KLM$ and $\triangle RST$, $\angle K = \angle R$ and $\frac{KL}{RS} = \frac{KM}{RT}$. State the similarity test that applies.</li><li>Given $KL = 2a$, $RS = 6a$ (where $a > 0$), $KM = a+3$, and $RT = 3x$, express $x$ in terms of $a$.</li><li>If $a = 4$, calculate the numerical length of segment $RT$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) SAS (Side-Angle-Side) similarity test.<br>(b) Using the ratio of similarity: $\frac{KL}{RS} = \frac{KM}{RT} \implies \frac{2a}{6a} = \frac{a+3}{3x} \implies \frac{1}{3} = \frac{a+3}{3x} \implies 3x = 3(a+3) \implies x = a+3$.<br>(c) When $a = 4$, $x = 4+3 = 7$. Since $RT = 3x$, $RT = 3(7) = 21$.</div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section C: Problem-Solving &amp; Reasoning</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">9.</span> A trapezoid $ABCD$ has bases $AB$ and $CD$ with $AB \parallel CD$. The diagonals $AC$ and $BD$ intersect at point $E$.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          <div class="svg-wrap"><svg width="320" height="170" viewBox="0 0 320 170"><polygon points="80,30 240,30 280,140 40,140" fill="none" stroke="#38bdf8" stroke-width="2"/><line x1="80" y1="30" x2="280" y2="140" stroke="#38bdf8" stroke-width="2"/><line x1="240" y1="30" x2="40" y2="140" stroke="#38bdf8" stroke-width="2"/><text x="75" y="20" fill="#f3f4f6" font-size="12">A</text><text x="245" y="20" fill="#f3f4f6" font-size="12">B</text><text x="290" y="150" fill="#f3f4f6" font-size="12">C</text><text x="25" y="150" fill="#f3f4f6" font-size="12">D</text><text x="155" y="90" fill="#f3f4f6" font-size="12">E</text></svg></div>
+          <ol class="part-list"><li>Prove formally that $\triangle ABE$ is similar to $\triangle CDE$, specifying the geometric reasons for each equality of angles.</li><li>Given that $AB = 8 \text{ cm}$, $CD = 12 \text{ cm}$, and the total length of diagonal $AC$ is $15 \text{ cm}$, find the lengths of $AE$ and $EC$.</li><li>If a line parallel to $AB$ and $CD$ is drawn through $E$ intersecting $AD$ at $F$ and $BC$ at $G$, prove that $\frac{FE}{AB} + \frac{FE}{CD} = 1$, or express $FE$ in terms of $AB$ and $CD$ (harmonic mean formula).</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) Proof: 1. $\angle AEB = \لangle CED$ (vertically opposite angles). 2. $\angle BAE = \angle DCE$ (alternate interior angles since $AB \parallel CD$). 3. Therefore, $\triangle ABE \sim \triangle CDE$ by AAA similarity.<br>(b) Since $\triangle ABE \sim \triangle CDE$, the ratio of corresponding sides is $\frac{AE}{CE} = \frac{AB}{CD} = \frac{8}{12} = \frac{2}{3}$. Let $AE = 2k$ and $CE = 3k$. Then $2k + 3k = 15 \implies 5k = 15 \implies k = 3$. Thus $AE = 6 \text{ cm}$ and $EC = 9 \text{ cm}$.<br>(c) Using similar triangles formed by $FE$ across the diagonals and sides, $FE = \frac{2 \cdot AB \cdot CD}{AB + CD}$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">10.</span> An intricate geometric construction features nested similar triangles. In acute $\triangle ABC$, altitudes $AD$, $BE$, and $CF$ intersect at the orthocentre $H$.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          <div class="svg-wrap"><svg width="320" height="170" viewBox="0 0 320 170"><polygon points="160,20 50,150 270,150" fill="none" stroke="#38bdf8" stroke-width="2"/><line x1="160" y1="20" x2="160" y2="150" stroke="#38bdf8" stroke-width="2"/><text x="155" y="15" fill="#f3f4f6" font-size="12">A</text><text x="35" y="160" fill="#f3f4f6" font-size="12">B</text><text x="280" y="160" fill="#f3f4f6" font-size="12">C</text><text x="165" y="160" fill="#f3f4f6" font-size="12">D</text></svg></div>
+          <ol class="part-list"><li>Identify two pairs of similar right-angled triangles involving altitude $AD$ and side $BC$.</li><li>Using similarity, prove that $AB \cdot AE = AC \cdot AF$.</li><li>If $AB = 10$, $AC = 12$, and $AF = 4$, calculate the exact length of $AE$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) $\triangle ABD \sim \triangle ACF$ (sharing $\angle A$ and both having right angles) and $\triangle ABE \sim \triangle ACF$.<br>(b) Consider $\triangle ABF$ and $\triangle ACE$: $\angle A$ is common, and $\angle AFB = \angle AEC = 90^{\circ}$. Thus $\triangle ABF \sim \triangle ACE$ by AAA. Therefore, corresponding sides are in proportion: $\frac{AB}{AC} = \frac{AF}{AE}$, which cross-multiplies to $AB \cdot AE = AC \cdot AF$.<br>(c) Substituting the given values into $AB \cdot AE = AC \cdot AF$: $10 \cdot AE = 12 \cdot 4 \implies 10 \cdot AE = 48 \implies AE = 4.8$.</div>
+          </details>
+        </article>
+
+    <aside class="bundle-cta no-print">
+      <div>
+        <h3 style="margin-bottom: 4px;">Get All 320+ Year 10 &amp; 10A Worksheets + Worked Solutions (PDF Bundle)</h3>
+        <p style="color: var(--muted); font-size: 0.93rem;">Download all 11 chapters (Easy, Moderate &amp; VCE-Prep Extension sheets) neatly organised into printable PDFs for <strong>AU$24.99</strong>.</p>
+      </div>
+      <a href="../grade-10-maths.html#bundle" class="btn-primary">Get Complete Bundle (AU$24.99) &rarr;</a>
+    </aside>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; 2026 AustralianMathsTutors.com &bull; Victorian Curriculum Year 10 &amp; 10A Mathematics</p>
+      <div class="footer-links">
+        <a href="../grade-10-maths.html">All Year 10 Topics</a>
+        <a href="../vce-specialist-methods.html">VCE Coaching</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

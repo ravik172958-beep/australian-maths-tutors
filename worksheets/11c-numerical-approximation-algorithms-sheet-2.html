@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Year 10 Maths Worksheet: 11C Numerical Approximation Algorithms (Sheet 2 • Standard / Moderate) | Australian Maths Tutors</title>
+  <meta name="description" content="Victorian Curriculum Year 10 &amp; 10A Maths practice worksheet on 11C Numerical Approximation Algorithms (Sheet 2 • Standard / Moderate). Includes MCQs, short-answer, and problem-solving questions with worked solutions." />
+  <link rel="canonical" href="https://www.australianmathstutors.com/worksheets/11c-numerical-approximation-algorithms-sheet-2.html" />
+  <link rel="alternate" hreflang="en-AU" href="https://www.australianmathstutors.com/worksheets/11c-numerical-approximation-algorithms-sheet-2.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+
+  <!-- KaTeX for Crisp Mathematical Typesetting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+
+  <style>
+    .ws-wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+    .ws-header { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 26px; margin-bottom: 30px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .ws-badge { font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 5px; background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); }
+    .ws-badge.tier { color: #38bdf8; border-color: #38bdf8; background: rgba(255,255,255,0.04); }
+    .ws-header-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+    .ws-sec-title { font-size: 1.25rem; margin: 28px 0 14px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .ws-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px 22px; margin-bottom: 16px; }
+    .q-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
+    .q-stem { font-weight: 600; color: var(--text); }
+    .q-num { color: var(--accent); font-weight: 700; margin-right: 6px; }
+    .q-marks { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+    .mcq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 10px; }
+    .mcq-opt { background: var(--surface-alt); border: 1px solid var(--border); padding: 9px 12px; border-radius: 6px; font-size: 0.95rem; }
+    .part-list { list-style-type: lower-alpha; padding-left: 24px; color: #e5e7eb; }
+    .part-list li { margin-bottom: 8px; }
+    .svg-wrap { display: flex; justify-content: center; margin: 14px 0; }
+    .sol-box { margin-top: 14px; }
+    .sol-box summary { display: inline-block; cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--accent); background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); padding: 6px 12px; border-radius: 6px; user-select: none; }
+    .sol-content { margin-top: 10px; padding: 14px; background: #090e1a; border: 1px solid var(--border); border-radius: 6px; font-size: 0.94rem; color: #d1d5db; }
+    .ans-correct { color: #34d399; font-weight: 700; margin-bottom: 6px; }
+    .student-strip { display: none; }
+    .bundle-cta { margin-top: 36px; background: var(--surface-alt); border: 1px solid var(--accent); border-radius: 10px; padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+
+    @media print {
+      body { background: #ffffff !important; color: #111827 !important; }
+      .navbar, .footer, .no-print { display: none !important; }
+      .ws-wrap { padding: 0; max-width: 100%; }
+      .ws-header, .ws-card, .mcq-opt { background: #ffffff !important; color: #111827 !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .q-stem, .q-num, .part-list, .ws-sec-title { color: #111827 !important; }
+      .ws-badge { background: #f1f5f9 !important; color: #0f172a !important; border: 1px solid #cbd5e1 !important; }
+      .student-strip { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; margin-top: 16px; padding-top: 12px; border-top: 1px solid #cbd5e1; font-size: 0.9rem; }
+      svg text { fill: #111827 !important; }
+      svg line, svg rect, svg circle, svg polygon, svg path { stroke: #111827 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">Australian<span>Maths</span>Tutors</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../grade-10-maths.html">Year 10 Worksheets</a>
+        <a href="../vce-specialist-methods.html">VCE (VIC)</a>
+        <a href="../hsc-extension-maths.html">HSC Extension (NSW)</a>
+        <a href="../index.html#book" class="btn-nav">Book Trial Lesson</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ws-wrap">
+    <header class="ws-header">
+      <div class="badge-row">
+        <span class="ws-badge">Chapter 11: Algorithmic Thinking</span>
+        <span class="ws-badge">Subtopic 11C</span>
+        <span class="ws-badge tier">Sheet 2 • Standard / Moderate</span>
+      </div>
+      <div class="ws-header-top">
+        <div>
+          <h1 style="font-size: 1.75rem; margin-bottom: 8px;">11C Numerical Approximation Algorithms &mdash; Sheet 2</h1>
+          <p style="color: var(--muted); font-size: 0.95rem; max-width: 680px;">Bisection method for locating roots of equations and iterative approximation loops.</p>
+        </div>
+        <button onclick="window.print()" class="btn-primary no-print">Download PDF / Print</button>
+      </div>
+      <div class="student-strip">
+        <div><strong>Name:</strong> ___________________________</div>
+        <div><strong>Date:</strong> ______________</div>
+        <div><strong>Score:</strong> _____ / 24</div>
+      </div>
+    </header>
+
+    <h2 class="ws-sec-title">Section A: Multiple-Choice Questions (1 mark each)</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">1.</span> Given that the function $f(x) = x^3 - 3x - 1$ has a root in the interval $[1, 2]$, what is the first midpoint used in the bisection method to approximate this root?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $1.25$</div><div class="mcq-opt"><strong>B.</strong> $1.5$</div><div class="mcq-opt"><strong>C.</strong> $1.75$</div><div class="mcq-opt"><strong>D.</strong> $1.67$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>The first interval is $[a_0, b_0] = [1, 2]$. The midpoint is calculated as $m_0 = \frac{a_0 + b_0}{2} = \frac{1 + 2}{2} = 1.5$. Therefore, option B is correct.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">2.</span> For the function $f(x) = x^2 - 5$, we apply the bisection method on the interval $[2, 3]$. Given $f(2) = -1$ and $f(3) = 4$, the first midpoint is $m_0 = 2.5$ and $f(2.5) = 1.25$. What is the new interval for the second iteration?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $[2.5, 3]$</div><div class="mcq-opt"><strong>B.</strong> $[2, 2.5]$</div><div class="mcq-opt"><strong>C.</strong> $[2.5, 4]$</div><div class="mcq-opt"><strong>D.</strong> $[1.25, 2.5]$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>We evaluate $f(2) = -1 < 0$ and $f(2.5) = 1.25 > 0$. Since the sign changes between $x = 2$ and $x = 2.5$, the root lies in the new interval $[2, 2.5]$. Therefore, option B is correct.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">3.</span> When using the bisection method to locate a root of $f(x) = 0$, what condition guarantees that at least one root exists in the interval $[a, b]$ assuming $f(x)$ is continuous?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $f(a) > 0$ and $f(b) > 0$</div><div class="mcq-opt"><strong>B.</strong> $f(a) \times f(b) < 0$</div><div class="mcq-opt"><strong>C.</strong> $f(a) = f(b)$</div><div class="mcq-opt"><strong>D.</strong> $f'(x) > 0$ for all $x \in [a, b]$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>According to the Intermediate Value Theorem, if $f(x)$ is continuous on $[a, b]$ and $f(a)$ and $f(b)$ have opposite signs (i.e., $f(a) \times f(b) < 0$), then there is at least one real root in the open interval $(a, b)$. Therefore, option B is correct.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">4.</span> A student performs two iterations of the bisection method on a function $f(x)$ starting with the interval $[0, 4]$. The midpoints obtained are $m_0 = 2$ and then $m_1 = 3$. What are the possible lengths of the interval after 3 iterations?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $1.0$</div><div class="mcq-opt"><strong>B.</strong> $0.5$</div><div class="mcq-opt"><strong>C.</strong> $0.25$</div><div class="mcq-opt"><strong>D.</strong> $0.125$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>The length of the interval halves at each iteration. Initial length $L_0 = 4 - 0 = 4$. After 1 iteration ($L_1 = 2$), after 2 iterations ($L_2 = 1$), and after 3 iterations ($L_3 = \frac{4}{2^3} = 0.5$). Therefore, option B is correct.</div>
+            </div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section B: Short-Answer Fluency Questions</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">5.</span> Consider the function $f(x) = x^3 - 2x - 5$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Show that $f(x) = 0$ has a root between $x = 2$ and $x = 3$.</li><li>Calculate the first midpoint $m_0$ and evaluate $f(m_0)$.</li><li>State the updated interval for the next iteration.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> $f(2) = 2^3 - 2(2) - 5 = 8 - 4 - 5 = -1$. $f(3) = 3^3 - 2(3) - 5 = 27 - 6 - 5 = 16$. Since $f(2) = -1 < 0$ and $f(3) = 16 > 0$, by the Intermediate Value Theorem a root exists in $[2, 3]$.<br><b>b</b> $m_0 = \frac{2 + 3}{2} = 2.5$. $f(2.5) = (2.5)^3 - 2(2.5) - 5 = 15.625 - 5 - 5 = 5.625$.<br><b>c</b> Since $f(2) = -1 < 0$ and $f(2.5) = 5.625 > 0$, the new interval is $[2, 2.5]$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">6.</span> A root of the equation $x^2 - 7 = 0$ is to be approximated using the bisection method starting with interval $[2, 3]$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Perform the first iteration to find $m_0$ and the new interval.</li><li>Perform the second iteration to find $m_1$ and the new interval.</li><li>State the approximation of the root after two iterations and the maximum possible error.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> Interval $[2, 3]$, $f(x) = x^2 - 7$. $f(2) = -3$, $f(3) = 2$. Midpoint $m_0 = 2.5$. $f(2.5) = 6.25 - 7 = -0.75$. Since $f(2.5) < 0$ and $f(3) > 0$, new interval is $[2.5, 3]$.<br><b>b</b> Midpoint $m_1 = \frac{2.5 + 3}{2} = 2.75$. $f(2.75) = (2.75)^2 - 7 = 7.5625 - 7 = 0.5625$. Since $f(2.5) < 0$ and $f(2.75) > 0$, new interval is $[2.5, 2.75]$.<br><b>c</b> Approximation is $2.75$. Maximum possible error is half the interval length: $\frac{2.75 - 2.5}{2} = 0.125$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">7.</span> Given the function $f(x) = e^x - 3x$, perform bisection on the interval $[1, 2]$ (note: use $e \approx 2.718$).</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Evaluate $f(1)$ and $f(2)$ to verify a root exists in $[1, 2]$.</li><li>Calculate $m_0$ and $f(m_0)$ to 3 decimal places.</li><li>Determine the refined interval after one iteration.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> $f(1) = e^1 - 3(1) = 2.718 - 3 = -0.282 < 0$. $f(2) = e^2 - 3(2) = 7.389 - 6 = 1.389 > 0$. Root exists in $[1, 2]$.<br><b>b</b> $m_0 = \frac{1 + 2}{2} = 1.5$. $f(1.5) = e^{1.5} - 3(1.5) = 4.482 - 4.5 = -0.018$.<br><b>c</b> Since $f(1.5) = -0.018 < 0$ and $f(2) = 1.389 > 0$, the refined interval is $[1.5, 2]$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">8.</span> Consider the polynomial $f(x) = x^3 + x - 3$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Show that a root lies in the interval $[1, 1.5]$.</li><li>Compute the midpoint $m_0$ and $f(m_0)$.</li><li>What is the length of the interval of uncertainty after 4 total bisection steps starting from $[1, 2]$?</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> $f(1) = 1^3 + 1 - 3 = -1$. $f(1.5) = (1.5)^3 + 1.5 - 3 = 3.375 + 1.5 - 3 = 1.875$. Since $f(1) < 0$ and $f(1.5) > 0$, a root lies in $[1, 1.5]$.<br><b>b</b> $m_0 = \frac{1 + 1.5}{2} = 1.25$. $f(1.25) = (1.25)^3 + 1.25 - 3 = 1.9531 + 1.25 - 3 = 0.2031$.<br><b>c</b> Initial interval length is $2 - 1 = 1$. After 4 iterations, the length is $\frac{1}{2^4} = \frac{1}{16} = 0.0625$.</div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section C: Problem-Solving &amp; Reasoning</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">9.</span> An engineer uses the bisection method to solve $f(x) = x^3 - 6x - 2 = 0$. The initial interval is $[2, 3]$.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Verify that a root lies in $[2, 3]$ and calculate the first two midpoints $m_0$ and $m_1$.</li><li>Complete two full iterations of the bisection algorithm, clearly stating the sequence of intervals.</li><li>Determine the minimum number of iterations required to guarantee an error of less than $0.05$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> $f(2) = 8 - 12 - 2 = -6$. $f(3) = 27 - 18 - 2 = 7$. Sign change implies root in $[2, 3]$. $m_0 = 2.5$. $f(2.5) = 15.625 - 15 - 2 = -1.375$. Since $f(2.5) < 0$ and $f(3) > 0$, new interval is $[2.5, 3]$. Second midpoint $m_1 = \frac{2.5 + 3}{2} = 2.75$.<br><b>b</b> Interval sequence: $[2, 3] \rightarrow [2.5, 3]$ (since $f(2.5) = -1.375$) $\rightarrow [2.75, 3]$ (since $f(2.75) = (2.75)^3 - 6(2.75) - 2 = 2.484 > 0$).<br><b>c</b> Initial length $L_0 = 3 - 2 = 1$. We require $\frac{1}{2^n} < 0.05 \implies 2^n > 20$. Since $2^4 = 16$ and $2^5 = 32$, a minimum of $5$ iterations is required.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">10.</span> Consider the continuous function $f(x) = \ln(x) - x + 2$.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Show that the equation $f(x) = 0$ has a root in the interval $[3, 4]$ (use $\ln(3) \approx 1.099$ and $\ln(4) \approx 1.386$).</li><li>Perform two iterations of the bisection method to find the interval containing the root after the second iteration.</li><li>Explain why the bisection method may fail to find a root if the function is not continuous on the given interval.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> $f(3) = \ln(3) - 3 + 2 \approx 1.099 - 1 = 0.099 > 0$. $f(4) = \ln(4) - 4 + 2 \approx 1.386 - 2 = -0.614 < 0$. Since $f(3) > 0$ and $f(4) < 0$, by the Intermediate Value Theorem a root exists in $[3, 4]$.<br><b>b</b> Iteration 1: $m_0 = \frac{3 + 4}{2} = 3.5$. $f(3.5) = \ln(3.5) - 3.5 + 2 \approx 1.253 - 1.5 = -0.247$. Since $f(3) > 0$ and $f(3.5) < 0$, the new interval is $[3, 3.5]$. Iteration 2: $m_1 = \frac{3 + 3.5}{2} = 3.25$. $f(3.25) = \ln(3.25) - 3.25 + 2 \approx 1.179 - 1.25 = -0.071$. Since $f(3) > 0$ and $f(3.25) < 0$, the new interval is $[3, 3.25]$.<br><b>c</b> The bisection method relies on the Intermediate Value Theorem, which requires continuity. If a function is discontinuous (e.g., has a vertical asymptote or jump), the function values at the endpoints can have opposite signs without the graph ever crossing the $x$-axis, meaning no root exists in that interval.</div>
+          </details>
+        </article>
+
+    <aside class="bundle-cta no-print">
+      <div>
+        <h3 style="margin-bottom: 4px;">Get All 320+ Year 10 &amp; 10A Worksheets + Worked Solutions (PDF Bundle)</h3>
+        <p style="color: var(--muted); font-size: 0.93rem;">Download all 11 chapters (Easy, Moderate &amp; VCE-Prep Extension sheets) neatly organised into printable PDFs for <strong>AU$24.99</strong>.</p>
+      </div>
+      <a href="../grade-10-maths.html#bundle" class="btn-primary">Get Complete Bundle (AU$24.99) &rarr;</a>
+    </aside>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; 2026 AustralianMathsTutors.com &bull; Victorian Curriculum Year 10 &amp; 10A Mathematics</p>
+      <div class="footer-links">
+        <a href="../grade-10-maths.html">All Year 10 Topics</a>
+        <a href="../vce-specialist-methods.html">VCE Coaching</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

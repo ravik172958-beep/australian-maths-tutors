@@ -1,0 +1,135 @@
+import os
+import re
+import shutil
+
+FOLDER = r"C:\Users\HP\Desktop\AustralianMathsTutors\worksheets"
+BACKUP_DIR = os.path.join(FOLDER, "backup_html")
+REPORT_FILE = os.path.join(FOLDER, "latex_fix_report.txt")
+
+os.makedirs(BACKUP_DIR, exist_ok=True)
+
+# 1. Restore control characters created by unescaped Python backslashes
+CONTROL_CHAR_FIXES = [
+    ("\x0crac", r"\frac"),       # \f -> form feed
+    ("\x0cdfrac", r"\dfrac"),     # \f -> form feed (if \fd...)
+    ("\x08eta", r"\beta"),       # \b -> backspace
+    ("\x08inom", r"\binom"),     # \b -> backspace
+    ("\x07lpha", r"\alpha"),     # \a -> bell
+    ("\x07ngle", r"\angle"),     # \a -> bell
+    ("\x07pprox", r"\approx"),   # \a -> bell
+    ("\x09imes", r"\times"),     # \t -> tab
+    ("\x09heta", r"\theta"),     # \t -> tab
+    ("\x09riangle", r"\triangle"),
+    ("\x09ext", r"\text"),
+    ("\x0dight", r"\right"),     # \r -> carriage return
+]
+
+# 2. Regex fixes for stripped backslashes in plain HTML text
+STRIPPED_BACKSLASH_FIXES = [
+    (re.compile(r"(?<![a-zA-Z\\])rac\{"), r"\\frac{"),
+    (re.compile(r"(?<![a-zA-Z\\])dfrac\{"), r"\\dfrac{"),
+    (re.compile(r"(?<![a-zA-Z\\])ight([\)\]\}\|])"), r"\\right\1"),
+    (re.compile(r"\\frac\s*([0-9a-zA-Z])\s*([0-9a-zA-Z])(?![0-9a-zA-Z\{])"), r"\\frac{\1}{\2}"),
+]
+
+def wrap_bare_latex_outside_math(html_body):
+    """Wraps bare \frac{...}{...} or \sqrt{...} in $...$ if outside existing $...$ or \(...\) blocks."""
+    # Split by existing math delimiters and HTML tags so we don't double-wrap
+    tokens = re.split(r"(\$\$[\s\S]*?\$\$|\$[^\$]*?\$|\\\(.*?\\\)|\\\[[\s\S]*?\\\]|<[^>]+>)", html_body)
+    
+    bare_cmd_pattern = re.compile(
+        r"(\\(?:d?frac|sqrt)\{(?:[^{}]|\{[^{}]*\})*\}(?:\{(?:[^{}]|\{[^{}]*\})*\})?)"
+    )
+
+    for i in range(0, len(tokens), 2):  # Even indices are plain text outside tags and math delimiters
+        if tokens[i]:
+            tokens[i] = bare_cmd_pattern.sub(r"$\1$", tokens[i])
+    return "".join(tokens)
+
+def find_malformed_fracs(text):
+    """Finds \frac instances that don't have two valid {numerator}{denominator} brace groups."""
+    issues = []
+    for m in re.finditer(r"\\d?frac\b", text):
+        pos = m.end()
+        snippet = text[m.start():m.start() + 45].replace("\n", " ")
+        # Check that two balanced {...} groups follow
+        rem = text[pos:].lstrip()
+        if not rem.startswith("{"):
+            issues.append(f"Missing opening brace after \\frac: '{snippet}'")
+            continue
+        depth = 0
+        groups = 0
+        for idx, ch in enumerate(rem):
+            if ch == "{":
+                depth += 1
+            elif ch == "}":
+                depth -= 1
+                if depth == 0:
+                    groups += 1
+                    if groups == 2:
+                        break
+                    # Next non-space char must be '{' for denominator
+                    rest = rem[idx + 1:].lstrip()
+                    if not rest.startswith("{"):
+                        issues.append(f"Missing denominator brace in \\frac: '{snippet}'")
+                        break
+        if groups < 2 and not any(snippet in x for x in issues):
+            issues.append(f"Unclosed brace in \\frac: '{snippet}'")
+    return issues
+
+def process_all_files():
+    html_files = sorted([f for f in os.listdir(FOLDER) if f.lower().endswith(".html")])
+    report = []
+    fixed_count = 0
+
+    for filename in html_files:
+        filepath = os.path.join(FOLDER, filename)
+        backup_path = os.path.join(BACKUP_DIR, filename)
+
+        with open(filepath, "r", encoding="utf-8", errors="replace") as f:
+            original = f.read()
+
+        if not os.path.exists(backup_path):
+            shutil.copy2(filepath, backup_path)
+
+        updated = original
+
+        # Step A: Fix control characters (\x0crac -> \frac, etc.)
+        for bad, good in CONTROL_CHAR_FIXES:
+            updated = updated.replace(bad, good)
+
+        # Step B: Fix stripped backslashes (rac{ -> \frac{, ight) -> \right))
+        for pattern, replacement in STRIPPED_BACKSLASH_FIXES:
+            updated = pattern.sub(replacement, updated)
+
+        # Step C: Wrap bare \frac / \sqrt commands inside <body> that lack $...$
+        if "<body" in updated:
+            head, body = updated.split("<body", 1)
+            body = wrap_bare_latex_outside_math(body)
+            updated = head + "<body" + body
+
+        # Step D: Check for any remaining broken braces in \frac
+        remaining_issues = find_malformed_fracs(updated)
+
+        if updated != original:
+            with open(filepath, "w", encoding="utf-8") as f:
+                f.write(updated)
+            fixed_count += 1
+
+        if updated != original or remaining_issues:
+            report.append(f"=== {filename} ===")
+            if updated != original:
+                report.append("  [AUTO-FIXED] Repaired corrupted \\frac / escape sequences / delimiters.")
+            for issue in remaining_issues:
+                report.append(f"  [NEEDS MANUAL CHECK] {issue}")
+            report.append("")
+
+    with open(REPORT_FILE, "w", encoding="utf-8") as out:
+        out.write("\n".join(report) if report else "All 321 HTML files clean!")
+
+    print(f"Processed {len(html_files)} files. Auto-fixed {fixed_count} files.")
+    print(f"Original files backed up to: {BACKUP_DIR}")
+    print(f"Detailed report saved to: {REPORT_FILE}")
+
+if __name__ == "__main__":
+    process_all_files()

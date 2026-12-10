@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Year 10 Maths Worksheet: 9I Linear Regression Using Technology (10A) (Sheet 3 • Extension / VCE Prep (Hard)) | Australian Maths Tutors</title>
+  <meta name="description" content="Victorian Curriculum Year 10 &amp; 10A Maths practice worksheet on 9I Linear Regression Using Technology (10A) (Sheet 3 • Extension / VCE Prep (Hard)). Includes MCQs, short-answer, and problem-solving questions with worked solutions." />
+  <link rel="canonical" href="https://www.australianmathstutors.com/worksheets/9i-linear-regression-using-technology-10a-sheet-3.html" />
+  <link rel="alternate" hreflang="en-AU" href="https://www.australianmathstutors.com/worksheets/9i-linear-regression-using-technology-10a-sheet-3.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+
+  <!-- KaTeX for Crisp Mathematical Typesetting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+
+  <style>
+    .ws-wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+    .ws-header { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 26px; margin-bottom: 30px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .ws-badge { font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 5px; background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); }
+    .ws-badge.tier { color: #f59e0b; border-color: #f59e0b; background: rgba(255,255,255,0.04); }
+    .ws-header-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+    .ws-sec-title { font-size: 1.25rem; margin: 28px 0 14px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .ws-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px 22px; margin-bottom: 16px; }
+    .q-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
+    .q-stem { font-weight: 600; color: var(--text); }
+    .q-num { color: var(--accent); font-weight: 700; margin-right: 6px; }
+    .q-marks { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+    .mcq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 10px; }
+    .mcq-opt { background: var(--surface-alt); border: 1px solid var(--border); padding: 9px 12px; border-radius: 6px; font-size: 0.95rem; }
+    .part-list { list-style-type: lower-alpha; padding-left: 24px; color: #e5e7eb; }
+    .part-list li { margin-bottom: 8px; }
+    .svg-wrap { display: flex; justify-content: center; margin: 14px 0; }
+    .sol-box { margin-top: 14px; }
+    .sol-box summary { display: inline-block; cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--accent); background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); padding: 6px 12px; border-radius: 6px; user-select: none; }
+    .sol-content { margin-top: 10px; padding: 14px; background: #090e1a; border: 1px solid var(--border); border-radius: 6px; font-size: 0.94rem; color: #d1d5db; }
+    .ans-correct { color: #34d399; font-weight: 700; margin-bottom: 6px; }
+    .student-strip { display: none; }
+    .bundle-cta { margin-top: 36px; background: var(--surface-alt); border: 1px solid var(--accent); border-radius: 10px; padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+
+    @media print {
+      body { background: #ffffff !important; color: #111827 !important; }
+      .navbar, .footer, .no-print { display: none !important; }
+      .ws-wrap { padding: 0; max-width: 100%; }
+      .ws-header, .ws-card, .mcq-opt { background: #ffffff !important; color: #111827 !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .q-stem, .q-num, .part-list, .ws-sec-title { color: #111827 !important; }
+      .ws-badge { background: #f1f5f9 !important; color: #0f172a !important; border: 1px solid #cbd5e1 !important; }
+      .student-strip { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; margin-top: 16px; padding-top: 12px; border-top: 1px solid #cbd5e1; font-size: 0.9rem; }
+      svg text { fill: #111827 !important; }
+      svg line, svg rect, svg circle, svg polygon, svg path { stroke: #111827 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">Australian<span>Maths</span>Tutors</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../grade-10-maths.html">Year 10 Worksheets</a>
+        <a href="../vce-specialist-methods.html">VCE (VIC)</a>
+        <a href="../hsc-extension-maths.html">HSC Extension (NSW)</a>
+        <a href="../index.html#book" class="btn-nav">Book Trial Lesson</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ws-wrap">
+    <header class="ws-header">
+      <div class="badge-row">
+        <span class="ws-badge">Chapter 9: Statistics</span>
+        <span class="ws-badge">Subtopic 9I</span>
+        <span class="ws-badge tier">Sheet 3 • Extension / VCE Prep (Hard)</span>
+      </div>
+      <div class="ws-header-top">
+        <div>
+          <h1 style="font-size: 1.75rem; margin-bottom: 8px;">9I Linear Regression Using Technology (10A) &mdash; Sheet 3</h1>
+          <p style="color: var(--muted); font-size: 0.95rem; max-width: 680px;">Interpreting least-squares regression equations y = bx + a, correlation coefficient r, and coefficient of determination r^2.</p>
+        </div>
+        <button onclick="window.print()" class="btn-primary no-print">Download PDF / Print</button>
+      </div>
+      <div class="student-strip">
+        <div><strong>Name:</strong> ___________________________</div>
+        <div><strong>Date:</strong> ______________</div>
+        <div><strong>Score:</strong> _____ / 24</div>
+      </div>
+    </header>
+
+    <h2 class="ws-sec-title">Section A: Multiple-Choice Questions (1 mark each)</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">1.</span> Given a least-squares regression line of $y = -1.82x + 14.50$ with a coefficient of determination of $r^2 = 0.81$, what is the exact value of the correlation coefficient $r$?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $0.90$</div><div class="mcq-opt"><strong>B.</strong> $-0.90$</div><div class="mcq-opt"><strong>C.</strong> $0.81$</div><div class="mcq-opt"><strong>D.</strong> $-0.81$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>The coefficient of determination is $r^2 = 0.81$. The correlation coefficient $r$ is the square root of $r^2$, and its sign must match the sign of the gradient $b$ of the least-squares regression line. Since the gradient $b = -1.82$ is negative, $r = -\sqrt{0.81} = -0.90$.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">2.</span> A bivariate data set yields a regression line $\hat{y} = 2.45x - 3.10$ and a correlation coefficient $r = 0.85$. What percentage of the variation in the response variable $y$ is explained by the variation in the explanatory variable $x$?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $85.0\%$</div><div class="mcq-opt"><strong>B.</strong> $92.2\%$</div><div class="mcq-opt"><strong>C.</strong> $72.3\%$</div><div class="mcq-opt"><strong>D.</strong> $65.5\%$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: C</p>
+              <div>The percentage of variation explained by the explanatory variable is given by the coefficient of determination, $r^2$. Calculating $r^2 = (0.85)^2 = 0.7225$. Expressed as a percentage, this is $0.7225 \times 100\% = 72.25\% \approx 72.3\%$.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">3.</span> The summary statistics for a data set of $n = 20$ paired values are: mean of $x$, $\bar{x} = 10.0$; mean of $y$, $\bar{y} = 50.0$; standard deviation of $x$, $s_x = 2.0$; standard deviation of $y$, $s_y = 5.0$; and correlation coefficient $r = 0.60$. What is the gradient $b$ of the least-squares regression line $y = bx + a$?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $1.50$</div><div class="mcq-opt"><strong>B.</strong> $0.24$</div><div class="mcq-opt"><strong>C.</strong> $2.50$</div><div class="mcq-opt"><strong>D.</strong> $0.60$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: A</p>
+              <div>The gradient of the least-squares regression line is calculated using the formula $b = r \left(\frac{s_y}{s_x}\right)$. Substituting the given values: $b = 0.60 \times \left(\frac{5.0}{2.0}\right) = 0.60 \times 2.5 = 1.50$.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">4.</span> Which of the following statements regarding the least-squares regression line $\hat{y} = bx + a$ is always mathematically correct?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> The line always passes through the origin $(0, 0)$.</div><div class="mcq-opt"><strong>B.</strong> The sum of the residuals around the regression line is always strictly greater than zero.</div><div class="mcq-opt"><strong>C.</strong> The point $(\bar{x}, \bar{y})$ always lies on the least-squares regression line.</div><div class="mcq-opt"><strong>D.</strong> The correlation coefficient $r$ has the exact same numerical value as the gradient $b$.</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: C</p>
+              <div>By definition, the least-squares regression line is constructed such that it always passes through the point of means, $(\bar{x}, \bar{y})$. The sum of the residuals is always zero, not greater than zero. The line does not necessarily pass through the origin, and the gradient $b$ is scaled by the ratio of standard deviations $s_y/s_x$, so it does not equal $r$ unless $s_y = s_x$.</div>
+            </div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section B: Short-Answer Fluency Questions</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">5.</span> A study investigates the relationship between study hours ($x$) and exam score ($y$). The least-squares regression line is determined to be $\hat{y} = 4.25x + 35.50$, with $r = 0.820$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Interpret the gradient $b = 4.25$ in the context of this study.</li><li>Predict the exam score for a student who studies for $6.0$ hours.</li><li>Calculate the coefficient of determination and interpret its meaning as a percentage.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">a) For every additional hour studied, the predicted exam score increases on average by $4.25$ marks.<br>b) Substitute $x = 6.0$: $\hat{y} = 4.25(6.0) + 35.50 = 25.50 + 35.50 = 61.0$.<br>c) $r^2 = (0.820)^2 = 0.6724$, meaning $67.24\%$ of the variation in exam scores is explained by the variation in study hours.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">6.</span> The relationship between ambient temperature ($x$, in $^\circ\text{C}$) and daily electricity consumption ($y$, in kWh) for $n = 15$ households has summary statistics: $\bar{x} = 22.0$, $\bar{y} = 45.0$, $s_x = 4.5$, $s_y = 9.0$, and $r = -0.75$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Determine the equation of the least-squares regression line in the form $\hat{y} = bx + a$.</li><li>Calculate the value of the vertical intercept $a$ correct to two decimal places.</li><li>Explain whether it is statistically valid to use this model to predict electricity consumption when the temperature is $45^\circ\text{C}$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">a) First find $b$: $b = r \left(\frac{s_y}{s_x}\right) = -0.75 \left(\frac{9.0}{4.5}\right) = -0.75 \times 2.0 = -1.5$.<br>b) Use $a = \bar{y} - b\bar{x}$: $a = 45.0 - (-1.5)(22.0) = 45.0 + 33.0 = 78.00$. Thus $\hat{y} = -1.5x + 78.00$.<br>c) No, $45^\circ\text{C}$ is well outside the range of observed temperature data (extrapolation), making the prediction unreliable.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">7.</span> Residual analysis is performed on a bivariate data set. The regression equation is $\hat{y} = 3.20x - 5.40$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Define the term 'residual' in the context of linear regression.</li><li>Calculate the residual for the data point $(5.0, 11.0)$. Is the data point above or below the regression line?</li><li>Explain what a random, evenly dispersed residual plot indicates about the original bivariate data.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">a) A residual is the vertical distance between an observed data value and the predicted value: $\text{residual} = y - \hat{y}$.<br>b) Predicted value $\hat{y} = 3.20(5.0) - 5.40 = 16.00 - 5.40 = 10.60$. Residual $= 11.0 - 10.60 = +0.40$. Since the residual is positive, the data point lies above the regression line.<br>c) A random residual plot indicates that the linear model is appropriate for the data.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">8.</span> Consider a data set where the least-squares regression line is given by $\hat{y} = -0.65x + 12.40$ and the coefficient of determination is $r^2 = 0.5476$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Calculate the exact value of the correlation coefficient $r$, justifying your choice of sign.</li><li>Find the predicted value of $y$ when $x = 12.0$.</li><li>If each value of $x$ is multiplied by $2$ and $5$ is added to every value of $y$, state the effect on the correlation coefficient $r$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">a) $r = -\sqrt{0.5476} = -0.74$, because the gradient $b = -0.65$ is negative, so $r$ must also be negative.<br>b) $\hat{y} = -0.65(12.0) + 12.40 = -7.80 + 12.40 = 4.60$.<br>c) Linear transformations (scaling and shifting) of variables do not affect the correlation coefficient $r$. Thus, $r$ remains unchanged at $-0.74$.</div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section C: Problem-Solving &amp; Reasoning</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">9.</span> A researcher analyses the relationship between two variables, $x$ and $y$, yielding the summary statistics: $\sum x = 120.0$, $\sum y = 300.0$, $\sum x^2 = 1520.0$, $\sum y^2 = 9500.0$, and $\sum xy = 3700.0$ for a sample size of $n = 10$.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Calculate the means $\bar{x}$ and $\bar{y}$, and the standard deviations $s_x$ and $s_y$ (using sample divisor $n-1 = 9$). Give answers to two decimal places.</li><li>Calculate the Pearson correlation coefficient $r$ correct to three decimal places.</li><li>Derive the least-squares regression line equation $\hat{y} = bx + a$ and interpret the intercept $a$ in context.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">a) $\bar{x} = 120.0 / 10 = 12.00$, $\bar{y} = 300.0 / 10 = 30.00$.<br>Using $s_x = \sqrt{\frac{\sum x^2 - n\bar{x}^2}{n-1}}$: $\sum x^2 - n\bar{x}^2 = 1520 - 10(144) = 80$. Thus $s_x = \sqrt{80/9} = \sqrt{8.8889} = 2.98$.<br>For $y$: $\sum y^2 - n\bar{y}^2 = 9500 - 10(900) = 500$. Thus $s_y = \sqrt{500/9} = \sqrt{55.5556} = 7.45$.<br>b) Using $r = \frac{\sum xy - n\bar{x}\bar{y}}{(n-1)s_x s_y}$: Numerator $= 3700 - 10(12)(30) = 3700 - 3600 = 100$. Denominator $= 9 \times 2.9814 \times 7.4536 \approx 200.0$. Thus $r = 100 / 200.0 = 0.500$.<br>c) $b = r(s_y / s_x) = 0.500 \times (7.4536 / 2.9814) = 1.25$. Then $a = \bar{y} - b\bar{x} = 30.00 - 1.25(12.00) = 30.00 - 15.00 = 15.00$. Regression line: $\hat{y} = 1.25x + 15.00$. Intercept $a = 15.00$ represents the predicted value of $y$ when $x = 0$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">10.</span> A biostatistician models the relationship between patient age ($x$, in years) and recovery time ($y$, in days) for a medical trial. The resulting least-squares regression equation is $\hat{y} = 0.45x + 2.10$, and the coefficient of determination is $r^2 = 0.64$.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Find the correlation coefficient $r$, given that age and recovery time are positively correlated.</li><li>If the standard deviation of patient ages is $s_x = 8.0$ years, calculate the standard deviation of recovery times $s_y$.</li><li>A 40-year-old patient has an actual recovery time of $22.5$ days. Calculate the residual for this patient and comment on whether the model overestimates or underestimates their recovery time.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">a) Since the correlation is positive and $r^2 = 0.64$, $r = \sqrt{0.64} = 0.80$.<br>b) Using $b = r(s_y / s_x)$, substitute the known values: $0.45 = 0.80 \times (s_y / 8.0)$. Solving for $s_y$: $0.45 = 0.10 \times s_y \implies s_y = 4.5$ days.<br>c) First find the predicted recovery time for $x = 40$: $\hat{y} = 0.45(40) + 2.10 = 18.0 + 2.10 = 20.10$ days. The residual is $\text{residual} = y - \hat{y} = 22.5 - 20.10 = +2.40$ days. Since the residual is positive, the actual recovery time is greater than predicted, meaning the model underestimates the patient's recovery time.</div>
+          </details>
+        </article>
+
+    <aside class="bundle-cta no-print">
+      <div>
+        <h3 style="margin-bottom: 4px;">Get All 320+ Year 10 &amp; 10A Worksheets + Worked Solutions (PDF Bundle)</h3>
+        <p style="color: var(--muted); font-size: 0.93rem;">Download all 11 chapters (Easy, Moderate &amp; VCE-Prep Extension sheets) neatly organised into printable PDFs for <strong>AU$24.99</strong>.</p>
+      </div>
+      <a href="../grade-10-maths.html#bundle" class="btn-primary">Get Complete Bundle (AU$24.99) &rarr;</a>
+    </aside>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; 2026 AustralianMathsTutors.com &bull; Victorian Curriculum Year 10 &amp; 10A Mathematics</p>
+      <div class="footer-links">
+        <a href="../grade-10-maths.html">All Year 10 Topics</a>
+        <a href="../vce-specialist-methods.html">VCE Coaching</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

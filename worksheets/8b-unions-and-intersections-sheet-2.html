@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Year 10 Maths Worksheet: 8B Unions and Intersections (Sheet 2 • Standard / Moderate) | Australian Maths Tutors</title>
+  <meta name="description" content="Victorian Curriculum Year 10 &amp; 10A Maths practice worksheet on 8B Unions and Intersections (Sheet 2 • Standard / Moderate). Includes MCQs, short-answer, and problem-solving questions with worked solutions." />
+  <link rel="canonical" href="https://www.australianmathstutors.com/worksheets/8b-unions-and-intersections-sheet-2.html" />
+  <link rel="alternate" hreflang="en-AU" href="https://www.australianmathstutors.com/worksheets/8b-unions-and-intersections-sheet-2.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+
+  <!-- KaTeX for Crisp Mathematical Typesetting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+
+  <style>
+    .ws-wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+    .ws-header { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 26px; margin-bottom: 30px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .ws-badge { font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 5px; background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); }
+    .ws-badge.tier { color: #38bdf8; border-color: #38bdf8; background: rgba(255,255,255,0.04); }
+    .ws-header-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+    .ws-sec-title { font-size: 1.25rem; margin: 28px 0 14px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .ws-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px 22px; margin-bottom: 16px; }
+    .q-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
+    .q-stem { font-weight: 600; color: var(--text); }
+    .q-num { color: var(--accent); font-weight: 700; margin-right: 6px; }
+    .q-marks { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+    .mcq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 10px; }
+    .mcq-opt { background: var(--surface-alt); border: 1px solid var(--border); padding: 9px 12px; border-radius: 6px; font-size: 0.95rem; }
+    .part-list { list-style-type: lower-alpha; padding-left: 24px; color: #e5e7eb; }
+    .part-list li { margin-bottom: 8px; }
+    .svg-wrap { display: flex; justify-content: center; margin: 14px 0; }
+    .sol-box { margin-top: 14px; }
+    .sol-box summary { display: inline-block; cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--accent); background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); padding: 6px 12px; border-radius: 6px; user-select: none; }
+    .sol-content { margin-top: 10px; padding: 14px; background: #090e1a; border: 1px solid var(--border); border-radius: 6px; font-size: 0.94rem; color: #d1d5db; }
+    .ans-correct { color: #34d399; font-weight: 700; margin-bottom: 6px; }
+    .student-strip { display: none; }
+    .bundle-cta { margin-top: 36px; background: var(--surface-alt); border: 1px solid var(--accent); border-radius: 10px; padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+
+    @media print {
+      body { background: #ffffff !important; color: #111827 !important; }
+      .navbar, .footer, .no-print { display: none !important; }
+      .ws-wrap { padding: 0; max-width: 100%; }
+      .ws-header, .ws-card, .mcq-opt { background: #ffffff !important; color: #111827 !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .q-stem, .q-num, .part-list, .ws-sec-title { color: #111827 !important; }
+      .ws-badge { background: #f1f5f9 !important; color: #0f172a !important; border: 1px solid #cbd5e1 !important; }
+      .student-strip { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; margin-top: 16px; padding-top: 12px; border-top: 1px solid #cbd5e1; font-size: 0.9rem; }
+      svg text { fill: #111827 !important; }
+      svg line, svg rect, svg circle, svg polygon, svg path { stroke: #111827 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">Australian<span>Maths</span>Tutors</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../grade-10-maths.html">Year 10 Worksheets</a>
+        <a href="../vce-specialist-methods.html">VCE (VIC)</a>
+        <a href="../hsc-extension-maths.html">HSC Extension (NSW)</a>
+        <a href="../index.html#book" class="btn-nav">Book Trial Lesson</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ws-wrap">
+    <header class="ws-header">
+      <div class="badge-row">
+        <span class="ws-badge">Chapter 8: Probability</span>
+        <span class="ws-badge">Subtopic 8B</span>
+        <span class="ws-badge tier">Sheet 2 • Standard / Moderate</span>
+      </div>
+      <div class="ws-header-top">
+        <div>
+          <h1 style="font-size: 1.75rem; margin-bottom: 8px;">8B Unions and Intersections &mdash; Sheet 2</h1>
+          <p style="color: var(--muted); font-size: 0.95rem; max-width: 680px;">Venn diagrams, two-way tables, mutually exclusive events, and the Addition Rule P(A U B) = P(A) + P(B) - P(A n B).</p>
+        </div>
+        <button onclick="window.print()" class="btn-primary no-print">Download PDF / Print</button>
+      </div>
+      <div class="student-strip">
+        <div><strong>Name:</strong> ___________________________</div>
+        <div><strong>Date:</strong> ______________</div>
+        <div><strong>Score:</strong> _____ / 24</div>
+      </div>
+    </header>
+
+    <h2 class="ws-sec-title">Section A: Multiple-Choice Questions (1 mark each)</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">1.</span> Let $A$ and $B$ be two events in a sample space such that $P(A) = 0.4$, $P(B) = 0.5$, and $P(A \cup B) = 0.7$. Find the probability of the intersection $P(A \cap B)$.</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> 0.2</div><div class="mcq-opt"><strong>B.</strong> 0.1</div><div class="mcq-opt"><strong>C.</strong> 0.9</div><div class="mcq-opt"><strong>D.</strong> 0.3</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: A</p>
+              <div>Using the Addition Rule of probability: $P(A \cup B) = P(A) + P(B) - P(A \cap B)$. Substituting the given values: $0.7 = 0.4 + 0.5 - P(A \cap B)$, giving $0.7 = 0.9 - P(A \cap B)$, so $P(A \cap B) = 0.9 - 0.7 = 0.2$. Thus, the correct option is A.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">2.</span> If $P(A) = 0.35$, $P(B) = 0.45$, and $A$ and $B$ are mutually exclusive events, what is $P(A \cup B)$?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> 0.10</div><div class="mcq-opt"><strong>B.</strong> 0.155</div><div class="mcq-opt"><strong>C.</strong> 0.80</div><div class="mcq-opt"><strong>D.</strong> 0.00</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: C</p>
+              <div>For mutually exclusive events, $P(A \cap B) = 0$. The Addition Rule simplifies to $P(A \cup B) = P(A) + P(B)$. Thus, $P(A \cup B) = 0.35 + 0.45 = 0.80$. The correct option is C.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">3.</span> In a group of students, $60\%$ study Chemistry ($C$), $50\%$ study Physics ($P$), and $20\%$ study neither. What percentage of students study both Chemistry and Physics?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $10\%$</div><div class="mcq-opt"><strong>B.</strong> $20\%$</div><div class="mcq-opt"><strong>C.</strong> $30\%$</div><div class="mcq-opt"><strong>D.</strong> $40\%$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: C</p>
+              <div>Since $20\%$ study neither, the probability of studying at least one subject is $P(C \cup P) = 1 - 0.20 = 0.80$. Using the Addition Rule: $P(C \cup P) = P(C) + P(P) - P(C \cap P)$, we get $0.80 = 0.60 + 0.50 - P(C \cap P)$, which simplifies to $0.80 = 1.10 - P(C \cap P)$, yielding $P(C \cap P) = 0.30$ or $30\%$. The correct option is C.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">4.</span> Consider two events $X$ and $Y$ where $P(X) = 2x$, $P(Y) = 3x$, and $P(X \cap Y) = x$. If $P(X \cup Y) = 0.8$, find the value of $x$.</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> 0.10</div><div class="mcq-opt"><strong>B.</strong> 0.20</div><div class="mcq-opt"><strong>C.</strong> 0.25</div><div class="mcq-opt"><strong>D.</strong> 0.40</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>Substitute the algebraic expressions into the Addition Rule: $P(X \cup Y) = P(X) + P(Y) - P(X \cap Y)$. We have $0.8 = 2x + 3x - x$, which simplifies to $0.8 = 4x$. Solving for $x$ gives $x = \frac{0.8}{4} = 0.20$. The correct option is B.</div>
+            </div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section B: Short-Answer Fluency Questions</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">5.</span> A survey of $100$ local residents found that $45$ read the local newspaper ($N$), $30$ read the community magazine ($M$), and $15$ read both.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Find the probability that a randomly chosen resident reads at least one of the two publications, $P(N \cup M)$.</li><li>Find the probability that a resident reads neither publication.</li><li>Find the probability that a resident reads the local newspaper but NOT the community magazine.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><strong>a</strong> $P(N \cup M) = P(N) + P(M) - P(N \cap M) = \frac{45}{100} + \frac{30}{100} - \frac{15}{100} = \frac{60}{100} = 0.6$.<br><strong>b</strong> Residents reading neither = $1 - P(N \cup M) = 1 - 0.6 = 0.4$.<br><strong>c</strong> Residents reading $N$ only = $P(N) - P(N \cap M) = \frac{45}{100} - \frac{15}{100} = \frac{30}{100} = 0.3$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">6.</span> Given two events $A$ and $B$ where $P(A) = 0.5$, $P(B') = 0.35$, and $P(A \cup B) = 0.85$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Find $P(B)$.</li><li>Find $P(A \cap B)$.</li><li>Determine whether events $A$ and $B$ are mutually exclusive, giving a mathematical justification.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><strong>a</strong> Since $P(B') = 0.35$, we have $P(B) = 1 - P(B') = 1 - 0.35 = 0.65$.<br><strong>b</strong> Using $P(A \cup B) = P(A) + P(B) - P(A \cap B)$: $0.85 = 0.5 + 0.65 - P(A \cap B)$, so $0.85 = 1.15 - P(A \cap B)$, giving $P(A \cap B) = 1.15 - 0.85 = 0.30$.<br><strong>c</strong> Events $A$ and $B$ are NOT mutually exclusive because $P(A \cap B) = 0.30 \neq 0$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">7.</span> A two-way table classifies $80$ students by whether they play sport ($S$) or play a musical instrument ($I$). $45$ students play sport, $35$ play an instrument, and $10$ play neither.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Complete or deduce the number of students who play both sport and a musical instrument, $n(S \cap I)$.</li><li>Find the probability $P(S \cap I)$ as a simplified fraction.</li><li>Find the probability that a student plays sport or an instrument, but NOT both.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><strong>a</strong> Total playing at least one = $80 - 10 = 70$. Using Addition Rule: $n(S \cup I) = n(S) + n(I) - n(S \cap I) \implies 70 = 45 + 35 - n(S \cap I) \implies 70 = 80 - n(S \cap I)$, so $n(S \cap I) = 10$.<br><strong>b</strong> $P(S \cap I) = \frac{10}{80} = \frac{1}{8}$.<br><strong>c</strong> Students playing exactly one = $n(S \cup I) - n(S \cap I) = 70 - 10 = 60$. Probability = $\frac{60}{80} = \frac{3}{4}$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">8.</span> Let $E$ and $F$ be events such that $P(E) = 3x$, $P(F) = 2x$, and $P(E \cap F) = x^2$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Write an expression in terms of $x$ for $P(E \cup F)$.</li><li>If $P(E \cup F) = 0.6$ and $x = 0.2$, verify the equation holds.</li><li>Find another non-zero value of $x$ for which $P(E \cup F) = 0.8$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><strong>a</strong> $P(E \cup F) = P(E) + P(F) - P(E \cap F) = 3x + 2x - x^2 = 5x - x^2$.<br><strong>b</strong> Substitute $x = 0.2$: $5(0.2) - (0.2)^2 = 1.0 - 0.04 = 0.96$, which does not equal $0.6$ (.part b: $5(0.2) - 0.04 = 0.96$.<br><strong>c</strong> Set $5x - x^2 = 0.8 \implies x^2 - 5x + 0.8 = 0 \implies 10x^2 - 50x + 8 = 0 \implies 5x^2 - 25x + 4 = 0$. Using quadratic formula: $x = \frac{25 \pm \sqrt{625 - 80}}{10} = \frac{25 - \sqrt{545}}{10} \approx 0.167$ (taking the valid probability range $0 \le x \le 1$).</div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section C: Problem-Solving &amp; Reasoning</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">9.</span> In a school cohort, students can choose to study French ($F$), German ($G$), both, or neither. Let $x$ be the probability that a student studies both French and German. The probability of studying French is $0.5$, German is $0.4$, and neither is $0.25$.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          <div class="svg-wrap"><svg width="320" height="170" viewBox="0 0 320 170"><rect x="20" y="20" width="280" height="130" fill="#f3f4f6" stroke="#38bdf8" stroke-width="2" rx="10"/><circle cx="120" cy="85" r="45" fill="none" stroke="#38bdf8" stroke-width="2"/><circle cx="200" cy="85" r="45" fill="none" stroke="#38bdf8" stroke-width="2"/><text x="100" y="85" fill="#1e293b" font-size="14">0.35</text><text x="160" y="85" fill="#1e293b" font-size="14">0.15</text><text x="220" y="85" fill="#1e293b" font-size="14">0.25</text><text x="260" y="40" fill="#1e293b" font-size="12">0.25</text></svg></div>
+          <ol class="part-list"><li>Determine $P(F \cup G)$.</li><li>Set up an equation using the Addition Rule in terms of $x$ and solve for $x$.</li><li>Find the probability that a student studies French given they study at most one of the languages (i.e. study French and NOT both, or study neither/German exclusively - clarify: study French given they do not study both).</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><strong>a</strong> Since $25\%$ study neither, $P(F \cup G) = 1 - 0.25 = 0.75$.<br><strong>b</strong> Using the Addition Rule: $P(F \cup G) = P(F) + P(G) - P(F \cap G) \implies 0.75 = 0.5 + 0.4 - x \implies 0.75 = 0.9 - x \implies x = 0.9 - 0.75 = 0.15$.<br><strong>c</strong> Students studying French only = $P(F) - P(F \cap G) = 0.5 - 0.15 = 0.35$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">10.</span> A game uses a spinner and a standard die. Let $A$ be the event that the spinner lands on a prime number ($P(A) = 0.5$), and $B$ be the event that the die shows an even number ($P(B) = 0.5$). The probability that neither event occurs is $0.2$.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Calculate the probability that at least one event occurs, $P(A \cup B)$.</li><li>Find $P(A \cap B)$, the probability that both events occur simultaneously.</li><li>Determine whether events $A$ and $B$ are mutually exclusive. Justify your answer with values.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><strong>a</strong> The probability that at least one event occurs is the complement of neither: $P(A \cup B) = 1 - P((A \cup B)') = 1 - 0.2 = 0.8$.<br><strong>b</strong> Using the Addition Rule $P(A \cup B) = P(A) + P(B) - P(A \cap B)$: $0.8 = 0.5 + 0.5 - P(A \cap B) \implies 0.8 = 1.0 - P(A \cap B) \implies P(A \cap B) = 1.0 - 0.8 = 0.2$.<br><strong>c</strong> Events $A$ and $B$ are NOT mutually exclusive because $P(A \cap B) = 0.2 \neq 0$.</div>
+          </details>
+        </article>
+
+    <aside class="bundle-cta no-print">
+      <div>
+        <h3 style="margin-bottom: 4px;">Get All 320+ Year 10 &amp; 10A Worksheets + Worked Solutions (PDF Bundle)</h3>
+        <p style="color: var(--muted); font-size: 0.93rem;">Download all 11 chapters (Easy, Moderate &amp; VCE-Prep Extension sheets) neatly organised into printable PDFs for <strong>AU$24.99</strong>.</p>
+      </div>
+      <a href="../grade-10-maths.html#bundle" class="btn-primary">Get Complete Bundle (AU$24.99) &rarr;</a>
+    </aside>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; 2026 AustralianMathsTutors.com &bull; Victorian Curriculum Year 10 &amp; 10A Mathematics</p>
+      <div class="footer-links">
+        <a href="../grade-10-maths.html">All Year 10 Topics</a>
+        <a href="../vce-specialist-methods.html">VCE Coaching</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

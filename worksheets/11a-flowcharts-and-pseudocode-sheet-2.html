@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Year 10 Maths Worksheet: 11A Flowcharts and Pseudocode (Sheet 2 • Standard / Moderate) | Australian Maths Tutors</title>
+  <meta name="description" content="Victorian Curriculum Year 10 &amp; 10A Maths practice worksheet on 11A Flowcharts and Pseudocode (Sheet 2 • Standard / Moderate). Includes MCQs, short-answer, and problem-solving questions with worked solutions." />
+  <link rel="canonical" href="https://www.australianmathstutors.com/worksheets/11a-flowcharts-and-pseudocode-sheet-2.html" />
+  <link rel="alternate" hreflang="en-AU" href="https://www.australianmathstutors.com/worksheets/11a-flowcharts-and-pseudocode-sheet-2.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+
+  <!-- KaTeX for Crisp Mathematical Typesetting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+
+  <style>
+    .ws-wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+    .ws-header { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 26px; margin-bottom: 30px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .ws-badge { font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 5px; background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); }
+    .ws-badge.tier { color: #38bdf8; border-color: #38bdf8; background: rgba(255,255,255,0.04); }
+    .ws-header-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+    .ws-sec-title { font-size: 1.25rem; margin: 28px 0 14px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .ws-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px 22px; margin-bottom: 16px; }
+    .q-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
+    .q-stem { font-weight: 600; color: var(--text); }
+    .q-num { color: var(--accent); font-weight: 700; margin-right: 6px; }
+    .q-marks { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+    .mcq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 10px; }
+    .mcq-opt { background: var(--surface-alt); border: 1px solid var(--border); padding: 9px 12px; border-radius: 6px; font-size: 0.95rem; }
+    .part-list { list-style-type: lower-alpha; padding-left: 24px; color: #e5e7eb; }
+    .part-list li { margin-bottom: 8px; }
+    .svg-wrap { display: flex; justify-content: center; margin: 14px 0; }
+    .sol-box { margin-top: 14px; }
+    .sol-box summary { display: inline-block; cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--accent); background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); padding: 6px 12px; border-radius: 6px; user-select: none; }
+    .sol-content { margin-top: 10px; padding: 14px; background: #090e1a; border: 1px solid var(--border); border-radius: 6px; font-size: 0.94rem; color: #d1d5db; }
+    .ans-correct { color: #34d399; font-weight: 700; margin-bottom: 6px; }
+    .student-strip { display: none; }
+    .bundle-cta { margin-top: 36px; background: var(--surface-alt); border: 1px solid var(--accent); border-radius: 10px; padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+
+    @media print {
+      body { background: #ffffff !important; color: #111827 !important; }
+      .navbar, .footer, .no-print { display: none !important; }
+      .ws-wrap { padding: 0; max-width: 100%; }
+      .ws-header, .ws-card, .mcq-opt { background: #ffffff !important; color: #111827 !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .q-stem, .q-num, .part-list, .ws-sec-title { color: #111827 !important; }
+      .ws-badge { background: #f1f5f9 !important; color: #0f172a !important; border: 1px solid #cbd5e1 !important; }
+      .student-strip { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; margin-top: 16px; padding-top: 12px; border-top: 1px solid #cbd5e1; font-size: 0.9rem; }
+      svg text { fill: #111827 !important; }
+      svg line, svg rect, svg circle, svg polygon, svg path { stroke: #111827 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">Australian<span>Maths</span>Tutors</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../grade-10-maths.html">Year 10 Worksheets</a>
+        <a href="../vce-specialist-methods.html">VCE (VIC)</a>
+        <a href="../hsc-extension-maths.html">HSC Extension (NSW)</a>
+        <a href="../index.html#book" class="btn-nav">Book Trial Lesson</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ws-wrap">
+    <header class="ws-header">
+      <div class="badge-row">
+        <span class="ws-badge">Chapter 11: Algorithmic Thinking</span>
+        <span class="ws-badge">Subtopic 11A</span>
+        <span class="ws-badge tier">Sheet 2 • Standard / Moderate</span>
+      </div>
+      <div class="ws-header-top">
+        <div>
+          <h1 style="font-size: 1.75rem; margin-bottom: 8px;">11A Flowcharts and Pseudocode &mdash; Sheet 2</h1>
+          <p style="color: var(--muted); font-size: 0.95rem; max-width: 680px;">Tracing sequence, selection (IF/ELSE), and iteration (WHILE/FOR loops) in flowcharts and pseudocode.</p>
+        </div>
+        <button onclick="window.print()" class="btn-primary no-print">Download PDF / Print</button>
+      </div>
+      <div class="student-strip">
+        <div><strong>Name:</strong> ___________________________</div>
+        <div><strong>Date:</strong> ______________</div>
+        <div><strong>Score:</strong> _____ / 24</div>
+      </div>
+    </header>
+
+    <h2 class="ws-sec-title">Section A: Multiple-Choice Questions (1 mark each)</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">1.</span> Consider the following pseudocode snippet:<br><code>x = 5</code><br><code>WHILE x &lt; 20 DO</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;x = x * 2 - 3</code><br><code>ENDWHILE</code><br>What is the final value of $x$ after the loop terminates?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> 19</div><div class="mcq-opt"><strong>B.</strong> 31</div><div class="mcq-opt"><strong>C.</strong> 35</div><div class="mcq-opt"><strong>D.</strong> 61</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: C</p>
+              <div>Let's trace the loop step by step:<br>Initial: $x = 5$<br>Iteration 1: $5 < 20$ is true. $x = 5 \times 2 - 3 = 10 - 3 = 7$.<br>Iteration 2: $7 < 20$ is true. $x = 7 \times 2 - 3 = 14 - 3 = 11$.<br>Iteration 3: $11 < 20$ is true. $x = 11 \times 2 - 3 = 22 - 3 = 19$.<br>Iteration 4: $19 < 20$ is true. $x = 19 \times 2 - 3 = 38 - 3 = 35$.<br>Iteration 5: $35 < 20$ is false. Loop terminates.<br> Therefore, option <strong>C</strong> (35) is correct.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">2.</span> A flowchart contains a decision box with the condition $n \pmod 3 == 0$ AND $n > 10$. Which of the following input values for $n$ will direct the flow down the **True** branch?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> 9</div><div class="mcq-opt"><strong>B.</strong> 12</div><div class="mcq-opt"><strong>C.</strong> 15</div><div class="mcq-opt"><strong>D.</strong> 21</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: C</p>
+              <div>We need $n$ to be a multiple of $3$ AND strictly greater than $10$.<br>Test A ($n=9$): $9 \pmod 3 == 0$ is true, but $9 > 10$ is false.<br>Test B ($n=12$): $12 \pmod 3 == 0$ is true, and $12 > 10$ is true. Therefore, option <strong>C</strong> (15) is correct.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">3.</span> Consider the pseudocode fragment below:<br><code>sum = 0</code><br><code>FOR i FROM 1 TO 5 STEP 2 DO</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;sum = sum + i</code><br><code>ENDFOR</code><br>What is the final value of <code>sum</code>?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> 5</div><div class="mcq-opt"><strong>B.</strong> 9</div><div class="mcq-opt"><strong>C.</strong> 15</div><div class="mcq-opt"><strong>D.</strong> 25</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: A</p>
+              <div>The <code>FOR</code> loop runs with <code>STEP 2</code> from $1$ to $5$.<br>Values taken by $i$:<br>- $i = 1$: <code>sum</code> $= 0 + 1 = 1$<br>- $i = 3$: <code>sum</code> $= 1 + 3 = 4$<br>- $i = 5$: <code>sum</code> $= 4 + 5 = 9$<br>The loop terminates after $i = 5$. Final value of <code>sum</code> is $9$.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">4.</span> A conditional structure in a flowchart evaluates <code>score</code>. If <code>score >= 80</code>, grade is 'A'; else if <code>score >= 60</code>, grade is 'B'; else grade is 'C'. If <code>score = 60</code>, what path is taken and what is the resulting grade?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> Grade 'A'</div><div class="mcq-opt"><strong>B.</strong> Grade 'B'</div><div class="mcq-opt"><strong>C.</strong> Grade 'C'</div><div class="mcq-opt"><strong>D.</strong> Error</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>Tracing with <code>score = 60</code>:<br>1. Check <code>score >= 80</code> ($60 \ge 80$ is false).<br>2. Move to <code>else if</code> branch: check <code>score >= 60</code> ($60 \ge 60$ is true).<br>3. Assign grade 'B'.<br>Thus, the resulting grade is 'B'.</div>
+            </div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section B: Short-Answer Fluency Questions</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">5.</span> Trace the execution of the following pseudocode snippet and record the variable values at each step.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li><code>a = 12</code>, <code>b = 4</code>, <code>IF a > b THEN a = a - b ELSE b = b - a ENDIF</code>. Find the values of $a$ and $b$.</li><li><code>x = 3</code>, <code>y = 7</code>, <code>WHILE x < y DO x = x + 2, y = y - 1 ENDWHILE</code>. Find the final values of $x$ and $y$.</li><li>State the total number of times the <code>WHILE</code> loop in part (b) executes.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) $a = 12, b = 4$. Condition $12 > 4$ is true, so $a = 12 - 4 = 8$. $b$ remains $4$. Final: $a = 8, b = 4$.<br>(b) Initial: $x = 3, y = 7$.<br>- Iter 1: $3 < 7$ (T) $\rightarrow x = 5, y = 6$.<br>- Iter 2: $5 < 6$ (T) $\rightarrow x = 7, y = 5$.<br>- Iter 3: $7 < 5$ (F) $\rightarrow$ Loop terminates. Final: $x = 7, y = 5$.<br>(c) The loop executes $2$ times.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">6.</span> An algorithm processes an integer array <code>arr = [2, -4, 6, 8, -1]</code> using a loop.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Write a pseudocode snippet using a <code>FOR</code> loop that counts how many elements in <code>arr</code> are strictly positive.</li><li>State the final value of the counter after executing your pseudocode in part (a).</li><li>Modify your pseudocode to compute the sum of only the positive elements.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) <code>count = 0</code><br><code>FOR EACH num IN arr DO</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;IF num > 0 THEN count = count + 1 ENDIF</code><br><code>ENDFOR</code><br>(b) Positive elements are $2, 6, 8$. The counter evaluates to $3$.<br>(c) <code>pos_sum = 0</code><br><code>FOR EACH num IN arr DO</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;IF num > 0 THEN pos_sum = pos_sum + num ENDIF</code><br><code>ENDFOR</code></div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">7.</span> Consider a selection structure used to calculate a shipping fee based on weight $w$ (in kg):</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Write the pseudocode for: If $w \le 2$, fee $= 5.00$; else if $2 < w \le 5$, fee $= 10.00$; else fee $= 10.00 + 2.50 \times (w - 5)$.</li><li>Calculate the fee for $w = 1.5\text{ kg}$.</li><li>Calculate the fee for $w = 8\text{ kg}$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) <code>IF w <= 2 THEN fee = 5.00</code><br><code>ELSE IF w <= 5 THEN fee = 10.00</code><br><code>ELSE fee = 10.00 + 2.50 * (w - 5)</code><br><code>ENDIF</code><br>(b) For $w = 1.5$, $1.5 \le 2$ is true $\rightarrow \text{fee} = \$5.00$.<br>(c) For $w = 8$, falls into <code>else</code>: $\text{fee} = 10.00 + 2.50 \times (8 - 5) = 10.00 + 2.50 \times 3 = 10.00 + 7.50 = \$17.50$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">8.</span> A pseudocode algorithm computes the factorial of an integer $n = 4$:</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Complete the missing initialization: <code>fact = ...</code> and <code>i = ...</code> for a <code>WHILE</code> loop implementation.</li><li>Write the complete <code>WHILE</code> loop structure to compute $n!$.</li><li>Trace the values of <code>fact</code> and <code>i</code> at each iteration for $n = 4$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) <code>fact = 1</code>, <code>i = 1</code>.<br>(b) <code>WHILE i <= n DO</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;fact = fact * i</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;i = i + 1</code><br><code>ENDWHILE</code><br>(c) Trace for $n = 4$:<br>- Initial: <code>fact = 1, i = 1</code><br>- Iter 1: $1 \le 4$ (T) $\rightarrow \text{fact} = 1 \times 1 = 1, i = 2$<br>- Iter 2: $2 \le 4$ (T) $\rightarrow \text{fact} = 1 \times 2 = 2, i = 3$<br>- Iter 3: $3 \le 4$ (T) $\rightarrow \text{fact} = 2 \times 3 = 6, i = 4$<br>- Iter 4: $4 \le 4$ (T) $\rightarrow \text{fact} = 6 \times 4 = 24, i = 5$<br>- Iter 5: $5 \le 4$ (F) $\rightarrow$ Loop terminates with $\text{fact} = 24$.</div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section C: Problem-Solving &amp; Reasoning</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">9.</span> An algorithm is designed to find the maximum value in a list of numbers using iterative comparison.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Write pseudocode using a <code>FOR</code> loop that initialises <code>max_val = arr[0]</code> and updates <code>max_val</code> whenever a larger element is encountered in <code>arr</code>.</li><li>Trace your algorithm with <code>arr = [3, 9, 2, 11, 5]</code>, showing the state of <code>max_val</code> at each step.</li><li>Explain how the algorithm would behave if all elements in <code>arr</code> were negative numbers, and suggest a robust fix for initialization.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) <code>max_val = arr[0]</code><br><code>FOR EACH num IN arr DO</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;IF num > max_val THEN max_val = num ENDIF</code><br><code>ENDFOR</code><br>(b) Trace for <code>arr = [3, 9, 2, 11, 5]</code>:<br>- Initial: <code>max_val = 3</code><br>- $num = 3$: $3 > 3$ (F) $\rightarrow \text{max\_val} = 3$<br>- $num = 9$: $9 > 3$ (T) $\rightarrow \text{max\_val} = 9$<br>- $num = 2$: $2 > 9$ (F) $\rightarrow \text{max\_val} = 9$<br>- $num = 11$: $11 > 9$ (T) $\rightarrow \text{max\_val} = 11$<br>- $num = 5$: $5 > 11$ (F) $\rightarrow \text{max\_val} = 11$<br>(c) If all elements were negative (e.g., <code>[-5, -2, -9]</code>), initialising <code>max_val = arr[0]</code> ($=-5$) works correctly because negative numbers are compared properly against $-5$. However, if initialised to $0$, it would fail since $0$ is greater than all negative numbers. A robust fix is initialising <code>max_val = NEGATIVE_INFINITY</code> or the first element.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">10.</span> Examine the nested loop structure below used to generate a geometric pattern:<br><code>total = 0</code><br><code>FOR i FROM 1 TO 3 DO</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;FOR j FROM 1 TO i DO</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;total = total + (i * j)</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;ENDFOR</code><br><code>ENDFOR</code></p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Write down the pairs of $(i, j)$ evaluated during the execution of the loops.</li><li>Calculate the value added to <code>total</code> for each pair $(i, j)$ and determine the final value of <code>total</code>.</li><li>Generalise the inner loop operation to find a closed-form algebraic expression for <code>total</code> if the outer loop ran from $1$ to $n$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">(a) Evaluating the loops:<br>- When $i = 1$: $j = 1 \rightarrow (1, 1)$<br>- When $i = 2$: $j = 1, 2 \rightarrow (2, 1), (2, 2)$<br>- When $i = 3$: $j = 1, 2, 3 \rightarrow (3, 1), (3, 2), (3, 3)$<br>(b) Calculating additions for each pair:<br>- $(1, 1): 1 \times 1 = 1$<br>- $(2, 1): 2 \times 1 = 2$<br>- $(2, 2): 2 \times 2 = 4$<br>- $(3, 1): 3 \times 1 = 3$<br>- $(3, 2): 3 \times 2 = 6$<br>- $(3, 3): 3 \times 3 = 9$<br>Sum $= 1 + 2 + 4 + 3 + 6 + 9 = 25$.<br>(c) For outer loop $n$: $\sum_{i=1}^{n} i \left(\sum_{j=1}^{i} j\right) = \sum_{i=1}^{n} i \left(\frac{i(i+1)}{2}\right) = \frac{1}{2} \sum_{i=1}^{n} (i^3 + i^2)$. Using standard sum formulae, this yields $\frac{n(n+1)(3n^2 + 5n + 2)}{24}$ or simplified polynomial form.</div>
+          </details>
+        </article>
+
+    <aside class="bundle-cta no-print">
+      <div>
+        <h3 style="margin-bottom: 4px;">Get All 320+ Year 10 &amp; 10A Worksheets + Worked Solutions (PDF Bundle)</h3>
+        <p style="color: var(--muted); font-size: 0.93rem;">Download all 11 chapters (Easy, Moderate &amp; VCE-Prep Extension sheets) neatly organised into printable PDFs for <strong>AU$24.99</strong>.</p>
+      </div>
+      <a href="../grade-10-maths.html#bundle" class="btn-primary">Get Complete Bundle (AU$24.99) &rarr;</a>
+    </aside>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; 2026 AustralianMathsTutors.com &bull; Victorian Curriculum Year 10 &amp; 10A Mathematics</p>
+      <div class="footer-links">
+        <a href="../grade-10-maths.html">All Year 10 Topics</a>
+        <a href="../vce-specialist-methods.html">VCE Coaching</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

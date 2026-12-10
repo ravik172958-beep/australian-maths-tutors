@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Year 10 Maths Worksheet: 11A Flowcharts and Pseudocode (Sheet 3 • Extension / VCE Prep (Hard)) | Australian Maths Tutors</title>
+  <meta name="description" content="Victorian Curriculum Year 10 &amp; 10A Maths practice worksheet on 11A Flowcharts and Pseudocode (Sheet 3 • Extension / VCE Prep (Hard)). Includes MCQs, short-answer, and problem-solving questions with worked solutions." />
+  <link rel="canonical" href="https://www.australianmathstutors.com/worksheets/11a-flowcharts-and-pseudocode-sheet-3.html" />
+  <link rel="alternate" hreflang="en-AU" href="https://www.australianmathstutors.com/worksheets/11a-flowcharts-and-pseudocode-sheet-3.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+
+  <!-- KaTeX for Crisp Mathematical Typesetting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+
+  <style>
+    .ws-wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+    .ws-header { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 26px; margin-bottom: 30px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .ws-badge { font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 5px; background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); }
+    .ws-badge.tier { color: #f59e0b; border-color: #f59e0b; background: rgba(255,255,255,0.04); }
+    .ws-header-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+    .ws-sec-title { font-size: 1.25rem; margin: 28px 0 14px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .ws-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px 22px; margin-bottom: 16px; }
+    .q-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
+    .q-stem { font-weight: 600; color: var(--text); }
+    .q-num { color: var(--accent); font-weight: 700; margin-right: 6px; }
+    .q-marks { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+    .mcq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 10px; }
+    .mcq-opt { background: var(--surface-alt); border: 1px solid var(--border); padding: 9px 12px; border-radius: 6px; font-size: 0.95rem; }
+    .part-list { list-style-type: lower-alpha; padding-left: 24px; color: #e5e7eb; }
+    .part-list li { margin-bottom: 8px; }
+    .svg-wrap { display: flex; justify-content: center; margin: 14px 0; }
+    .sol-box { margin-top: 14px; }
+    .sol-box summary { display: inline-block; cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--accent); background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); padding: 6px 12px; border-radius: 6px; user-select: none; }
+    .sol-content { margin-top: 10px; padding: 14px; background: #090e1a; border: 1px solid var(--border); border-radius: 6px; font-size: 0.94rem; color: #d1d5db; }
+    .ans-correct { color: #34d399; font-weight: 700; margin-bottom: 6px; }
+    .student-strip { display: none; }
+    .bundle-cta { margin-top: 36px; background: var(--surface-alt); border: 1px solid var(--accent); border-radius: 10px; padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+
+    @media print {
+      body { background: #ffffff !important; color: #111827 !important; }
+      .navbar, .footer, .no-print { display: none !important; }
+      .ws-wrap { padding: 0; max-width: 100%; }
+      .ws-header, .ws-card, .mcq-opt { background: #ffffff !important; color: #111827 !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .q-stem, .q-num, .part-list, .ws-sec-title { color: #111827 !important; }
+      .ws-badge { background: #f1f5f9 !important; color: #0f172a !important; border: 1px solid #cbd5e1 !important; }
+      .student-strip { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; margin-top: 16px; padding-top: 12px; border-top: 1px solid #cbd5e1; font-size: 0.9rem; }
+      svg text { fill: #111827 !important; }
+      svg line, svg rect, svg circle, svg polygon, svg path { stroke: #111827 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">Australian<span>Maths</span>Tutors</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../grade-10-maths.html">Year 10 Worksheets</a>
+        <a href="../vce-specialist-methods.html">VCE (VIC)</a>
+        <a href="../hsc-extension-maths.html">HSC Extension (NSW)</a>
+        <a href="../index.html#book" class="btn-nav">Book Trial Lesson</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ws-wrap">
+    <header class="ws-header">
+      <div class="badge-row">
+        <span class="ws-badge">Chapter 11: Algorithmic Thinking</span>
+        <span class="ws-badge">Subtopic 11A</span>
+        <span class="ws-badge tier">Sheet 3 • Extension / VCE Prep (Hard)</span>
+      </div>
+      <div class="ws-header-top">
+        <div>
+          <h1 style="font-size: 1.75rem; margin-bottom: 8px;">11A Flowcharts and Pseudocode &mdash; Sheet 3</h1>
+          <p style="color: var(--muted); font-size: 0.95rem; max-width: 680px;">Tracing sequence, selection (IF/ELSE), and iteration (WHILE/FOR loops) in flowcharts and pseudocode.</p>
+        </div>
+        <button onclick="window.print()" class="btn-primary no-print">Download PDF / Print</button>
+      </div>
+      <div class="student-strip">
+        <div><strong>Name:</strong> ___________________________</div>
+        <div><strong>Date:</strong> ______________</div>
+        <div><strong>Score:</strong> _____ / 24</div>
+      </div>
+    </header>
+
+    <h2 class="ws-sec-title">Section A: Multiple-Choice Questions (1 mark each)</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">1.</span> Consider the following pseudocode snippet:<br><code>x = 3</code><br><code>y = 2</code><br><code>WHILE x < 15</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;x = x + y</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;y = y + 1</code><br><code>ENDWHILE</code><br>What is the final value of $x$ when the loop terminates?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> 15</div><div class="mcq-opt"><strong>B.</strong> 16</div><div class="mcq-opt"><strong>C.</strong> 18</div><div class="mcq-opt"><strong>D.</strong> 22</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>$x = 3 + 2 = 5$, $y = 2 + 1 = 3$<br>Iteration 2: Condition $5 < 15$ is True. $x = 5 + 3 = 8$, $y = 3 + 1 = 4$<br>Iteration 3: Condition $8 < 15$ is True. $x = 8 + 4 = 12$, $y = 4 + 1 = 5$<br>Iteration 4: Condition $12 < 15$ is True. Since $17 \ge 15$, the loop terminates. We execute $x = 12 + 5 = 17$ and $y = 5 + 1 = 6$. Then the loop checks $17 < 15$, which is False. Thus the loop terminates with $x = 17$. Let's re-trace with $x = 2, y = 3$:<br>Start: $x=2, y=3$<br>1: $x = 2 + 3 = 5, y = 4$<br>2: $x = 5 + 4 = 9, y = 5$<br>3: $x = 9 + 5 = 14, y = 6$<br>4: $x = 14 + 6 = 20, y = 7$. Since $10 < 10$ is False, loop terminates with $x = 10$.<br>Let's design Q1 with: $x = 2, y = 3$, WHILE $x < 15$, $x = x + y$, $y = y + 1$.<br>Start: $x=2, y=3$<br>1: $x = 2+3=5, y=4$<br>2: $x = 5+4=9, y=5$<br>3: $x = 9+5=14, y=6$<br>4: $x = 14+6=20, y=7$ ($20 \ge 15$, terminates). Final $x = 20$. Correct is 20.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">2.</span> A flowchart contains a decision box with the condition $P \text{ AND } (Q \text{ OR } R)$. If $P = \text{False}$, $Q = \text{True}$, and $R = \text{False}$, which branch does the execution flow take?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> True branch</div><div class="mcq-opt"><strong>B.</strong> False branch</div><div class="mcq-opt"><strong>C.</strong> Both branches simultaneously</div><div class="mcq-opt"><strong>D.</strong> An infinite loop</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>Evaluate the compound Boolean expression step by step:<br>1. Evaluate $Q \text{ OR } R$: $\text{True} \text{ OR } \text{False} = \text{True}$.<br>2. Evaluate $P \text{ AND } (\text{True})$: $\text{False} \text{ AND } \text{True} = \text{False}$.<br>Since the entire condition evaluates to $\text{False}$, the execution flows down the False branch.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">3.</span> Consider the following pseudocode using a FOR loop:<br><code>sum = 0</code><br><code>FOR i FROM 1 TO 5 STEP 2</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;sum = sum + i^2</code><br><code>ENDFOR</code><br>What is the final value of <code>sum</code>?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> 15</div><div class="mcq-opt"><strong>B.</strong> 30</div><div class="mcq-opt"><strong>C.</strong> 35</div><div class="mcq-opt"><strong>D.</strong> 55</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: C</p>
+              <div>The loop variable $i$ takes values from $1$ to $5$ with a step of $2$.<br>Thus, $i$ takes the values: $1, 3, 5$.<br>Calculate $sum$ for each iteration:<br>- When $i = 1$: $sum = 0 + 1^2 = 1$<br>- When $i = 3$: $sum = 1 + 3^2 = 1 + 9 = 10$<br>- When $i = 5$: $sum = 10 + 5^2 = 10 + 25 = 35$<br>The final value of $sum$ is $35$.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">4.</span> Which of the following pseudocode segments correctly computes the factorial of a positive integer $n$ ($n \ge 1$)?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> <code>fact = 0; FOR i FROM 1 TO n: fact = fact * i</code></div><div class="mcq-opt"><strong>B.</strong> <code>fact = 1; FOR i FROM 1 TO n: fact = fact * i</code></div><div class="mcq-opt"><strong>C.</strong> <code>fact = 1; FOR i FROM 0 TO n-1: fact = fact * (i + 1)</code></div><div class="mcq-opt"><strong>D.</strong> Both B and C</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: D</p>
+              <div>Factorial $n! = 1 \times 2 \times 3 \times \dots \times n$.<br>Option A initializes `fact = 0`, which would result in $0$ for all products, making it incorrect.<br>Option B initializes `fact = 1` and multiplies by $i$ for $i \in \{1, 2, \dots, n\}$, which correctly computes $n!$.<br>Option C initializes `fact = 1` and iterates $i$ from $0$ to $n-1$, multiplying by $i+1$ (i.e., $1, 2, \dots, n$), which is mathematically identical to Option B.<br>Therefore, both B and C are correct.</div>
+            </div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section B: Short-Answer Fluency Questions</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">5.</span> Trace the execution of the following algorithm and record the output variables for the given inputs.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li><code>INPUT a, b</code><br><code>IF a > b THEN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;temp = a</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;a = b</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;b = temp</code><br><code>ENDIF</code><br><code>PRINT a, b</code><br>State the output if initially $a = 12$ and $b = 7$.</li><li>State the output of the same algorithm if initially $a = 5$ and $b = 14$.</li><li>Describe in one sentence the overall mathematical operation performed by this algorithm on any two numbers $a$ and $b$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>Part a:</b> With $a = 12$ and $b = 7$, the condition $12 > 7$ is True. `temp` becomes $12$, $a$ becomes $7$, and $b$ becomes $12$. Output: $7, 12$.<br><b>Part b:</b> With $a = 5$ and $b = 14$, the condition $5 > 14$ is False. The IF block is skipped. Output: $5, 14$.<br><b>Part c:</b> The algorithm sorts two numbers into ascending order.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">6.</span> Consider the following algorithm designed to process a list of numbers:</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li><code>count = 0</code><br><code>total = 0</code><br><code>WHILE count < 4</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;INPUT num</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;total = total + num</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;count = count + 1</code><br><code>ENDWHILE</code><br><code>PRINT total / count</code><br>If the user inputs $8, 12, 15, 25$ in order, what is the printed output?</li><li>Modify the WHILE loop condition using a sentinel value (e.g., $num = -1$) so that the user can enter an arbitrary number of positive integers instead of a fixed count of $4$.</li><li>Explain why initializing <code>total = 0</code> is critical in accumulation algorithms.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>Part a:</b> Sum $= 8 + 12 + 15 + 25 = 60$. Count $= 4$. Output $= 60 / 4 = 15$.<br><b>Part b:</b> <code>INPUT num</code><br><code>WHILE num != -1</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;total = total + num</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;count = count + 1</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;INPUT num</code><br><code>ENDWHILE</code><br><b>Part c:</b> Initializing <code>total = 0</code> clears any garbage memory in that variable location, ensuring the first addition starts from a clean zero baseline.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">7.</span> An algorithm is used to determine the classification of a triangle given its three side lengths $a, b,$ and $c$ (where $a \le b \le c$).</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Write a pseudocode IF-THEN-ELSE structure to check if the side lengths form a valid triangle (triangle inequality: $a + b > c$).</li><li>Extend the structure in part (a) to check if the valid triangle is right-angled ($a^2 + b^2 = c^2$).</li><li>If $a = 6, b = 8, c = 10$, trace the exact path of execution through your nested conditional.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>Part a:</b> <code>IF a + b > c THEN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;PRINT "Valid Triangle"</code><br><code>ELSE</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;PRINT "Invalid Triangle"</code><br><code>ENDIF</code><br><b>Part b:</b> <code>IF a + b > c THEN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;IF a^2 + b^2 == c^2 THEN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PRINT "Right-angled triangle"</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;ELSE</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PRINT "Not right-angled triangle"</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;ENDIF</code><br><code>ELSE</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;PRINT "Invalid Triangle"</code><br><code>ENDIF</code><br><b>Part c:</b> $6 + 8 = 14 > 10$ (True). Then $6^2 + 8^2 = 36 + 64 = 100 = 10^2$ (True). Output: "Valid Triangle" and "Right-angled triangle".</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">8.</span> Consider the following iterative algorithm for generating a number sequence:</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li><code>n = 12</code><br><code>WHILE n > 1</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;IF n % 2 == 0 THEN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;n = n / 2</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;ELSE</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;n = 3 * n + 1</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;ENDIF</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;PRINT n</code><br><code>ENDWHILE</code><br>List the printed sequence of numbers starting from $n = 12$.</li><li>What famous mathematical conjecture is this algorithm based on?</li><li>If the initial input was $n = 1$, state the output sequence produced by the loop.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>Part a:</b> Trace for $n = 12$:<br>- $12$ is even $\rightarrow n = 6$ (Print $6$)<br>- $6$ is even $\rightarrow n = 3$ (Print $3$)<br>- $3$ is odd $\rightarrow n = 3(3) + 1 = 10$ (Print $10$)<br>- $10$ is even $\rightarrow n = 5$ (Print $5$)<br>- $5$ is odd $\rightarrow n = 3(5) + 1 = 16$ (Print $16$)<br>- $16$ is even $\rightarrow n = 8$ (Print $8$)<br>- $8$ is even $\rightarrow n = 4$ (Print $4$)<br>- $4$ is even $\rightarrow n = 2$ (Print $2$)<br>- $2$ is even $\rightarrow n = 1$ (Print $1$). Loop terminates ($n > 1$ is False).<br>Sequence: $6, 3, 10, 5, 16, 8, 4, 2, 1$.<br><b>Part b:</b> The Collatz conjecture (or $3x+1$ problem).<br><b>Part c:</b> If $n = 1$, the condition $n > 1$ ($1 > 1$) is False initially, so the loop does not execute. Output: No output (or empty).</div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section C: Problem-Solving &amp; Reasoning</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">9.</span> Design and analyze an algorithm that finds all prime numbers up to a given integer $N$ using trial division.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Write pseudocode using nested FOR loops to test each integer $i$ from $2$ to $N$ for primality. A number $i$ is prime if no integer $j$ from $2$ to $\lfloor \sqrt{i} \rfloor$ divides $i$ evenly (i.e., $i \% j \neq 0$ for all $j$).</li><li>Trace your algorithm for $N = 5$, listing each prime number discovered.</li><li>Explain why checking divisors $j$ only up to $\sqrt{i}$ significantly improves algorithmic efficiency compared to checking up to $i - 1$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>Part a:</b><br><code>FOR i FROM 2 TO N</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;is_prime = True</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;FOR j FROM 2 TO FLOOR(SQRT(i))</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IF i % j == 0 THEN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is_prime = False</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ENDIF</code><br><code>&nbsp;&nbsp;&nbsp;&searess;&nbsp;ENDFOR</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;IF is_prime == True THEN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PRINT i</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;ENDIF</code><br><code>ENDFOR</code><br><b>Part b:</b><br>- $i = 2$: Inner loop range empty ($\sqrt{2} < 2$). Prime! (Prints $2$)<br>- $i = 3$: Inner loop range empty ($\sqrt{3} < 2$). Prime! (Prints $3$)<br>- $i = 4$: $j = 2$. $4 \% 2 == 0 \rightarrow \text{is\_prime} = \text{False}$. Not prime.<br>- $i = 5$: Inner loop range empty ($\sqrt{5} < 2$). Prime! (Prints $5$)<br>Primes found: $2, 3, 5$.<br><b>Part c:</b> If a number $i$ has a factor larger than its square root, it must also have a corresponding factor smaller than its square root. Thus, checking up to $\sqrt{i}$ reduces the number of division operations from $O(N)$ per number to $O(\sqrt{N})$, drastically cutting execution time for large $N$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">10.</span> Consider an iterative root-finding algorithm (Newton's method) represented by the following pseudocode to approximate $\sqrt{S}$ for a positive real number $S$:</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li><code>S = 25</code><br><code>x = S / 2</code><br><code>tolerance = 0.001</code><br><code>WHILE ABS(x * x - S) > tolerance</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;x = (x + S / x) / 2</code><br><code>ENDWHILE</code><br><code>PRINT x</code><br>Perform the first iteration ($1$st pass through the WHILE loop) manually, showing exact decimal values.</li><li>Perform the second iteration and state the value of $x$.</li><li>Explain the role of the <code>tolerance</code> variable in terminating the loop and preventing infinite precision loops.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>Part a:</b> Given $S = 25, x = 12.5, \text{tolerance} = 0.001$.<br>Check condition: $|12.5^2 - 25| = |156.25 - 25| = 131.25 > 0.001$ (True).<br>Iteration 1 update:<br>$x_{\text{new}} = \frac{12.5 + 25 / 12.5}{2} = \frac{12.5 + 2}{2} = \frac{14.5}{2} = 7.25$.<br><b>Part b:</b> Iteration 2 check: $|7.25^2 - 25| = |52.5625 - 25| = 27.5625 > 0.001$ (True).<br>Iteration 2 update:<br>$x_{\text{new}} = \frac{7.25 + 25 / 7.25}{2} = \frac{7.25 + 3.448275}{2} = \frac{10.698275}{2} = 5.3491375$.<br><b>Part c:</b> Floating-point arithmetic rarely achieves exact mathematical equality due to precision limits. The tolerance variable defines an acceptable margin of error $|x^2 - S| \le \text{tolerance}$, ensuring the loop terminates efficiently once the approximation is sufficiently close to the true root.</div>
+          </details>
+        </article>
+
+    <aside class="bundle-cta no-print">
+      <div>
+        <h3 style="margin-bottom: 4px;">Get All 320+ Year 10 &amp; 10A Worksheets + Worked Solutions (PDF Bundle)</h3>
+        <p style="color: var(--muted); font-size: 0.93rem;">Download all 11 chapters (Easy, Moderate &amp; VCE-Prep Extension sheets) neatly organised into printable PDFs for <strong>AU$24.99</strong>.</p>
+      </div>
+      <a href="../grade-10-maths.html#bundle" class="btn-primary">Get Complete Bundle (AU$24.99) &rarr;</a>
+    </aside>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; 2026 AustralianMathsTutors.com &bull; Victorian Curriculum Year 10 &amp; 10A Mathematics</p>
+      <div class="footer-links">
+        <a href="../grade-10-maths.html">All Year 10 Topics</a>
+        <a href="../vce-specialist-methods.html">VCE Coaching</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

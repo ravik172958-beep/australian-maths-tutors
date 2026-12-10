@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Year 10 Maths Worksheet: 11D Simulation and Monte Carlo Algorithms (Sheet 1 • Foundation / Easy) | Australian Maths Tutors</title>
+  <meta name="description" content="Victorian Curriculum Year 10 &amp; 10A Maths practice worksheet on 11D Simulation and Monte Carlo Algorithms (Sheet 1 • Foundation / Easy). Includes MCQs, short-answer, and problem-solving questions with worked solutions." />
+  <link rel="canonical" href="https://www.australianmathstutors.com/worksheets/11d-simulation-and-monte-carlo-algorithms-sheet-1.html" />
+  <link rel="alternate" hreflang="en-AU" href="https://www.australianmathstutors.com/worksheets/11d-simulation-and-monte-carlo-algorithms-sheet-1.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+
+  <!-- KaTeX for Crisp Mathematical Typesetting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+
+  <style>
+    .ws-wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+    .ws-header { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 26px; margin-bottom: 30px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .ws-badge { font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 5px; background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); }
+    .ws-badge.tier { color: #10b981; border-color: #10b981; background: rgba(255,255,255,0.04); }
+    .ws-header-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+    .ws-sec-title { font-size: 1.25rem; margin: 28px 0 14px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .ws-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px 22px; margin-bottom: 16px; }
+    .q-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
+    .q-stem { font-weight: 600; color: var(--text); }
+    .q-num { color: var(--accent); font-weight: 700; margin-right: 6px; }
+    .q-marks { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+    .mcq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 10px; }
+    .mcq-opt { background: var(--surface-alt); border: 1px solid var(--border); padding: 9px 12px; border-radius: 6px; font-size: 0.95rem; }
+    .part-list { list-style-type: lower-alpha; padding-left: 24px; color: #e5e7eb; }
+    .part-list li { margin-bottom: 8px; }
+    .svg-wrap { display: flex; justify-content: center; margin: 14px 0; }
+    .sol-box { margin-top: 14px; }
+    .sol-box summary { display: inline-block; cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--accent); background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); padding: 6px 12px; border-radius: 6px; user-select: none; }
+    .sol-content { margin-top: 10px; padding: 14px; background: #090e1a; border: 1px solid var(--border); border-radius: 6px; font-size: 0.94rem; color: #d1d5db; }
+    .ans-correct { color: #34d399; font-weight: 700; margin-bottom: 6px; }
+    .student-strip { display: none; }
+    .bundle-cta { margin-top: 36px; background: var(--surface-alt); border: 1px solid var(--accent); border-radius: 10px; padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+
+    @media print {
+      body { background: #ffffff !important; color: #111827 !important; }
+      .navbar, .footer, .no-print { display: none !important; }
+      .ws-wrap { padding: 0; max-width: 100%; }
+      .ws-header, .ws-card, .mcq-opt { background: #ffffff !important; color: #111827 !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .q-stem, .q-num, .part-list, .ws-sec-title { color: #111827 !important; }
+      .ws-badge { background: #f1f5f9 !important; color: #0f172a !important; border: 1px solid #cbd5e1 !important; }
+      .student-strip { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; margin-top: 16px; padding-top: 12px; border-top: 1px solid #cbd5e1; font-size: 0.9rem; }
+      svg text { fill: #111827 !important; }
+      svg line, svg rect, svg circle, svg polygon, svg path { stroke: #111827 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">Australian<span>Maths</span>Tutors</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../grade-10-maths.html">Year 10 Worksheets</a>
+        <a href="../vce-specialist-methods.html">VCE (VIC)</a>
+        <a href="../hsc-extension-maths.html">HSC Extension (NSW)</a>
+        <a href="../index.html#book" class="btn-nav">Book Trial Lesson</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ws-wrap">
+    <header class="ws-header">
+      <div class="badge-row">
+        <span class="ws-badge">Chapter 11: Algorithmic Thinking</span>
+        <span class="ws-badge">Subtopic 11D</span>
+        <span class="ws-badge tier">Sheet 1 • Foundation / Easy</span>
+      </div>
+      <div class="ws-header-top">
+        <div>
+          <h1 style="font-size: 1.75rem; margin-bottom: 8px;">11D Simulation and Monte Carlo Algorithms &mdash; Sheet 1</h1>
+          <p style="color: var(--muted); font-size: 0.95rem; max-width: 680px;">Using random number generation in algorithms to estimate probabilities and geometric areas.</p>
+        </div>
+        <button onclick="window.print()" class="btn-primary no-print">Download PDF / Print</button>
+      </div>
+      <div class="student-strip">
+        <div><strong>Name:</strong> ___________________________</div>
+        <div><strong>Date:</strong> ______________</div>
+        <div><strong>Score:</strong> _____ / 24</div>
+      </div>
+    </header>
+
+    <h2 class="ws-sec-title">Section A: Multiple-Choice Questions (1 mark each)</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">1.</span> In a Monte Carlo simulation to estimate the probability of an event, $N$ trials are conducted and $X$ successful outcomes are observed. Which expression represents the estimated probability $P$?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $\frac{N}{X}$</div><div class="mcq-opt"><strong>B.</strong> $\frac{X}{N}$</div><div class="mcq-opt"><strong>C.</strong> $X \times N$</div><div class="mcq-opt"><strong>D.</strong> $\frac{X}{N + X}$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>The estimated probability of an event in a Monte Carlo simulation is given by the experimental relative frequency, which is the number of successful outcomes divided by the total number of trials: $\frac{X}{N}$. Thus, the correct option is B.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">2.</span> A random number generator produces uniformly distributed real numbers between $0$ and $1$. What is the probability that a generated number is less than $0.35$?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $0.65$</div><div class="mcq-opt"><strong>B.</strong> $0.35$</div><div class="mcq-opt"><strong>C.</strong> $0.70$</div><div class="mcq-opt"><strong>D.</strong> $0.10$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>For a continuous uniform distribution between $0$ and $1$, the probability of generating a number less than $x$ (where $0 \le x \le 1$) is simply $x$. Therefore, $P(X < 0.35) = 0.35$. The correct option is B.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">3.</span> A Monte Carlo simulation uses $500$ random points thrown randomly inside a square of area $20\text{ cm}^2$. If $320$ of those points land inside an irregular shape inscribed within the square, what is the estimated area of the irregular shape?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $12.8\text{ cm}^2$</div><div class="mcq-opt"><strong>B.</strong> $6.4\text{ cm}^2$</div><div class="mcq-opt"><strong>C.</strong> $31.25\text{ cm}^2$</div><div class="mcq-opt"><strong>D.</strong> $16.0\text{ cm}^2$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: A</p>
+              <div>The area of the shape is estimated by multiplying the total area of the enclosing region by the fraction of points that fell inside the shape: $\text{Area} = \text{Total Area} \times \frac{\text{Points Inside}}{\text{Total Points}} = 20 \times \frac{320}{500} = 20 \times 0.64 = 12.8\text{ cm}^2$. The correct option is A.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">4.</span> When estimating the value of $\pi$ using a Monte Carlo simulation on a quarter-circle inscribed in a $1 \times 1$ square, $1000$ random coordinate pairs $(x, y)$ are generated with $0 \le x \le 1$ and $0 \le y \le 1$. Which condition correctly tests if a point $(x, y)$ lies inside the quarter-circle?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $x + y \le 1$</div><div class="mcq-opt"><strong>B.</strong> $x^2 + y^2 \le 1$</div><div class="mcq-opt"><strong>C.</strong> $\sqrt{x} + \sqrt{y} \le 1$</div><div class="mcq-opt"><strong>D.</strong> $x^2 - y^2 \le 1$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>By Pythagoras' theorem, the distance from the origin $(0,0)$ to any point $(x,y)$ is $\sqrt{x^2 + y^2}$. A point lies inside or on the boundary of a quarter-circle of radius $1$ centred at the origin if its distance from the origin is less than or equal to $1$, which means $x^2 + y^2 \le 1$. The correct option is B.</div>
+            </div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section B: Short-Answer Fluency Questions</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">5.</span> A discrete random number generator simulates rolling a standard 6-sided die $200$ times. The number $5$ appears $38$ times.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>State the theoretical probability of rolling a $5$.</li><li>Calculate the experimental probability of rolling a $5$ based on the simulation.</li><li>Explain why the experimental probability differs from the theoretical probability.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><strong>Part a:</strong> The theoretical probability is $\frac{1}{6}$ (or approximately $0.1667$).<br><strong>Part b:</strong> The experimental probability is $\frac{38}{200} = \frac{19}{100} = 0.19$.<br><strong>Part c:</strong> Random variation occurs in finite trials; as the number of trials $N$ increases, the experimental probability typically approaches the theoretical probability in accordance with the Law of Large Numbers.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">6.</span> A simulation generates random integers between $1$ and $10$ inclusive. Let a 'success' be generating an even number.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>List the successful outcomes within the sample space.</li><li>Find the theoretical probability of a success.</li><li>If the simulation is run $400$ times, predict the expected number of successes.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><strong>Part a:</strong> The successful outcomes are $2, 4, 6, 8, 10$.<br><strong>Part b:</strong> There are $5$ even numbers out of $10$, so the probability is $\frac{5}{10} = \frac{1}{2} = 0.5$.<br><strong>Part c:</strong> Expected successes $= 400 \times 0.5 = 200$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">7.</span> Consider a square target of side length $10\text{ cm}$ with a circular bullseye inscribed inside it, touching all four sides.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          <div class="svg-wrap"><svg width="320" height="170" viewBox="0 0 320 170"><rect x="110" y="15" width="140" height="140" fill="none" stroke="#38bdf8" stroke-width="2"/><circle cx="180" cy="85" r="70" fill="none" stroke="#38bdf8" stroke-width="2"/><text x="115" y="30" fill="#f3f4f6" font-size="12">10 cm</text></svg></div>
+          <ol class="part-list"><li>Calculate the area of the square target.</li><li>Calculate the exact area of the circular bullseye in terms of $\pi$.</li><li>Write down the theoretical probability that a randomly thrown dart landing anywhere in the square also lands inside the bullseye.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><strong>Part a:</strong> $\text{Area of square} = 10 \times 10 = 100\text{ cm}^2$.<br><strong>Part b:</strong> The diameter of the circle is $10\text{ cm}$, so the radius $r = 5\text{ cm}$. Area $= \pi r^2 = \pi (5^2) = 25\pi\text{ cm}^2$.<br><strong>Part c:</strong> Probability $= \frac{\text{Area of circle}}{\text{Area of square}} = \frac{25\pi}{100} = \frac{\pi}{4}\approx 0.7854$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">8.</span> A random number algorithm outputs coordinates $(x, y)$ such that $0 \le x \le 4$ and $0 \le y \le 3$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          <div class="svg-wrap"><svg width="320" height="170" viewBox="0 0 320 170"><rect x="60" y="20" width="200" height="130" fill="none" stroke="#38bdf8" stroke-width="2"/><line x1="60" y1="150" x2="260" y2="20" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4"/><text x="155" y="165" fill="#f3f4f6" font-size="12">x = 4</text><text x="35" y="90" fill="#f3f4f6" font-size="12">y = 3</text></svg></div>
+          <ol class="part-list"><li>What is the total area of the rectangular region defined by these bounds?</li><li>A simulation runs $1000$ points. Exactly $250$ points satisfy the condition $y \le x$. Estimate the area of the region defined by $y \le x$ within the rectangle.</li><li>Calculate the exact theoretical area of the region $y \le x$ bounded by $0 \le x \le 4$ and $0 \le y \le 3$.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><strong>Part a:</strong> $\text{Area} = \text{width} \times \text{height} = 4 \times 3 = 12$ square units.<br><strong>Part b:</strong> Estimated area $= 12 \times \frac{250}{1000} = 12 \times 0.25 = 3$ square units.<br><strong>Part c:</strong> The region forms a right-angled triangle with base $3$ and height $3$ (since $y=x$ meets $y=3$ at $x=3$), plus a rectangle from $x=3$ to $x=4$ of width $1$ and height $3$. Area $= \left(\frac{1}{2} \times 3 \times 3\right) + (1 \times 3) = 4.5 + 3 = 7.5$ square units.</div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section C: Problem-Solving &amp; Reasoning</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">9.</span> A student writes a simple Monte Carlo algorithm to estimate the area under the curve $y = x^2$ from $x = 0$ to $x = 2$. The bounding box has a width of $2$ and a height of $4$ (since the maximum value of $y^2$ at $x=2$ is $4$).</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          <div class="svg-wrap"><svg width="320" height="170" viewBox="0 0 320 170"><rect x="60" y="20" width="200" height="130" fill="none" stroke="#38bdf8" stroke-width="2"/><path d="M 60 150 Q 160 150 260 20" fill="none" stroke="#38bdf8" stroke-width="2"/><text x="150" y="165" fill="#f3f4f6" font-size="12">x = 2</text><text x="30" y="90" fill="#f3f4f6" font-size="12">y = 4</text></svg></div>
+          <ol class="part-list"><li>Calculate the total area of the bounding rectangle.</li><li>The algorithm generates $2000$ random points $(x, y)$ inside the rectangle. Of these, $666$ points satisfy the condition $y \le x^2$. Estimate the area under the curve.</li><li>Calculate the exact area using definite integration $\int_{0}^{2} x^2 \, dx$ and compare it with your Monte Carlo estimate.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><strong>Part a:</strong> $\text{Bounding Area} = \text{width} \times \text{height} = 2 \times 4 = 8$ square units.<br><strong>Part b:</strong> $\text{Estimated Area} = 8 \times \frac{666}{2000} = 8 \times 0.333 = 2.664$ square units.<br><strong>Part c:</strong> Exact Area $= \int_{0}^{2} x^2 \, dx = \left[ \frac{x^3}{3} \right]_{0}^{2} = \frac{8}{3} - 0 = \frac{8}{3} \approx 2.6667$ square units. The Monte Carlo estimate ($2.664$) is extremely close to the exact value ($2.6667$), demonstrating the effectiveness of the simulation.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">10.</span> An ice-cream vendor models customer arrivals using a random simulation. A random number generator outputs numbers between $0$ and $1$. If the generated number is less than $0.3$, a customer arrives during that minute.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>What is the theoretical probability that a customer arrives in a given minute?</li><li>In a simulation of $60$ minutes, a student records $16$ minutes in which customers arrived. Calculate the experimental probability of a customer arriving per minute in this simulation.</li><li>Using the theoretical probability, calculate the expected number of customer arrivals in a $2$-hour ($120$ minutes) shift, and discuss how running the simulation over $1000$ shifts would improve reliability.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><strong>Part a:</strong> The theoretical probability is $0.3$ (or $30\%$).<br><strong>Part b:</strong> Experimental probability $= \frac{16}{60} = \frac{4}{15} \approx 0.2667$.<br><strong>Part c:</strong> Expected arrivals in $120$ minutes $= 120 \times 0.3 = 36$ customers. Running the simulation over $1000$ shifts reduces the impact of random short-term fluctuations, yielding an average arrival count that converges closely to the theoretical expectation due to the Law of Large Numbers.</div>
+          </details>
+        </article>
+
+    <aside class="bundle-cta no-print">
+      <div>
+        <h3 style="margin-bottom: 4px;">Get All 320+ Year 10 &amp; 10A Worksheets + Worked Solutions (PDF Bundle)</h3>
+        <p style="color: var(--muted); font-size: 0.93rem;">Download all 11 chapters (Easy, Moderate &amp; VCE-Prep Extension sheets) neatly organised into printable PDFs for <strong>AU$24.99</strong>.</p>
+      </div>
+      <a href="../grade-10-maths.html#bundle" class="btn-primary">Get Complete Bundle (AU$24.99) &rarr;</a>
+    </aside>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; 2026 AustralianMathsTutors.com &bull; Victorian Curriculum Year 10 &amp; 10A Mathematics</p>
+      <div class="footer-links">
+        <a href="../grade-10-maths.html">All Year 10 Topics</a>
+        <a href="../vce-specialist-methods.html">VCE Coaching</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

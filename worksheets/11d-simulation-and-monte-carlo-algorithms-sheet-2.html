@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Year 10 Maths Worksheet: 11D Simulation and Monte Carlo Algorithms (Sheet 2 • Standard / Moderate) | Australian Maths Tutors</title>
+  <meta name="description" content="Victorian Curriculum Year 10 &amp; 10A Maths practice worksheet on 11D Simulation and Monte Carlo Algorithms (Sheet 2 • Standard / Moderate). Includes MCQs, short-answer, and problem-solving questions with worked solutions." />
+  <link rel="canonical" href="https://www.australianmathstutors.com/worksheets/11d-simulation-and-monte-carlo-algorithms-sheet-2.html" />
+  <link rel="alternate" hreflang="en-AU" href="https://www.australianmathstutors.com/worksheets/11d-simulation-and-monte-carlo-algorithms-sheet-2.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+
+  <!-- KaTeX for Crisp Mathematical Typesetting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+
+  <style>
+    .ws-wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+    .ws-header { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 26px; margin-bottom: 30px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .ws-badge { font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 5px; background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); }
+    .ws-badge.tier { color: #38bdf8; border-color: #38bdf8; background: rgba(255,255,255,0.04); }
+    .ws-header-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+    .ws-sec-title { font-size: 1.25rem; margin: 28px 0 14px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .ws-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px 22px; margin-bottom: 16px; }
+    .q-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
+    .q-stem { font-weight: 600; color: var(--text); }
+    .q-num { color: var(--accent); font-weight: 700; margin-right: 6px; }
+    .q-marks { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+    .mcq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 10px; }
+    .mcq-opt { background: var(--surface-alt); border: 1px solid var(--border); padding: 9px 12px; border-radius: 6px; font-size: 0.95rem; }
+    .part-list { list-style-type: lower-alpha; padding-left: 24px; color: #e5e7eb; }
+    .part-list li { margin-bottom: 8px; }
+    .svg-wrap { display: flex; justify-content: center; margin: 14px 0; }
+    .sol-box { margin-top: 14px; }
+    .sol-box summary { display: inline-block; cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--accent); background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); padding: 6px 12px; border-radius: 6px; user-select: none; }
+    .sol-content { margin-top: 10px; padding: 14px; background: #090e1a; border: 1px solid var(--border); border-radius: 6px; font-size: 0.94rem; color: #d1d5db; }
+    .ans-correct { color: #34d399; font-weight: 700; margin-bottom: 6px; }
+    .student-strip { display: none; }
+    .bundle-cta { margin-top: 36px; background: var(--surface-alt); border: 1px solid var(--accent); border-radius: 10px; padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+
+    @media print {
+      body { background: #ffffff !important; color: #111827 !important; }
+      .navbar, .footer, .no-print { display: none !important; }
+      .ws-wrap { padding: 0; max-width: 100%; }
+      .ws-header, .ws-card, .mcq-opt { background: #ffffff !important; color: #111827 !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .q-stem, .q-num, .part-list, .ws-sec-title { color: #111827 !important; }
+      .ws-badge { background: #f1f5f9 !important; color: #0f172a !important; border: 1px solid #cbd5e1 !important; }
+      .student-strip { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; margin-top: 16px; padding-top: 12px; border-top: 1px solid #cbd5e1; font-size: 0.9rem; }
+      svg text { fill: #111827 !important; }
+      svg line, svg rect, svg circle, svg polygon, svg path { stroke: #111827 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">Australian<span>Maths</span>Tutors</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../grade-10-maths.html">Year 10 Worksheets</a>
+        <a href="../vce-specialist-methods.html">VCE (VIC)</a>
+        <a href="../hsc-extension-maths.html">HSC Extension (NSW)</a>
+        <a href="../index.html#book" class="btn-nav">Book Trial Lesson</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ws-wrap">
+    <header class="ws-header">
+      <div class="badge-row">
+        <span class="ws-badge">Chapter 11: Algorithmic Thinking</span>
+        <span class="ws-badge">Subtopic 11D</span>
+        <span class="ws-badge tier">Sheet 2 • Standard / Moderate</span>
+      </div>
+      <div class="ws-header-top">
+        <div>
+          <h1 style="font-size: 1.75rem; margin-bottom: 8px;">11D Simulation and Monte Carlo Algorithms &mdash; Sheet 2</h1>
+          <p style="color: var(--muted); font-size: 0.95rem; max-width: 680px;">Using random number generation in algorithms to estimate probabilities and geometric areas.</p>
+        </div>
+        <button onclick="window.print()" class="btn-primary no-print">Download PDF / Print</button>
+      </div>
+      <div class="student-strip">
+        <div><strong>Name:</strong> ___________________________</div>
+        <div><strong>Date:</strong> ______________</div>
+        <div><strong>Score:</strong> _____ / 24</div>
+      </div>
+    </header>
+
+    <h2 class="ws-sec-title">Section A: Multiple-Choice Questions (1 mark each)</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">1.</span> In a Monte Carlo simulation designed to estimate the area under the curve $y = x^2$ from $x = 0$ to $x = 1$, random points $(X_i, Y_i)$ are generated such that $X_i \sim \text{U}(0, 1)$ and $Y_i \sim \text{U}(0, 1)$. If $N = 1000$ total points are generated and $k = 333$ points fall below the curve ($Y_i \le X_i^2$), what is the estimated area?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> 0.333</div><div class="mcq-opt"><strong>B.</strong> 0.666</div><div class="mcq-opt"><strong>C.</strong> 1.000</div><div class="mcq-opt"><strong>D.</strong> 3.000</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: A</p>
+              <div>The Monte Carlo estimate for the area of a region within a bounding box of area $A_{\text{box}}$ is given by $\text{Area} \approx A_{\text{box}} \times \frac{k}{N}$. Here, the bounding box is a unit square with area $1 \times 1 = 1$. Thus, $\text{Area} \approx 1 \times \frac{333}{1000} = 0.333$.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">2.</span> A computer algorithm uses a pseudo-random number generator to simulate rolling a fair 6-sided die 500 times. Let $X$ be the indicator variable for rolling a six. Which expression represents the expected number of sixes generated by the algorithm?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $\frac{500}{3}$</div><div class="mcq-opt"><strong>B.</strong> $\frac{250}{3}$</div><div class="mcq-opt"><strong>C.</strong> 500</div><div class="mcq-opt"><strong>D.</strong> 83.33</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: D</p>
+              <div>The expected value of a binomial distribution (or Bernoulli trials) is $E(X) = n \times p$. Here, $n = 500$ and $p = \frac{1}{6}$. Thus, $E(X) = 500 \times \frac{1}{6} = \frac{500}{6} = 83.333\dots$, which rounds to $83.33$.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">3.</span> Consider a Monte Carlo simulation estimating the value of $\pi$ by throwing darts at a $2 \times 2$ square centred at the origin, enclosing the unit circle $x^2 + y^2 \le 1$. If $N$ total darts are thrown and $m$ land inside the circle, the formula used to estimate $\pi$ is:</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $\pi \approx \frac{4m}{N}$</div><div class="mcq-opt"><strong>B.</strong> $\pi \approx \frac{m}{4N}$</div><div class="mcq-opt"><strong>C.</strong> $\pi \approx \frac{m}{N}$</div><div class="mcq-opt"><strong>D.</strong> $\pi \approx \frac{2m}{N}$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: A</p>
+              <div>The area of the circle is $\pi r^2 = \pi(1^2) = \pi$. The area of the bounding square is $2 \times 2 = 4$. The ratio of areas is $\frac{\text{Area of circle}}{\text{Area of square}} = \frac{\pi}{4}$. By Monte Carlo simulation, this ratio is approximated by $\frac{m}{N}$. Therefore, $\frac{\pi}{4} \approx \frac{m}{N}$, which gives $\pi \approx \frac{4m}{N}$.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">4.</span> In a simulation of a game of chance, an algorithm runs $N$ trials. As $N$ increases from $100$ to $100,000$, the experimental probability of an event approaches the theoretical probability. This statistical principle is known as:</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> The Central Limit Theorem</div><div class="mcq-opt"><strong>B.</strong> The Law of Large Numbers</div><div class="mcq-opt"><strong>C.</strong> The Monte Carlo Fallacy</div><div class="mcq-opt"><strong>D.</strong> The Principle of Indifference</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>The Law of Large Numbers states that as the number of identically distributed, randomly generated trials increases, the empirical (experimental) mean or probability converges closer to the expected (theoretical) value.</div>
+            </div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section B: Short-Answer Fluency Questions</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">5.</span> A Monte Carlo algorithm is used to estimate the probability of rolling a sum greater than $8$ using two standard fair 6-sided dice.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>State the theoretical probability of rolling a sum greater than $8$.</li><li>If a simulation runs $N = 2400$ trials, calculate the expected number of successful trials.</li><li>In an actual run of $2400$ trials, the simulation records $710$ successes. Calculate the percentage error of the simulation compared to the theoretical expectation.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>Part a:</b> Successful outcomes (sum $> 8$): pairs summing to 9, 10, 11, 12. These are (3,6),(4,5),(5,4),(6,3) [4]; (4,6),(5,5),(6,4) [3]; (5,6),(6,5) [2]; (6,6) [1]. Total successful = $4 + 3 + 2 + 1 = 10$. Total outcomes = $36$. Probability = $\frac{10}{36} = \frac{5}{18}$.<br><b>Part b:</b> Expected successes = $2400 \times \frac{5}{18} = \frac{12000}{18} = \frac{2000}{3} \approx 666.67$.<br><b>Part c:</b> Percentage error = $\frac{|\text{Experimental} - \text{Theoretical}|}{\text{Theoretical}} \times 100\% = \frac{|710 - 666.67|}{666.67} \times 100\% = \frac{43.33}{666.67} \times 100\% \approx 6.50\%$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">6.</span> Consider a quarter-circle of radius $r = 4$ in the first quadrant, defined by $x^2 + y^2 \le 16$ for $x \ge 0, y \ge 0$. A Monte Carlo algorithm generates $N = 5000$ random points uniformly distributed inside the bounding square $[0, 4] \times [0, 4]$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          <div class="svg-wrap"><svg width="320" height="170" viewBox="0 0 320 170"><rect x="60" y="10" width="150" height="150" fill="none" stroke="#38bdf8" stroke-width="2"/><path d="M 60 160 A 150 150 0 0 1 210 10" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4"/><text x="130" y="90" fill="#f3f4f6" font-size="12">Quarter Circle</text><text x="125" y="168" fill="#f3f4f6" font-size="12">x = 4</text><text x="35" y="90" fill="#f3f4f6" font-size="12">y = 4</text></svg></div>
+          <ol class="part-list"><li>What is the area of the bounding square?</li><li>What is the exact theoretical area of the quarter-circle?</li><li>If $3927$ points fall inside the quarter-circle, determine the simulation's estimate for $\pi$ to two decimal places.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>Part a:</b> Area of bounding square = $4 \times 4 = 16$.<br><b>Part b:</b> Area of quarter-circle = $\frac{1}{4} \pi r^2 = \frac{1}{4} \pi (4^2) = 4\pi$.<br><b>Part c:</b> Ratio inside = $\frac{3927}{5000} \approx \frac{4\pi}{16} = \frac{\pi}{4}$. Thus, $\pi \approx \frac{4 \times 3927}{5000} = \frac{15708}{5000} = 3.1416 \approx 3.14$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">7.</span> A linear congruential generator (LCG) is used to produce pseudo-random integers using the recurrence relation $X_{n+1} = (5X_n + 3) \pmod{16}$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Given the seed $X_0 = 1$, calculate $X_1$ and $X_2$.</li><li>Continue the sequence to find $X_3$ and $X_4$.</li><li>What is the maximum possible period (cycle length) for this LCG modulus $m = 16$, and does this sequence exhibit the maximum period?</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>Part a:</b> $X_1 = (5(1) + 3) \pmod{16} = 8 \pmod{16} = 8$. $X_2 = (5(8) + 3) \pmod{16} = 43 \pmod{16} = 11$.<br><b>Part b:</b> $X_3 = (5(11) + 3) \pmod{16} = 58 \pmod{16} = 10$. $X_4 = (5(10) + 3) \pmod{16} = 53 \pmod{16} = 5$.<br><b>Part c:</b> The maximum period for modulus $m = 16$ is $16$. Since our sequence generated 5 distinct terms before repeating or based on modulus properties. The period is shorter than 16 (it does not achieve full period because multipliers and increments must satisfy Hull-Dobell theorem requirements for full period).</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">8.</span> A Monte Carlo simulation is set up to estimate the area bounded by the x-axis and the curve $y = \sin(x)$ from $x = 0$ to $x = \pi$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Determine the exact theoretical area under the curve using definite integration.</li><li>State the dimensions (width and height) of the smallest rectangular bounding box enclosing this region for $0 \le x \le \pi$ and $0 \le y \le 1$.</li><li>If $N = 10,000$ points are generated in this bounding box and $5708$ points fall within the region, calculate the Monte Carlo estimate of the area.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>Part a:</b> $\text{Area} = \int_{0}^{\pi} \sin(x) dx = [-\cos(x)]_{0}^{\pi} = -(\cos(\pi) - \cos(0)) = -(-1 - 1) = 2$.<br><b>Part b:</b> Width = $\pi - 0 = \pi \approx 3.1416$. Height = $1 - 0 = 1$. Area of bounding box = $\pi \times 1 = \pi$.<br><b>Part c:</b> $\text{Area} \approx A_{\text{box}} \times \frac{k}{N} = \pi \times \frac{5708}{10000} = 3.14159 \times 0.5708 \approx 1.793$.</div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section C: Problem-Solving &amp; Reasoning</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">9.</span> An engineer designs a Monte Carlo simulation to estimate the area of an irregular region enclosed by the parabola $y = 6x - x^2$ and the x-axis ($y = 0$).</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          <div class="svg-wrap"><svg width="320" height="170" viewBox="0 0 320 170"><rect x="40" y="10" width="240" height="150" fill="none" stroke="#38bdf8" stroke-width="1.5"/><path d="M 40 160 Q 160 -40 280 160" fill="none" stroke="#38bdf8" stroke-width="2"/><text x="130" y="90" fill="#f3f4f6" font-size="12">y = 6x - x²</text><text x="150" y="168" fill="#f3f4f6" font-size="12">x = 6</text><text x="15" y="90" fill="#f3f4f6" font-size="12">y = 9</text></svg></div>
+          <ol class="part-list"><li>Find the x-intercepts of the parabola to determine the interval $[a, b]$ along the x-axis.</li><li>Find the maximum height of the parabola to establish the upper bound for the y-coordinates in the bounding box.</li><li>Calculate the exact theoretical area of the region, and find the number of successful points $k$ out of $N = 20,000$ total random points that would be expected to fall inside the region theoretically.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>Part a:</b> Set $6x - x^2 = 0 \Rightarrow x(6 - x) = 0$, so $x = 0$ and $x = 6$. The interval is $[0, 6]$.<br><b>Part b:</b> The vertex of the parabola $y = -x^2 + 6x$ occurs at $x = -\frac{6}{2(-1)} = 3$. The maximum height is $y = 6(3) - (3)^2 = 18 - 9 = 9$. Thus, $y \in [0, 9]$.<br><b>Part c:</b> Theoretical area = $\int_{0}^{6} (6x - x^2) dx = \left[3x^2 - \frac{x^3}{3}\right]_{0}^{6} = (3(36) - \frac{216}{3}) - 0 = 108 - 72 = 36$.<br>Bounding box area = width $\times$ height = $6 \times 9 = 54$.<br>Expected ratio inside = $\frac{\text{Area of region}}{\text{Area of box}} = \frac{36}{54} = \frac{2}{3}$.<br>Expected $k = N \times \frac{2}{3} = 20000 \times \frac{2}{3} = \frac{40000}{3} \approx 13333$ points.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">10.</span> A software developer tests a random number algorithm by simulating the hitting of a triangular target in the Cartesian plane. The triangle $T$ is bounded by the lines $y = 0$, $y = x$, and $y = 6 - x$.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          <div class="svg-wrap"><svg width="320" height="170" viewBox="0 0 320 170"><polygon points="40,150 220,150 130,60" fill="none" stroke="#38bdf8" stroke-width="2"/><line x1="40" y1="150" x2="220" y2="150" stroke="#38bdf8" stroke-dasharray="3"/><text x="120" y="110" fill="#f3f4f6" font-size="12">Target T</text><text x="120" y="168" fill="#f3f4f6" font-size="12">(6,0)</text><text x="30" y="168" fill="#f3f4f6" font-size="12">(0,0)</text><text x="135" y="50" fill="#f3f4f6" font-size="12">(3,3)</text></svg></div>
+          <ol class="part-list"><li>Find the coordinates of the three vertices of the triangular region $T$ by solving the intersecting boundary lines.</li><li>Calculate the exact theoretical area of the triangular region $T$.</li><li>The simulation uses a bounding rectangle defined by $0 \le x \le 3$ and $0 \le y \le 3$. If $N = 8000$ points are generated uniformly in this rectangle, how many points are expected to fall inside triangle $T$?</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>Part a:</b> Intersections:<br>1) $y = 0$ and $y = x \implies (0,0)$.<br>2) $y = 0$ and $y = 6 - x \implies x = 6, y = 0 \implies (6,0)$.<br>3) $y = x$ and $y = 6 - x \implies x = 6 - x \implies 2x = 6 \implies x = 3, y = 3 \implies (3,3)$.<br>Vertices are $(0,0)$, $(6,0)$, and $(3,3)$.<br><b>Part b:</b> Area of triangle = $\frac{1}{2} \times \text{base} \times \text{height} = \frac{1}{2} \times 6 \times 3 = 9$.<br><b>Part c:</b> The bounding rectangle specified is $0 \le x \le 3$ and $0 \le y \le 3$. The area of this bounding rectangle is $3 \times 3 = 9$. Notice that triangle $T$ for $x \le 3$ is bounded by $y = 0$ to $y = x$, which is a right-angled triangle with base $3$ and height $3$. Its area is $\frac{1}{2} \times 3 \times 3 = 4.5$.<br>Ratio of triangle area inside rectangle to rectangle area = $\frac{4.5}{9} = \frac{1}{2}$.<br>Expected points inside = $8000 \times \frac{1}{2} = 4000$.</div>
+          </details>
+        </article>
+
+    <aside class="bundle-cta no-print">
+      <div>
+        <h3 style="margin-bottom: 4px;">Get All 320+ Year 10 &amp; 10A Worksheets + Worked Solutions (PDF Bundle)</h3>
+        <p style="color: var(--muted); font-size: 0.93rem;">Download all 11 chapters (Easy, Moderate &amp; VCE-Prep Extension sheets) neatly organised into printable PDFs for <strong>AU$24.99</strong>.</p>
+      </div>
+      <a href="../grade-10-maths.html#bundle" class="btn-primary">Get Complete Bundle (AU$24.99) &rarr;</a>
+    </aside>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; 2026 AustralianMathsTutors.com &bull; Victorian Curriculum Year 10 &amp; 10A Mathematics</p>
+      <div class="footer-links">
+        <a href="../grade-10-maths.html">All Year 10 Topics</a>
+        <a href="../vce-specialist-methods.html">VCE Coaching</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
