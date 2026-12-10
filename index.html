@@ -150,20 +150,18 @@
   <main>
     <section class="hero">
       <div class="container">
-      <span class="hero-pill">1-on-1 Online Coaching</span>
-      <h1 class="hero-title">Math Coaching for Years 9 to 12 for <span class="accent-text">ATAR Excellence</span></h1>
-      <p class="hero-offer">
-        Get <strong>Year 10 All-Chapters Practice Worksheets</strong> for your child&rsquo;s grade for just <strong>AU$24.99</strong> only.
-      </p>
-      <div class="hero-actions">
-        <a href="https://mathtutors.gumroad.com/l/year-10-maths-bundle" target="_blank" rel="noopener noreferrer" class="btn-bundle">Download Year 10 Bundle (AU$24.99) &rarr;</a>
-        <a href="grade-10-maths.html" class="btn-browse">Browse Free Year 10 Worksheets</a>
-      </div>
-      <div class="expert-badge">
-        <span class="expert-dot"></span> Built by Expert Math Tutors
-      </div>
-    </div>
-    </div>
+        <span class="hero-pill">1-on-1 Online Coaching</span>
+        <h1 class="hero-title">Math Coaching for Years 9 to 12 for <span class="accent-text">ATAR Excellence</span></h1>
+        <p class="hero-offer">
+          Get <strong>Year 10 All-Chapters Practice Worksheets</strong> for your child&rsquo;s grade for just <strong>AU$24.99</strong> only.
+        </p>
+        <div class="hero-actions">
+          <a href="https://amcmathtutors.gumroad.com/l/year-10-maths-bundle" target="_blank" rel="noopener noreferrer" class="btn-bundle">Download Year 10 Bundle (AU$24.99) &rarr;</a>
+          <a href="grade-10-maths.html" class="btn-browse">Browse Free Year 10 Worksheets</a>
+        </div>
+        <div class="expert-badge">
+          <span class="expert-dot"></span> Built by Expert Math Tutors
+        </div>
       </div>
     </section>
 
@@ -216,15 +214,15 @@
       <div class="container narrow">
         <h2>Book an Initial Diagnostic &amp; Strategy Lesson</h2>
         <p>Tell us your child's year level, state curriculum (VCE, HSC, QCE, WACE, or Years 7–10), and current goals. You will receive a reply within 12 hours with available AEST/AEDT time slots.</p>
-        <form class="contact-form" action="https://formspree.io/f/xpprqplg" method="POST">
+        <form class="contact-form" id="trial-form">
           <label>Parent or Student Name
-            <input type="text" name="name" required placeholder="e.g., Sarah Jenkins" />
+            <input type="text" id="parent-name" name="name" required placeholder="e.g., Sarah Jenkins" />
           </label>
           <label>Email Address
-            <input type="email" name="email" required placeholder="sarah@example.com.au" />
+            <input type="email" id="parent-email" name="email" required placeholder="sarah@example.com.au" />
           </label>
           <label>State &amp; Subject Stream
-            <select name="stream" required>
+            <select id="subject-stream" name="stream" required>
               <option value="VCE Specialist / Methods">VIC – VCE Specialist Maths / Methods</option>
               <option value="HSC Extension 1 / 2">NSW – HSC Extension 1 / Extension 2 / Advanced</option>
               <option value="QCE / WACE / SACE Senior">QLD / WA / SA – Senior Specialist / Methods</option>
@@ -233,7 +231,7 @@
             </select>
           </label>
           <label>Current Challenges or Target Score
-            <textarea name="message" rows="4" placeholder="Share recent test scores, upcoming SACs/Trials, or specific topics..."></textarea>
+            <textarea id="student-message" name="message" rows="4" placeholder="Share recent test scores, upcoming SACs/Trials, or specific topics..."></textarea>
           </label>
           <button type="submit" class="btn-primary">Request Trial Lesson</button>
         </form>
@@ -250,5 +248,25 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    document.getElementById('trial-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const whatsappNumber = '917842842146'; // Replace with country code + digits only (no + or spaces)
+      const name = document.getElementById('parent-name').value.trim();
+      const email = document.getElementById('parent-email').value.trim();
+      const stream = document.getElementById('subject-stream').value;
+      const details = document.getElementById('student-message').value.trim();
+
+      const text =
+        `Hi, I'd like to request a trial maths lesson.\n\n` +
+        `*Name:* ${name}\n` +
+        `*Email:* ${email}\n` +
+        `*Stream:* ${stream}\n` +
+        `*Details:* ${details || 'N/A'}`;
+
+      window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
 </body>
 </html>
