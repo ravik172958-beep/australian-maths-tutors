@@ -1,0 +1,141 @@
+[
+  {
+    "chapter_num": 1,
+    "chapter_title": "Reviewing Number and Financial Mathematics",
+    "subtopics": [
+      {"code": "1A", "title": "Integer Operations", "focus": "Adding, subtracting, multiplying, and dividing positive and negative integers, and order of operations (BIDMAS)."},
+      {"code": "1B", "title": "Decimals and Significant Figures", "focus": "Operations with decimals, rounding to decimal places and significant figures, and estimation."},
+      {"code": "1C", "title": "Rational Numbers", "focus": "Converting between fractions and decimals, recurring decimals, and operations with positive and negative fractions."},
+      {"code": "1D", "title": "Ratio and Rates", "focus": "Simplifying ratios, dividing quantities in a given ratio, unitary method, and solving rate problems including speed."},
+      {"code": "1E", "title": "Percentages", "focus": "Conversions between fractions, decimals, and percentages, finding a percentage of a quantity, and expressing one quantity as a percentage of another."},
+      {"code": "1F", "title": "Percentage Increase and Decrease", "focus": "Increasing/decreasing by a percentage, finding percentage change, and reverse percentage problems."},
+      {"code": "1G", "title": "Profit and Loss", "focus": "Cost price, selling price, discounts, mark-ups, GST, and calculating percentage profit or loss."},
+      {"code": "1H", "title": "Income and Taxation", "focus": "Wages, salaries, overtime, commission, piecework, leave loading, and calculating Australian income tax using tax brackets."},
+      {"code": "1I", "title": "Simple Interest", "focus": "Applying I = Prt/100 to find simple interest, principal, rate, time, and total amount."}
+    ]
+  },
+  {
+    "chapter_num": 2,
+    "chapter_title": "Linear and Simultaneous Equations",
+    "subtopics": [
+      {"code": "2A", "title": "Algebraic Expressions", "focus": "Terminology, substitution with negative numbers, collecting like terms, multiplying/dividing algebraic terms, and expanding single brackets."},
+      {"code": "2B", "title": "Solving Linear Equations", "focus": "Solving one-step, two-step, and multi-step linear equations with brackets and fractions."},
+      {"code": "2C", "title": "Equations with Pronumerals on Both Sides", "focus": "Solving linear equations with variables on both sides and checking solutions."},
+      {"code": "2D", "title": "Solving Word Problems", "focus": "Translating word problems into linear equations, solving, and interpreting results in context."},
+      {"code": "2E", "title": "Linear Inequalities", "focus": "Graphing inequalities on number lines and solving linear inequalities (reversing the sign when multiplying/dividing by a negative)."},
+      {"code": "2F", "title": "Using Formulas", "focus": "Substituting into formulas and rearranging linear formulas to change the subject."},
+      {"code": "2G", "title": "Simultaneous Equations Using Substitution", "focus": "Solving pairs of linear equations algebraically using the substitution method."},
+      {"code": "2H", "title": "Simultaneous Equations Using Elimination", "focus": "Solving pairs of linear equations using the elimination method including scaling equations."}
+    ]
+  },
+  {
+    "chapter_num": 3,
+    "chapter_title": "Pythagoras' Theorem and Trigonometry",
+    "subtopics": [
+      {"code": "3A", "title": "Pythagoras' Theorem", "focus": "Finding the hypotenuse in right-angled triangles and giving exact surd and rounded decimal answers."},
+      {"code": "3B", "title": "Finding a Shorter Side", "focus": "Rearranging Pythagoras' theorem to find unknown shorter sides and testing if a triangle is right-angled."},
+      {"code": "3C", "title": "Applying Pythagoras' Theorem", "focus": "Solving 2D practical problems and multi-step composite shape problems using Pythagoras' theorem."},
+      {"code": "3D", "title": "Trigonometric Ratios", "focus": "Labelling opposite, adjacent, and hypotenuse sides and writing sine, cosine, and tangent ratios."},
+      {"code": "3E", "title": "Finding Side Lengths", "focus": "Using sin, cos, and tan to find unknown side lengths in right-angled triangles (unknown in numerator and denominator)."},
+      {"code": "3F", "title": "Finding Angles", "focus": "Using inverse trigonometric functions to calculate unknown acute angles in degrees and degrees-minutes."},
+      {"code": "3G", "title": "Angles of Elevation and Depression", "focus": "Drawing diagrams and solving applied problems involving angles of elevation and depression."},
+      {"code": "3H", "title": "Direction and Bearings", "focus": "Compass bearings and three-figure true bearings applied to navigation and right-triangle problems."}
+    ]
+  },
+  {
+    "chapter_num": 4,
+    "chapter_title": "Linear Relations",
+    "subtopics": [
+      {"code": "4A", "title": "Introduction to Linear Relations", "focus": "Cartesian plane, plotting points, table of values, and recognising linear vs non-linear patterns."},
+      {"code": "4B", "title": "x- and y-Intercepts", "focus": "Finding x- and y-intercepts algebraically and sketching straight lines using the intercept method."},
+      {"code": "4C", "title": "Gradient", "focus": "Calculating gradient (rise/run) from graphs and two points, and classifying positive, negative, zero, and undefined gradients."},
+      {"code": "4D", "title": "Gradient and Direct Proportion", "focus": "Connecting gradient to rate of change and modelling direct proportion y = kx."},
+      {"code": "4E", "title": "Gradient-Intercept Form", "focus": "Identifying gradient m and y-intercept c from y = mx + c, rearranging equations, and sketching lines."},
+      {"code": "4F", "title": "Finding the Equation of a Line", "focus": "Determining y = mx + c from a graph, gradient and a point, or two points."},
+      {"code": "4G", "title": "Midpoint and Length of a Line Segment", "focus": "Applying the midpoint and distance formulas on the Cartesian plane."},
+      {"code": "4H", "title": "Perpendicular and Parallel Lines", "focus": "Identifying and finding equations of parallel (m1 = m2) and perpendicular (m1 * m2 = -1) lines."},
+      {"code": "4I", "title": "Graphical Solution of Simultaneous Equations", "focus": "Graphing two lines to find their point of intersection and identifying parallel or coincident lines."}
+    ]
+  },
+  {
+    "chapter_num": 5,
+    "chapter_title": "Measurement",
+    "subtopics": [
+      {"code": "5A", "title": "Length and Perimeter", "focus": "Metric unit conversions and finding perimeters of polygons and composite shapes."},
+      {"code": "5B", "title": "Circumference and Perimeter of Sectors", "focus": "Calculating circumference of circles, arc lengths, and perimeters of sectors and composite curved shapes."},
+      {"code": "5C", "title": "Area", "focus": "Areas of rectangles, triangles, parallelograms, trapeziums, rhombuses, kites, and composite figures."},
+      {"code": "5D", "title": "Area of Circles and Sectors", "focus": "Calculating area of circles, annuli, sectors, and composite shapes involving circular regions."},
+      {"code": "5E", "title": "Surface Area of Prisms", "focus": "Finding total surface area (TSA) of cubes, rectangular prisms, triangular prisms, and other right prisms."},
+      {"code": "5F", "title": "Surface Area of Cylinders", "focus": "Using nets and TSA = 2*pi*r^2 + 2*pi*r*h for closed, open, and hollow cylinders."},
+      {"code": "5G", "title": "Volume of Prisms", "focus": "Calculating volume V = A*h of right prisms and converting between volume and capacity units (cm^3, m^3, mL, L)."},
+      {"code": "5H", "title": "Volume of Cylinders", "focus": "Calculating volume V = pi*r^2*h of cylinders, cylindrical tanks, and hollow pipes."}
+    ]
+  },
+  {
+    "chapter_num": 6,
+    "chapter_title": "Indices and Surds",
+    "subtopics": [
+      {"code": "6A", "title": "Index Notation", "focus": "Writing repeated multiplication in index form, evaluating powers, and prime factorisation."},
+      {"code": "6B", "title": "Index Laws for Multiplying and Dividing", "focus": "Applying a^m * a^n = a^(m+n) and a^m / a^n = a^(m-n) to numerical and algebraic terms."},
+      {"code": "6C", "title": "The Zero Index and Power of a Power", "focus": "Applying a^0 = 1, (a^m)^n = a^(mn), (ab)^m = a^m*b^m, and (a/b)^m = a^m/b^m."},
+      {"code": "6D", "title": "Negative Indices", "focus": "Converting negative indices to positive indices and simplifying expressions with negative powers."},
+      {"code": "6E", "title": "Scientific Notation", "focus": "Converting between basic numerals and scientific notation for very large and very small numbers."},
+      {"code": "6F", "title": "Scientific Notation Using Significant Figures", "focus": "Rounding scientific notation to specified significant figures and performing operations with scientific notation."},
+      {"code": "6G", "title": "Fractional Indices and Surds", "focus": "Simplifying basic surds, connecting a^(1/2) with sqrt(a), and operations with simple surds."}
+    ]
+  },
+  {
+    "chapter_num": 7,
+    "chapter_title": "Geometry",
+    "subtopics": [
+      {"code": "7A", "title": "Angles and Triangles", "focus": "Complementary, supplementary, vertically opposite angles, angles on parallel lines, and triangle angle sums."},
+      {"code": "7B", "title": "Parallel Lines and Polygons", "focus": "Interior and exterior angle sums of regular and irregular polygons, and properties of quadrilaterals."},
+      {"code": "7C", "title": "Congruent Triangles", "focus": "Congruence tests (SSS, SAS, AAS, RHS) and writing concise deductive congruence proofs."},
+      {"code": "7D", "title": "Enlargement and Similar Figures", "focus": "Scale factors, corresponding sides and angles, and calculating unknown lengths in similar shapes."},
+      {"code": "7E", "title": "Similar Triangles", "focus": "Similarity tests (AAA, SSS, SAS, RHS) and proving triangles are similar to find missing side lengths."},
+      {"code": "7F", "title": "Applications of Similar Triangles", "focus": "Using shadows, mirrors, and nested triangles to solve real-world height and distance problems."}
+    ]
+  },
+  {
+    "chapter_num": 8,
+    "chapter_title": "Algebraic Techniques",
+    "subtopics": [
+      {"code": "8A", "title": "Expanding Binomial Products", "focus": "Expanding (x + a)(x + b) and general binomial products (ax + b)(cx + d) using FOIL/distributive law."},
+      {"code": "8B", "title": "Perfect Squares and Difference of Two Squares", "focus": "Expanding (a + b)^2, (a - b)^2, and (a + b)(a - b) and recognising special products."},
+      {"code": "8C", "title": "Factorising Using Common Factors", "focus": "Factorising algebraic expressions by taking out the highest common factor (HCF) and grouping in pairs."},
+      {"code": "8D", "title": "Factorising Difference of Two Squares", "focus": "Factorising a^2 - b^2 including taking out a common factor first."},
+      {"code": "8E", "title": "Factorising Monic Quadratic Trinomials", "focus": "Factorising x^2 + bx + c by finding two integers whose product is c and sum is b."},
+      {"code": "8F", "title": "Simplifying Algebraic Fractions", "focus": "Factorising numerators and denominators to cancel common factors and simplify rational expressions."},
+      {"code": "8G", "title": "Multiplying and Dividing Algebraic Fractions", "focus": "Multiplying and dividing algebraic fractions by factoring and cancelling common factors."},
+      {"code": "8H", "title": "Adding and Subtracting Algebraic Fractions", "focus": "Finding common denominators to add and subtract algebraic fractions with numerical and simple linear denominators."}
+    ]
+  },
+  {
+    "chapter_num": 9,
+    "chapter_title": "Probability and Statistics",
+    "subtopics": [
+      {"code": "9A", "title": "Review of Probability", "focus": "Sample spaces, theoretical probability, complementary events, and relative frequency."},
+      {"code": "9B", "title": "Venn Diagrams and Two-Way Tables", "focus": "Constructing and interpreting Venn diagrams and two-way tables to find unions, intersections, and probabilities."},
+      {"code": "9C", "title": "Two-Step Experiments", "focus": "Using arrays/tables and tree diagrams to determine probabilities with and without replacement."},
+      {"code": "9D", "title": "Using Relative Frequencies to Estimate Probabilities", "focus": "Experimental probability, expected number of outcomes, and comparing experimental vs theoretical probability."},
+      {"code": "9E", "title": "Measures of Centre", "focus": "Calculating mean, median, mode, and range from raw data, dot plots, and frequency tables."},
+      {"code": "9F", "title": "Stem-and-Leaf Plots", "focus": "Constructing and reading stem-and-leaf plots and back-to-back stem plots to compare two data sets."},
+      {"code": "9G", "title": "Grouped Data and Histograms", "focus": "Organising continuous data into class intervals, constructing histograms, and describing skewness."},
+      {"code": "9H", "title": "Measures of Spread and Box Plots", "focus": "Finding quartiles (Q1, Q3), interquartile range (IQR), five-number summaries, and interpreting box plots."}
+    ]
+  },
+  {
+    "chapter_num": 10,
+    "chapter_title": "Introduction to Quadratic Equations and Graphs",
+    "subtopics": [
+      {"code": "10A", "title": "Quadratic Equations", "focus": "Identifying quadratic equations, checking solutions, and solving simple equations of the form ax^2 = c."},
+      {"code": "10B", "title": "Solving Quadratic Equations Using the Null Factor Law", "focus": "Solving factorised quadratic equations and monic quadratics by factorising first."},
+      {"code": "10C", "title": "Applications of Quadratic Equations", "focus": "Setting up and solving quadratic equations from geometry and worded problems, discarding invalid solutions."},
+      {"code": "10D", "title": "The Parabola", "focus": "Plotting y = x^2, identifying the vertex, axis of symmetry, minimum/maximum, and y-intercept."},
+      {"code": "10E", "title": "Sketching y = ax^2 + c", "focus": "Describing dilations (a), reflections across the x-axis, and vertical translations (c)."},
+      {"code": "10F", "title": "Sketching y = a(x - h)^2", "focus": "Describing horizontal translations (h) and identifying the turning point (h, 0) and y-intercept."},
+      {"code": "10G", "title": "Sketching Parabolas Using Turning Point Form", "focus": "Sketching y = a(x - h)^2 + k by finding turning point, direction, y-intercept, and symmetry."},
+      {"code": "10H", "title": "Sketching Parabolas Using Intercept Form", "focus": "Finding x-intercepts from y = a(x - r)(x - s), axis of symmetry x = (r + s)/2, turning point, and y-intercept."}
+    ]
+  }
+]
