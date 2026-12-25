@@ -34,8 +34,7 @@ body {
   align-items: center;
   height: 68px;
 }
-.brand { font-size: 1.25rem; font-weight: 700; color: var(--text); text-decoration: none; }
-.brand span { color: var(--accent); }
+
 .brand { font-size: 1.25rem; font-weight: 700; color: var(--text); text-decoration: none; white-space: nowrap; }
 .brand span { color: var(--accent); }
 nav {
