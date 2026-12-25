@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Year 9 Maths Worksheet: 9D Data Types and Graphs (Sheet 1 • Foundation / Easy) | Australian Maths Tutors</title>
+  <meta name="description" content="Victorian Curriculum Year 9 Maths practice worksheet on 9D Data Types and Graphs (Sheet 1 • Foundation / Easy). Includes MCQs, short-answer, and problem-solving questions with worked solutions." />
+  <link rel="canonical" href="https://www.australianmathstutors.com/worksheets-year9/9d-data-types-and-graphs-sheet-1.html" />
+  <link rel="alternate" hreflang="en-AU" href="https://www.australianmathstutors.com/worksheets-year9/9d-data-types-and-graphs-sheet-1.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+
+  <!-- KaTeX for Crisp Mathematical Typesetting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+
+  <style>
+    .ws-wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+    .ws-header { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 26px; margin-bottom: 30px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .ws-badge { font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 5px; background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); }
+    .ws-badge.tier { color: #10b981; border-color: #10b981; background: rgba(255,255,255,0.04); }
+    .ws-header-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+    .ws-sec-title { font-size: 1.25rem; margin: 28px 0 14px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .ws-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px 22px; margin-bottom: 16px; }
+    .q-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
+    .q-stem { font-weight: 600; color: var(--text); }
+    .q-num { color: var(--accent); font-weight: 700; margin-right: 6px; }
+    .q-marks { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+    .mcq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 10px; }
+    .mcq-opt { background: var(--surface-alt); border: 1px solid var(--border); padding: 9px 12px; border-radius: 6px; font-size: 0.95rem; }
+    .part-list { list-style-type: lower-alpha; padding-left: 24px; color: #e5e7eb; }
+    .part-list li { margin-bottom: 8px; }
+    .svg-wrap { display: flex; justify-content: center; margin: 14px 0; }
+    .sol-box { margin-top: 14px; }
+    .sol-box summary { display: inline-block; cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--accent); background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); padding: 6px 12px; border-radius: 6px; user-select: none; }
+    .sol-content { margin-top: 10px; padding: 14px; background: #090e1a; border: 1px solid var(--border); border-radius: 6px; font-size: 0.94rem; color: #d1d5db; }
+    .ans-correct { color: #34d399; font-weight: 700; margin-bottom: 6px; }
+    .student-strip { display: none; }
+    .bundle-cta { margin-top: 36px; background: var(--surface-alt); border: 1px solid var(--accent); border-radius: 10px; padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+
+    @media print {
+      body { background: #ffffff !important; color: #111827 !important; }
+      .navbar, .footer, .no-print { display: none !important; }
+      .ws-wrap { padding: 0; max-width: 100%; }
+      .ws-header, .ws-card, .mcq-opt { background: #ffffff !important; color: #111827 !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .q-stem, .q-num, .part-list, .ws-sec-title { color: #111827 !important; }
+      .ws-badge { background: #f1f5f9 !important; color: #0f172a !important; border: 1px solid #cbd5e1 !important; }
+      .student-strip { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; margin-top: 16px; padding-top: 12px; border-top: 1px solid #cbd5e1; font-size: 0.9rem; }
+      svg text { fill: #111827 !important; }
+      svg line, svg rect, svg circle, svg polygon, svg path { stroke: #111827 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">Australian<span>Maths</span>Tutors</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../grade-9-maths.html">Year 9 Worksheets</a>
+        <a href="../grade-10-maths.html">Year 10 Worksheets</a>
+        <a href="../vce-specialist-methods.html">VCE (VIC)</a>
+        <a href="../hsc-extension-maths.html">HSC Extension (NSW)</a>
+        <a href="../index.html#book" class="btn-nav">Book Trial Lesson</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ws-wrap">
+    <header class="ws-header">
+      <div class="badge-row">
+        <span class="ws-badge">Chapter 9: Probability and Statistics</span>
+        <span class="ws-badge">Subtopic 9D</span>
+        <span class="ws-badge tier">Sheet 1 • Foundation / Easy</span>
+      </div>
+      <div class="ws-header-top">
+        <div>
+          <h1 style="font-size: 1.75rem; margin-bottom: 8px;">9D Data Types and Graphs &mdash; Sheet 1</h1>
+          <p style="color: var(--muted); font-size: 0.95rem; max-width: 680px;">Classifying categorical and numerical data; interpreting histograms, stem-and-leaf plots, and distribution shapes.</p>
+        </div>
+        <button onclick="window.print()" class="btn-primary no-print">Download PDF / Print</button>
+      </div>
+      <div class="student-strip">
+        <div><strong>Name:</strong> ___________________________</div>
+        <div><strong>Date:</strong> ______________</div>
+        <div><strong>Score:</strong> _____ / 24</div>
+      </div>
+    </header>
+
+    <h2 class="ws-sec-title">Section A: Multiple-Choice Questions (1 mark each)</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">1.</span> Which of the following variables is classified as <b>continuous numerical</b> data?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> Shoe size</div><div class="mcq-opt"><strong>B.</strong> Number of pets in a household</div><div class="mcq-opt"><strong>C.</strong> Height of a sunflower in centimetres</div><div class="mcq-opt"><strong>D.</strong> Type of car colour</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: C</p>
+              <div>Continuous numerical data represents measurements that can take any value within a given range. Height is measured and can take decimal values (e.g., $145.2\text{ cm}$). Shoe size can be discrete or ordinal, number of pets is discrete, and car colour is categorical.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">2.</span> The stem-and-leaf plot below shows the test scores of a Year 9 mathematics class.<br><br>$$\begin{array}{r|lllll} 5 & 2 & 7 & & & \ 6 & 1 & 4 & 5 & 8 & \ 7 & 0 & 3 & 3 & 6 & 9 \ 8 & 2 & 5 & 8 & & \ 9 & 0 & & & & \ \end{array}$$<br><i>Key:</i> $5\ |\ 2 = 52$<br><br>What is the median test score?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> 73</div><div class="mcq-opt"><strong>B.</strong> 70</div><div class="mcq-opt"><strong>C.</strong> 76</div><div class="mcq-opt"><strong>D.</strong> 68</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: A</p>
+              <div>First, count the total number of data values ($n$). There are $2 + 4 + 5 + 3 + 1 = 15$ scores. The median is the middle value, which is the $\frac{15 + 1}{2} = 8^{\text{th}}$ value. Counting from the smallest value: 52, 57, 61, 64, 65, 68, 70, 73. The 8th value is $73$.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">3.</span> A histogram shows the distribution of weights of schoolbags. If the tail of the distribution stretches out significantly to the right, how is the distribution described?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> Symmetric</div><div class="mcq-opt"><strong>B.</strong> Negatively skewed</div><div class="mcq-opt"><strong>C.</strong> Positively skewed</div><div class="mcq-opt"><strong>D.</strong> Bimodal</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: C</p>
+              <div>A distribution with a long tail stretching towards the higher values (the right) is described as positively skewed (or skewed right).</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">4.</span> Which graph is most appropriate for displaying the relationship or frequency distribution of grouped continuous numerical data, such as heights grouped into class intervals?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> Bar chart</div><div class="mcq-opt"><strong>B.</strong> Histogram</div><div class="mcq-opt"><strong>C.</strong> Pie chart</div><div class="mcq-opt"><strong>D.</strong> Line graph</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>Histograms are used to display the frequency distribution of continuous numerical data grouped into contiguous class intervals. Bar charts are for categorical data, and pie charts show proportions of a whole categorical dataset.</div>
+            </div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section B: Short-Answer Fluency Questions</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">5.</span> Classify each of the following statistical variables as either <b>categorical</b>, <b>discrete numerical</b>, or <b>continuous numerical</b>.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>The time taken to run $100\text{ metres}$</li><li>The brand of mobile phone used by students</li><li>The number of goals scored in a soccer match</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> Continuous numerical (time is measured and can take any decimal value).<br><b>b</b> Categorical (brand is a non-numerical quality or label).<br><b>c</b> Discrete numerical (goals are counted in whole numbers).</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">6.</span> Consider the following raw dataset of resting heart rates (beats per minute):<br>$72, 65, 80, 72, 68, 75, 82, 64, 70, 78$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Construct an ordered stem-and-leaf plot for this dataset using stems from $6$ to $8$.</li><li>State the range of the heart rates.</li><li>Determine the mode of the dataset.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> Ordered stem-and-leaf plot:<br>$\begin{array}{r|llllll} 6 & 4 & 5 & 8 & & \ 7 & 0 & 2 & 2 & 5 & 8 \ 8 & 0 & 2 & & & \ \end{array}$<br><i>Key:</i> $6\ |\ 4 = 64$<br><b>b</b> Range = $\text{Maximum} - \text{Minimum} = 82 - 64 = 18$.<br><b>c</b> Mode = $72$ (appears twice, all others appear once).</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">7.</span> Answer the following questions regarding data collection and visual features.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Explain the main difference between discrete numerical data and continuous numerical data.</li><li>Why are there no gaps between the columns in a standard histogram?</li><li>What feature on a stem-and-leaf plot is essential to include so readers understand the values represented?</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> Discrete data can only take specific isolated values (usually counted using integers), whereas continuous data can take any decimal value within a continuous measurement scale.<br><b>b</b> Because continuous data covers a continuous scale without gaps between class intervals.<br><b>c</b> A key (e.g., $5\ |\ 2 = 52$).</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">8.</span> The frequency table below shows the distribution of test scores for 20 students.<br><br>$$\begin{array}{|c|c|} \hline \text{Score Interval} & \text{Frequency} \ \hline 50 - < 60 & 2 \ 60 - < 70 & 5 \ 70 - < 80 & 8 \ 80 - < 90 & 3 \ 90 - 100 & 2 \ \hline \end{array}$$</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>State the modal class interval.</li><li>Calculate the percentage of students who scored $70$ or more (i.e. score $\ge 70$).</li><li>Identify the total number of students represented in the table.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> The modal class interval is $70 - < 80$ with a frequency of $8$.<br><b>b</b> Students scoring $\ge 70$ include intervals $70 - < 80$, $80 - < 90$, and $90 - 100$. Frequency = $8 + 3 + 2 = 13$. Percentage = $\frac{13}{20} \times 100\% = 65\%$.<br><b>c</b> Total students = $2 + 5 + 8 + 3 + 2 = 20$.</div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section C: Problem-Solving &amp; Reasoning</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">9.</span> A survey was conducted asking $25$ students about the number of hours they spent on homework last week. The results are recorded below:<br>$4, 7, 12, 5, 8, 9, 6, 11, 14, 3, 10, 7, 8, 6, 9, 12, 13, 5, 7, 9, 10, 4, 8, 11, 6$.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Organise this data into a frequency table using the class intervals: $0 - < 4$, $4 - < 8$, $8 - < 12$, and $12 - 16$.</li><li>Describe the shape of the distribution based on your frequency table or data spread.</li><li>State the interval that contains the median number of homework hours.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> Tallying the values:<br>$0 - < 4$: $3$ (values: $3$)<br>$4 - < 8$: $4, 5, 6, 6, 6, 7, 7, 7, 5, 4$ $\rightarrow 10$ values<br>$8 - < 12$: $8, 8, 8, 9, 9, 9, 10, 10, 11, 11$ $\rightarrow 10$ values<br>$12 - 16$: $12, 12, 13, 14$ $\rightarrow 4$ values.<br><b>b</b> The distribution is relatively symmetric, peaking in the middle intervals ($4 - < 12$).<br><b>c</b> With $25$ values, the median is the $13^{\text{th}}$ value. Intervals $0 - < 4$ ($3$) + $4 - < 8$ ($10$) accounts for $13$ values. The $13^{\text{th}}$ value falls at the upper boundary of $4 - < 8$, so the median interval is $4 - < 8$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">10.</span> Examine the incomplete histogram below representing plant growth heights in millimetres, and answer the questions that follow.<br></p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          <div class="svg-wrap"><svg width="320" height="170" viewBox="0 0 320 170"><line x1="40" y1="140" x2="290" y2="140" stroke="#38bdf8" stroke-width="2"/><line x1="40" y1="20" x2="40" y2="140" stroke="#38bdf8" stroke-width="2"/><rect x="60" y="80" width="40" height="60" fill="none" stroke="#38bdf8" stroke-width="2"/><rect x="100" y="32" width="40" height="108" fill="none" stroke="#38bdf8" stroke-width="2"/><rect x="140" y="50" width="40" height="90" fill="none" stroke="#38bdf8" stroke-width="2"/><rect x="180" y="110" width="40" height="30" fill="none" stroke="#38bdf8" stroke-width="2"/><text x="50" y="155" fill="#f3f4f6" font-size="10">10</text><text x="90" y="155" fill="#f3f4f6" font-size="10">20</text><text x="130" y="155" fill="#f3f4f6" font-size="10">30</text><text x="170" y="155" fill="#f3f4f6" font-size="10">40</text><text x="210" y="155" fill="#f3f4f6" font-size="10">50</text><text x="15" y="85" fill="#f3f4f6" font-size="10">10</text><text x="15" y="35" fill="#f3f4f6" font-size="10">20</text></svg></div>
+          <ol class="part-list"><li>If the total number of plants measured is $50$, and the frequencies for intervals $10 - < 20$, $20 - < 30$, and $40 - 50$ are $10$, $18$, and $7$ respectively, calculate the frequency for the missing interval $30 - < 40$.</li><li>What proportion of plants have a height of less than $30\text{ mm}$? Express your answer as a simplified fraction.</li><li>Explain why height measured in millimetres is classified as continuous data rather than discrete data.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> Sum of known frequencies = $10 + 18 + 7 = 35$. Total plants = $50$. Frequency for $30 - < 40$ = $50 - 35 = 15$.<br><b>b</b> Plants with height $< 30\text{ mm}$ fall in intervals $10 - < 20$ ($10$) and $20 - < 30$ ($18$). Total = $10 + 18 = 28$. Proportion = $\frac{28}{50} = \frac{14}{25}$.<br><b>c</b> Height is obtained through measurement rather than counting, and can take any value along a continuous scale (e.g., $24.7\text{ mm}$), not just exact whole numbers.</div>
+          </details>
+        </article>
+
+    <aside class="bundle-cta no-print">
+      <div>
+        <h3 style="margin-bottom: 4px;">Get All 210+ Year 9 Worksheets + Worked Solutions (PDF Bundle)</h3>
+        <p style="color: var(--muted); font-size: 0.93rem;">Download all 10 chapters (Easy, Moderate &amp; Extension sheets) neatly organised into printable PDFs for <strong>AU$24.99</strong>.</p>
+      </div>
+      <a href="https://mathtutors.gumroad.com/l/year-9-maths-bundle" target="_blank" rel="noopener noreferrer" class="btn-primary">Get Complete Bundle (AU$24.99) &rarr;</a>
+    </aside>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; 2026 AustralianMathsTutors.com &bull; Victorian Curriculum Year 9 Mathematics</p>
+      <div class="footer-links">
+        <a href="../grade-9-maths.html">All Year 9 Topics</a>
+        <a href="../grade-10-maths.html">All Year 10 Topics</a>
+        <a href="../vce-specialist-methods.html">VCE Coaching</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

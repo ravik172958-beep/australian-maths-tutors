@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Year 9 Maths Worksheet: 9D Data Types and Graphs (Sheet 2 • Standard / Moderate) | Australian Maths Tutors</title>
+  <meta name="description" content="Victorian Curriculum Year 9 Maths practice worksheet on 9D Data Types and Graphs (Sheet 2 • Standard / Moderate). Includes MCQs, short-answer, and problem-solving questions with worked solutions." />
+  <link rel="canonical" href="https://www.australianmathstutors.com/worksheets-year9/9d-data-types-and-graphs-sheet-2.html" />
+  <link rel="alternate" hreflang="en-AU" href="https://www.australianmathstutors.com/worksheets-year9/9d-data-types-and-graphs-sheet-2.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+
+  <!-- KaTeX for Crisp Mathematical Typesetting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+
+  <style>
+    .ws-wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+    .ws-header { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 26px; margin-bottom: 30px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .ws-badge { font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 5px; background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); }
+    .ws-badge.tier { color: #38bdf8; border-color: #38bdf8; background: rgba(255,255,255,0.04); }
+    .ws-header-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+    .ws-sec-title { font-size: 1.25rem; margin: 28px 0 14px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .ws-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px 22px; margin-bottom: 16px; }
+    .q-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
+    .q-stem { font-weight: 600; color: var(--text); }
+    .q-num { color: var(--accent); font-weight: 700; margin-right: 6px; }
+    .q-marks { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+    .mcq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 10px; }
+    .mcq-opt { background: var(--surface-alt); border: 1px solid var(--border); padding: 9px 12px; border-radius: 6px; font-size: 0.95rem; }
+    .part-list { list-style-type: lower-alpha; padding-left: 24px; color: #e5e7eb; }
+    .part-list li { margin-bottom: 8px; }
+    .svg-wrap { display: flex; justify-content: center; margin: 14px 0; }
+    .sol-box { margin-top: 14px; }
+    .sol-box summary { display: inline-block; cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--accent); background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); padding: 6px 12px; border-radius: 6px; user-select: none; }
+    .sol-content { margin-top: 10px; padding: 14px; background: #090e1a; border: 1px solid var(--border); border-radius: 6px; font-size: 0.94rem; color: #d1d5db; }
+    .ans-correct { color: #34d399; font-weight: 700; margin-bottom: 6px; }
+    .student-strip { display: none; }
+    .bundle-cta { margin-top: 36px; background: var(--surface-alt); border: 1px solid var(--accent); border-radius: 10px; padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+
+    @media print {
+      body { background: #ffffff !important; color: #111827 !important; }
+      .navbar, .footer, .no-print { display: none !important; }
+      .ws-wrap { padding: 0; max-width: 100%; }
+      .ws-header, .ws-card, .mcq-opt { background: #ffffff !important; color: #111827 !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .q-stem, .q-num, .part-list, .ws-sec-title { color: #111827 !important; }
+      .ws-badge { background: #f1f5f9 !important; color: #0f172a !important; border: 1px solid #cbd5e1 !important; }
+      .student-strip { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; margin-top: 16px; padding-top: 12px; border-top: 1px solid #cbd5e1; font-size: 0.9rem; }
+      svg text { fill: #111827 !important; }
+      svg line, svg rect, svg circle, svg polygon, svg path { stroke: #111827 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">Australian<span>Maths</span>Tutors</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../grade-9-maths.html">Year 9 Worksheets</a>
+        <a href="../grade-10-maths.html">Year 10 Worksheets</a>
+        <a href="../vce-specialist-methods.html">VCE (VIC)</a>
+        <a href="../hsc-extension-maths.html">HSC Extension (NSW)</a>
+        <a href="../index.html#book" class="btn-nav">Book Trial Lesson</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ws-wrap">
+    <header class="ws-header">
+      <div class="badge-row">
+        <span class="ws-badge">Chapter 9: Probability and Statistics</span>
+        <span class="ws-badge">Subtopic 9D</span>
+        <span class="ws-badge tier">Sheet 2 • Standard / Moderate</span>
+      </div>
+      <div class="ws-header-top">
+        <div>
+          <h1 style="font-size: 1.75rem; margin-bottom: 8px;">9D Data Types and Graphs &mdash; Sheet 2</h1>
+          <p style="color: var(--muted); font-size: 0.95rem; max-width: 680px;">Classifying categorical and numerical data; interpreting histograms, stem-and-leaf plots, and distribution shapes.</p>
+        </div>
+        <button onclick="window.print()" class="btn-primary no-print">Download PDF / Print</button>
+      </div>
+      <div class="student-strip">
+        <div><strong>Name:</strong> ___________________________</div>
+        <div><strong>Date:</strong> ______________</div>
+        <div><strong>Score:</strong> _____ / 24</div>
+      </div>
+    </header>
+
+    <h2 class="ws-sec-title">Section A: Multiple-Choice Questions (1 mark each)</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">1.</span> Which of the following variables is best classified as <b>continuous numerical</b> data?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> The number of pets owned by students in Year 9</div><div class="mcq-opt"><strong>B.</strong> The brand of mobile phone used by students</div><div class="mcq-opt"><strong>C.</strong> The time taken to run $100$ metres</div><div class="mcq-opt"><strong>D.</strong> The hair colour of students in a classroom</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: C</p>
+              <div>Continuous numerical data represents measurements that can take any value within a range. Time is measured on a continuous scale, whereas the number of pets is discrete numerical data, and phone brand and hair colour are categorical data.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">2.</span> A stem-and-leaf plot has a stem of $4$ and leaves $2, 5, 5, 8$. What is the range of this dataset assuming these are the only values?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $6$</div><div class="mcq-opt"><strong>B.</strong> $36$</div><div class="mcq-opt"><strong>C.</strong> $48$</div><div class="mcq-opt"><strong>D.</strong> $6$ (if this represents the entire dataset stem $4$, wait, let us consider the whole plot has other stems. If the dataset has a minimum value of $42$ and a maximum value of $48$, the range is $48 - 42 = 6$)</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: A</p>
+              <div>The minimum value represented by stem $4$ and leaf $2$ is $42$. The maximum value represented by stem $4$ and leaf $8$ is $48$. Assuming these are the minimum and maximum of the dataset or the specific leaf set, the range is $48 - 42 = 6$. Option A is $6$.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">3.</span> Consider a histogram representing the heights of trees. If the distribution has a long tail extending to the right (towards higher values), how is the shape of the distribution described?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> Symmetrical</div><div class="mcq-opt"><strong>B.</strong> Positively skewed (skewed right)</div><div class="mcq-opt"><strong>C.</strong> Negatively skewed (skewed left)</div><div class="mcq-opt"><strong>D.</strong> Bimodal</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>A distribution with a long tail extending towards the higher values (the positive direction on the horizontal axis) is described as positively skewed, or skewed right.</div>
+            </div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">4.</span> In a grouped frequency table for continuous data, the class interval is given as $10 - < 20$. What is the width of this class interval?</p>
+            <span class="q-marks">[1 mark]</span>
+          </div>
+          
+          <div class="mcq-grid"><div class="mcq-opt"><strong>A.</strong> $9$</div><div class="mcq-opt"><strong>B.</strong> $10$</div><div class="mcq-opt"><strong>C.</strong> $11$</div><div class="mcq-opt"><strong>D.</strong> $15$</div></div>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content">
+              <p class="ans-correct">Correct Answer: B</p>
+              <div>The class interval $10 - < 20$ includes all values from $10$ up to, but not including, $20$. The width of the interval is calculated as upper bound minus lower bound: $20 - 10 = 10$.</div>
+            </div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section B: Short-Answer Fluency Questions</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">5.</span> Classify each of the following statistical variables.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>The weight of a watermelon in kilograms.</li><li>The method of transport used to travel to school (e.g., bus, car, walk).</li><li>The number of goals scored by a soccer team in a match.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> Continuous numerical data.<br><b>b</b> Categorical (nominal) data.<br><b>c</b> Discrete numerical data.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">6.</span> Consider the following dataset of test scores out of $20$: <br>$12, 15, 12, 18, 14, 15, 19, 12, 17, 16$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Construct an ordered stem-and-leaf plot for the dataset.</li><li>State the mode of the dataset.</li><li>Determine the median of the dataset.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> Ordered stem-and-leaf plot:<br>1 | 2 2 2 4 5 5 6 7 8<br>2 | 9 (Wait, sorting: 12,12,12,14,15,15,16,17,18,19)<br>Stem 1: 2, 2, 2, 4, 5, 5, 6, 7, 8<br>Stem 1 (cont/19): wait, max is 19. Stem 1: 2,2,2,4,5,5,6,7,8,9.<br><b>b</b> Mode = $12$ (appears $3$ times).<br><b>c</b> There are $10$ values. The median is the average of the 5th and 6th values. Sorted values: $12, 12, 12, 14, 15, 15, 16, 17, 18, 19$. 5th is $15$, 6th is $15$. Median = $15$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">7.</span> A survey of $40$ students recorded the time spent studying for an exam (in hours):<br>$2, 5, 3, 4, 1, 6, 3, 2, 4, 5, 3, 2, 4, 1, 3, 5, 4, 2, 3, 4$. (Assume total frequency represents these grouped or use frequency distribution). Let us create frequency table for grouped data with intervals $0 - < 2$, $2 - < 4$, $4 - < 6$, $6 - < 8$.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Complete a frequency table with intervals $0 - < 2$, $2 - < 4$, $4 - < 6$, $6 - < 8$ for the given values.</li><li>State the modal class interval.</li><li>Calculate the percentage of students who studied for $4$ hours or more.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> Counting frequencies: $0 - < 2$ ($1, 1$ $ightarrow 2$), $2 - < 4$ ($2,3,3,2,3,2,3,2,3,2$ $ightarrow 10$), $4 - < 6$ ($5,4,4,5,4,5,4,4$ $ightarrow 8$), $6 - < 8$ ($6$ $ightarrow 1$). Total listed = $21$ values.<br><b>b</b> Modal class is $2 - < 4$ with frequency $10$.<br><b>c</b> Number of students $\ge 4$ is $8 + 1 = 9$ out of $21$, percentage = $\frac{9}{21} \times 100\% \approx 42.86\%$.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">8.</span> Examine the distribution shape of a dataset where the mean is significantly smaller than the median.</p>
+            <span class="q-marks">[3 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>What is the expected skewness of this distribution?</li><li>Explain why the mean is pulled away from the median in this direction.</li><li>Give a practical example of a variable that typically exhibits this type of distribution.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> Negatively skewed (skewed left).<br><b>b</b> Extremely low values pull the arithmetic mean down towards the tail, while the median remains closer to the centre of the higher density of data.<br><b>c</b> Scores on an easy test where most students score very high, but a few students score poorly.</div>
+          </details>
+        </article>
+
+    <h2 class="ws-sec-title">Section C: Problem-Solving &amp; Reasoning</h2>
+    
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">9.</span> The histogram below displays the daily maximum temperatures (in $^\circ\mathrm{C}$) recorded over a month in a Victorian town.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          <div class="svg-wrap"><svg width="320" height="170" viewBox="0 0 320 170"><rect width="320" height="170" fill="#1e293b"/><line x1="40" y1="140" x2="290" y2="140" stroke="#38bdf8" stroke-width="2"/><line x1="40" y1="20" x2="40" y2="140" stroke="#38bdf8" stroke-width="2"/><rect x="60" y="110" width="30" height="30" fill="#38bdf8" opacity="0.7"/><rect x="100" y="80" width="30" height="60" fill="#38bdf8" opacity="0.7"/><rect x="140" y="30" width="30" height="110" fill="#38bdf8" opacity="0.7"/><rect x="180" y="60" width="30" height="80" fill="#38bdf8" opacity="0.7"/><rect x="220" y="120" width="30" height="20" fill="#38bdf8" opacity="0.7"/><text x="130" y="160" fill="#f3f4f6" font-size="10">Temperature (°C)</text></svg></div>
+          <ol class="part-list"><li>Determine the total number of days recorded in the month.</li><li>Identify the class interval that contains the median temperature.</li><li>Describe the overall shape of the distribution and comment on what this indicates about the town's climate during this month.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> Summing frequencies from the histogram: $2 + 5 + 12 + 8 + 3 = 30$ days.<br><b>b</b> The median is the average of the 15th and 16th values. Cumulative frequencies: interval 1 ($2$), interval 2 ($2+5=7$), interval 3 ($7+12=19$). Thus, the 15th and 16th values fall in the third interval (e.g., $20 - < 25$).<br><b>c</b> The distribution is approximately symmetrical, indicating a balanced spread of temperatures around the middle values without extreme skewness.</div>
+          </details>
+        </article>
+        <article class="ws-card">
+          <div class="q-head">
+            <p class="q-stem"><span class="q-num">10.</span> A researcher collects data on the weekly pocket money (in dollars) of two different groups of teenagers, Group A and Group B, each containing $15$ individuals.</p>
+            <span class="q-marks">[4 marks]</span>
+          </div>
+          
+          <ol class="part-list"><li>Group A has a stem-and-leaf plot with stem $1$ having leaves $0, 5, 5, 8$, stem $2$ having leaves $0, 2, 5, 5, 5, 8$, and stem $3$ having leaves $0, 0, 5, 8, 9$. Find the range for Group A.</li><li>Group B has a median of $\$24$ and an interquartile range (IQR) of $\$12$. If Group A has a median of $\$22$ and an IQR of $\$15$, compare the two groups in terms of centre and spread.</li><li>Explain why the median and IQR are generally preferred over the mean and range when comparing skewed distributions.</li></ol>
+          <details class="sol-box no-print">
+            <summary>Show Answer &amp; Worked Solution</summary>
+            <div class="sol-content"><b>a</b> Minimum value = $10$, Maximum value = $39$. Range = $39 - 10 = 29$.<br><b>b</b> Group B has a higher centre (median $\$24$ vs $\$22$) and a lower spread/variability (IQR $\$12$ vs $\$15$) compared to Group A.<br><b>c</b> The median and IQR are resistant (robust) to outliers and skewed data, whereas the mean and range are heavily influenced by extreme values.</div>
+          </details>
+        </article>
+
+    <aside class="bundle-cta no-print">
+      <div>
+        <h3 style="margin-bottom: 4px;">Get All 210+ Year 9 Worksheets + Worked Solutions (PDF Bundle)</h3>
+        <p style="color: var(--muted); font-size: 0.93rem;">Download all 10 chapters (Easy, Moderate &amp; Extension sheets) neatly organised into printable PDFs for <strong>AU$24.99</strong>.</p>
+      </div>
+      <a href="https://mathtutors.gumroad.com/l/year-9-maths-bundle" target="_blank" rel="noopener noreferrer" class="btn-primary">Get Complete Bundle (AU$24.99) &rarr;</a>
+    </aside>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; 2026 AustralianMathsTutors.com &bull; Victorian Curriculum Year 9 Mathematics</p>
+      <div class="footer-links">
+        <a href="../grade-9-maths.html">All Year 9 Topics</a>
+        <a href="../grade-10-maths.html">All Year 10 Topics</a>
+        <a href="../vce-specialist-methods.html">VCE Coaching</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
